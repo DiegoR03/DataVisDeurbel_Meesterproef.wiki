@@ -46,3 +46,4 @@ Hoe kunnen we met de verzamelde data van de Visdeurbel een zo leuk en goed mogel
 * * Als ecoloog wil ik interessante data over de vissen laten zien, zodat mensen meer leren over de vissen in de Utrechtse wateren.
 
 
+# Code conventies

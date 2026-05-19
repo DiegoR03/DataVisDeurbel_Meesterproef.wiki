@@ -174,7 +174,7 @@ Elke PR bevat:
 
 ## De WCAG eisen
 
-### onderzoek web content accessibility guidelines
+### Onderzoek web content accessibility guidelines
 
 De wcag wet bestaat om het web inclusief te maken voor iedereen. Hier zijn verschillende niveau's voor, namelijk:
 

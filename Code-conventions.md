@@ -22,6 +22,14 @@ style/
 - Functies: camelCase
 - Constants: UPPER_SNAKE_CASE
 
+Voorbeelden:
+
+const MAX_VISIBLE_FISH = 10;
+
+function formatCountryName(countryCode) {}
+
+class FishTimeline {}
+
 
 ## 4. JavaScript
 

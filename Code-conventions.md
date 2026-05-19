@@ -39,6 +39,21 @@ class FishTimeline {}
 - Gebruik duidelijke functienamen
 - Houd functies klein en specifiek
 
+## 5. Branches
+
+Iedereen werkt in zijn eigen branch en we mergen uiteindelijk alles naar de `dev`-branch.
+De naam van je branch moet direct vertellen **wat voor soort** werk je doet en **waar** het over gaat.
+
+Je kan het typen als 'type/korte-beschrijving'.
+Types waar je uit kan kiezen:
+`feat/` : Dit gebruik je voor branches waar je een nieuwe feature in maakt.
+`bugfix/` : Dit gebruik je als je een stuk bestaande code moet fixen.
+`docs/` : Dit gebruik je als je wijzigingen gaat maken in de README of andere documentatie
+
+- Gebruik uitsluitend kleine lettertype
+- gebruik ' - ' i.p.v. spaties
+- Typ branch namen uitsluitend in het Engels
+
 
 
 

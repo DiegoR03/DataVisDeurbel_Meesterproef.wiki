@@ -176,7 +176,7 @@ Elke PR bevat:
 
 ### onderzoek web content accessibility guidelines
 
-De wcag wet bestaat om het web inclusief te maken voor mensen met een fysieke of mentale beperking. Deze wet is verdeelt in verschillende niveaus. 
+De wcag wet bestaat om het web inclusief te maken voor iedereen. Hier zijn verschillende niveau's voor, namelijk:
 
 * Niveau A, het basis niveau. Omringt de basis principes dat ervoor zorgt dat de website bruikbaar is, alt teksten bevat en technisch bedient kan worden met een toetsenbord.
 * Niveau AA, dit is het standaard en wettelijk verplicht niveau waar iedere website zich aan moet houden. Het bouwt verder op het basis niveau voor een betere gebruikerservaring.

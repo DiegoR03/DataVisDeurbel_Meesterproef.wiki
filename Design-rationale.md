@@ -168,3 +168,5 @@ Elke PR bevat:
 - Minimaal één teamlid reviewt.
 - Feedback concreet en vriendelijk :)
 - Grote aanpassingen altijd eerst bespreken.
+
+# Verantwoording ontwerp

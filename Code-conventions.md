@@ -58,5 +58,65 @@ Types waar je uit kan kiezen:
 - Typ branch namen uitsluitend in het Engels
 
 
+## 6. D3 Conventions
+
+- Data eerst opschonen voordat je visualiseert.
+- Elke chart moet passen bij de huisstijl.
 
 
+## 7. CSS
+
+- Mobile-first design
+- Gebruik CSS custom properties
+- Geen inline styling tenzij dit echt moet
+
+
+## 8. Accessibility
+
+- Elke visualisatie krijgt een titel en tekstuele samenvatting.
+- Interactieve onderdelen zijn met toetsenbord te gebruiken.
+- Kleur is niet de enige manier om informatie over te brengen.
+- Afbeeldingen krijgen goede alt-tekst.
+- Respecteer prefers-reduced-motion.
+
+
+## 9. Performance
+
+- Alleen noodzakelijke libraries gebruiken.
+- Grote datasets eerst aggregeren.
+- Geen onnodige re-renders.
+- Afbeeldingen lazy-loaden.
+
+
+## 10. Commits
+
+Gebruik korte, maar duidelijke commit messages, zoals:
+
+```
+feat: add timeline chart
+
+fix: correct date parsing
+
+docs: add code conventions
+
+style: update chart spacing
+
+refactor: simplify CSV parser
+
+```
+
+
+## 11. Pull Requests
+
+Elke PR bevat:
+
+- Korte beschrijving.
+- Eventueel screenshot bij visuele wijzigingen.
+- Eventuele issues
+
+
+## 12. Reviews
+
+- Minimaal één teamlid reviewt.
+- Feedback concreet en vriendelijk :)
+- Grote aanpassingen altijd eerst bespreken.

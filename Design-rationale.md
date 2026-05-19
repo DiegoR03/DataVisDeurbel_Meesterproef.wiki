@@ -170,3 +170,25 @@ Elke PR bevat:
 - Grote aanpassingen altijd eerst bespreken.
 
 # Verantwoording ontwerp
+
+
+## De WCAG eisen
+
+### onderzoek web content accessibility guidelines
+
+De wcag wet bestaat om het web inclusief te maken voor mensen met een fysieke of mentale beperking. Deze wet is verdeelt in verschillende niveaus. 
+
+* Niveau A, het basis niveau. Omringt de basis principes dat ervoor zorgt dat de website bruikbaar is, alt teksten bevat en technisch bedient kan worden met een toetsenbord.
+* Niveau AA, dit is het standaard en wettelijk verplicht niveau waar iedere website zich aan moet houden. Het bouwt verder op het basis niveau voor een betere gebruikerservaring.
+* Niveau AAA, het hoogste niveau. Dit niveau is bedoeld om de website extreem toegankelijk te maken. Dit niveau is niet wettelijk verplicht
+
+De wcag draait om de volgende onderwerpen:
+
+* Waarneembaar, ervoor zorgen dat mensen alles kunnen zien of horen, ook als de mensen niet alles kunnen zien of horen.
+* Bedienbaar, het mogelijk maken dat je website bedient kan worden met een toetsenbord of andere hulpmiddelen, niet alleen een muis.
+* Begrijpelijk, ervoor zorgen dat informatie en bediening op je website begrijpelijk is voor de gebruiker.
+* Robuust, je website zo bouwen dat hij goed werkt op verschillende apparaten en op verschillende hulptechnologiën
+
+## Verklaring WCAG in onze website
+(dit word nog aangepast zodra de website final is.)
+Om de website zo inclusief mogelijk te maken houden we ons graag minimaal aan de standaard eisen van de wcag, Verdere verbeteringen zullen benoemd worden in de design rationale.

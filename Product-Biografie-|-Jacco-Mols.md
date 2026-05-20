@@ -16,3 +16,8 @@ Dinsdag 19 Mei
 * Meeting met team online. volgende stappen besproken en taak verdeling
 * WCAG onderzoek
 * Schetsen & brainstormen van datavisualisatie
+
+Woensdag 20 Mei
+* schetsen omgezet in figma ontwerpen
+* Basis structuur html aangemaakt
+* Workshop gevolgd van Cyd over Technisch samenwerken in Github

@@ -1,5 +1,8 @@
-## Uitleg design rationale
-In de Design Rationale schrijf je de debriefing, de probleemdefinitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. Je maakt met je team één design rationale. Tip: Doe dit in de wiki van je project repo.
+## inhoud design rationale
+* debriefing
+* probleemdefinitie
+* getoonde oplossing voor probleem
+* uitleg code
 
 ## Vragen aan de opdrachtgever tijdens de briefing
 

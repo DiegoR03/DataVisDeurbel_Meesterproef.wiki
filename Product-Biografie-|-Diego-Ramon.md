@@ -27,10 +27,53 @@ Maandag 18 mei zijn wij van start gegaan met het meesterproef project, ik ben sa
 - Wij hebben een gesprek gehad met onze coach, Victor. Tijdens dit gesprek heeft Victor ons kort gesproken over onze leerdoelen, wat wij van de opdracht vinden en of wij alles begrepen
 - En als laatste hebben wij een debriefing gehad met Cyd. Onze opdrachtgever was op 18 mei afwezig (en voor de rest van de week ook) dus heeft Cyd ons uitgelegd hoe de opdracht precies in elkaar zit
 
-## Functies
+## Week 1
 
-### Data chart - Tijdstip
-Ik heb gewerkt aan het uitwerken van een tijdstip chart. In deze chart kan je zijn op welk punt van de dag de meeste bellers zij en wanneer er de meeste vissen zijn gespot. Om dit voor elkaar te krijgen heb ik gebruik gemaakt van `D3.js`, dit visualiseert de charts in de vorm van `<svg>`'s 
+### Data-fetch
+Om te beginnen heb ik een data-fetch gebouwd die alle data uit de Svc file omzet naar bruikbare JSON data. Hoewel de data uiteindelijk naar engels is vertaalt door Mats, heb ik de originele code uitgeschreven het dynamisch gemaakt voor bepaalde onderwepren. Omdat het zo veel Svc data is (ongeveer 40.000 regels aan data), moest ik filteren zodat de HTML pagina het bij kon houden. Hiervoor heb ik origineel de volgende code gebruikt:
+```
+const toegestaneKolommen = [
+    "website_id", "session_id", "visit_id", "event_id",
+    "browser", "os", "device", "language", "country",
+    "region", "city", "url_path", "url_query", "referrer_query", "event_name", "created_at"
+];
+```
+<br><br>
+Met deze code kregen wij de volgende resultaten in een console.log op de website zelf: <br>
+<img width="630" height="606" alt="image" src="https://github.com/user-attachments/assets/3d3a7c67-b337-4dc2-9174-c2913f0e2a64" />
+<br><br>
+Op deze foto zijn meerdere values aanwezig omdat deze destijds alweer waren aangepast door een ander teamgenoot, maar de originele file had veel meer gelimiteerde data.
+
+
+### Data chart - Tijdstip - Iteratie 1
+Ik heb gewerkt aan het uitwerken van een tijdstip chart. In deze chart kan je zijn op welk punt van de dag de meeste bellers zij en wanneer er de meeste vissen zijn gespot. Om dit voor elkaar te krijgen heb ik gebruik gemaakt van `D3.js`, dit visualiseert de charts in de vorm van `<svg>`'s. 
+<br><br>
+Om de `<svg>` de creeëren heb ik code gebruikt die ik op de website https://d3js.org/getting-started heb gevonden, een voorbeeld hiervan is:
+```
+const svg = d3.select("#chart")
+        .append("svg")
+        .attr("viewBox", `0 0 ${baseWidth} ${baseHeight}`)
+        .attr("width", "100%")
+        // inplaats van .attr heb ik .style gebruikt omdat je met .attr geen auto mag gebruiken als value
+        .style("height", "auto")
+        .append("g")
+        .attr("transform", `translate(${margin.left},${margin.top})`);
+
+svg.append("g")
+        .selectAll(".bg-bar")
+        .data(visibleHours)
+        .join("rect")
+        .attr("class", (d, i) => `bg-bar bg-bar-${i}`)
+        .attr("x", d => x(d.hour))
+        .attr("y", 0)
+        .attr("width", x.bandwidth())
+        .attr("height", height)
+        .attr("fill", "var(--color-white)")
+        .attr("rx", x.bandwidth() / 2)
+        .attr("ry", x.bandwidth() / 2);
+```
+<br><br>
+Door genoeg van deze svg's te combineren (van lijnen, opvulling en capsules naar kleuren en animaties) heb ik een heel dynamisch en geanimeerde chart kunnen bouwen die past binnen de huisstijl van de pagina en correct de Svc data gebruikt:
 
 <br><br>
 // Base chart <br>

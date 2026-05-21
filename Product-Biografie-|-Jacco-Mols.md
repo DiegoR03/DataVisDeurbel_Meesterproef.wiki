@@ -33,6 +33,6 @@ Later in de week hadden we besproken wie welke onderdelen van de website zou mak
 
 Verder heb ik ook gefilterd naar foto's die herkende vissen bevatten. Dit was wel met een beetje hulp van AI gelukt.
 
-<img width="1499" height="696" alt="m-proces-code-1" src="https://github.com/user-attachments/assets/56dfa1bf-871b-4a7e-a359-16fb7a381473" />
+<img width="1800" height="696" alt="m-proces-code-1" src="https://github.com/user-attachments/assets/56dfa1bf-871b-4a7e-a359-16fb7a381473" />
 <img width="1508" height="759" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
 

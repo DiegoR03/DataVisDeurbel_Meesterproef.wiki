@@ -21,8 +21,18 @@ Woensdag 20 Mei
 * schetsen omgezet in figma ontwerpen
 * Basis structuur html aangemaakt
 * Workshop gevolgd van Cyd over Technisch samenwerken in Github
+* Begin van data ophalen voor snapshot foto's
 
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
 
 Na de debriefing zijn we een dagje gaan brainstormen over verschillende ontwerpen van de grafieken. We hebben allemaal onze eigen schetsen gemaakt en deze in Figma verwerkt.
+<img width="594" height="692" alt="m-proces-figma-1" src="https://github.com/user-attachments/assets/75891864-049c-49c8-bd82-dd5e959fa1c0" />
+
+Later in de week hadden we besproken wie welke onderdelen van de website zou maken en verdere taken onder elkaar verdeelt. We hadden ook een klein begin gemaakt van de html structuur en data Fetchen van het CSV document. Mijn taak was om de sectie visfoto van de maand te maken. Ik had eerst erg veel problemen met het fetchen van de data, omdat CSV data allemaal nieuw voor mij was. Het was uiteindelijk wel gelukt door veel te vragen aan teamgenoten. Wat bijvoorbeeld een probleem voor mij was, was het feit dat ik de snapshot foto's moest ophalen vanuit een ander javaScript document, dit kon ik makkelijk oplossen door een export function te gebruiken. 
+
+Verder heb ik ook gefilterd naar foto's die herkende vissen bevatten. Dit was wel met een beetje hulp van AI gelukt.
+
+<img width="1499" height="696" alt="m-proces-code-1" src="https://github.com/user-attachments/assets/56dfa1bf-871b-4a7e-a359-16fb7a381473" />
+<img width="1508" height="759" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
+

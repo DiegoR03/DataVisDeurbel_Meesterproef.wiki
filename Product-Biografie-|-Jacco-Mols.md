@@ -36,3 +36,10 @@ Verder heb ik ook gefilterd naar foto's die herkende vissen bevatten. Dit was we
 <img width="1080" height="500" alt="m-proces-code-1" src="https://github.com/user-attachments/assets/56dfa1bf-871b-4a7e-a359-16fb7a381473" />
 <img width="1080" height="500" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
 
+Op de laatste dag voor de test heb ik nog de mogelijkheid gemaakt om op de afbeelding te klikken zodat je het op een groter formaat als een dialog kan bekijken. Dit vond ik wel goed werken vooral zodra ik ook de specifieke datumn van de snapshot erin heb gezet. Ook had ik een tooltip gemaakt als je over een afbeelding heen hoverd.
+
+<img width="1495" height="678" alt="m-proces-site-2" src="https://github.com/user-attachments/assets/68b578df-4c50-4980-a2c9-b873efdca648" />
+<img width="1507" height="769" alt="m-proces-site-3" src="https://github.com/user-attachments/assets/48a45f82-7b54-47d3-a60a-c97c61f3b9a5" />
+
+UIt de test bleek dat de het idee wel leuk kan zijn, maar niet heel goed uitgevoerd was. De tooltip werkt vaak niet goed vanwege accassiblity en de foto's zijn hadngekozen. Volgende week ga ik dus verder kijken naar een leuke manier om een soort spotify wrapped te maken en de highlight van de vissen te laten zien.
+

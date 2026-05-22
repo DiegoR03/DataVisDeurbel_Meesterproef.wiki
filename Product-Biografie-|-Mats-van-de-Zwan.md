@@ -36,3 +36,5 @@ Verder heb ik vandaag gewerkt aan de wave animatie die ook op de echte Visdeurbe
 <img width="541" height="660" alt="Screenshot 2026-05-21 at 15 47 18" src="https://github.com/user-attachments/assets/2cbd738f-ee15-4b59-9350-75d5260dc6cd" />
 
 Daarna heb ik ook nog even de styling bijgewerkt van de h1 en de header in zijn algemeen.
+
+### Vrijdag

@@ -51,7 +51,11 @@ We begonnen de dag met een gesprek met Victor. Hierin hebben we besproken wat go
 
 Hieruit hebben we gehaald dat het samenwerken in ons team al erg goed verloopt! Wat nog beter kan is de voorbereiding op het gesprek met de opdrachtgever, dus daar kunnen we voor het volgende gesprek nog mee aan de slag. 
 
-Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect toegevoegd wat ervoor zorgt dat je echt het idee hebt dat je over een land heen hovered.
+Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect toegevoegd wat ervoor zorgt dat je echt het idee hebt dat je over een land heen hovered. Ook heb ik een tooltip toegevoegd, waardoor je nu over de landen kan hoveren en dat je dan ook het aantal mensen ziet dat uit dat land de Visdeurbel hebben bezocht. Ik heb hierbij ook gelet op contrast. Ik dacht namelijk eerst aan witte tekst bovenop een paarse achtergrond, maar toen ik de contrast checker gebruikte kwam ik erachter dat dit contrast niet goed genoeg was. Hierna heb ik de tekst veranderd naar de donkergroene kleur, en dit was wel goed genoeg voor de AA WCAG richtlijnen.
+
+<img width="945" height="407" alt="Screenshot 2026-05-26 at 11 25 16" src="https://github.com/user-attachments/assets/aebd8cdd-dd38-4593-acf5-55551f337fa7" />
+
+<img width="971" height="425" alt="Screenshot 2026-05-26 at 11 25 01" src="https://github.com/user-attachments/assets/7622f27c-40ad-4b75-84fe-0ee59c1164e5" />
 
 <img width="469" height="856" alt="Screenshot 2026-05-26 at 11 07 39" src="https://github.com/user-attachments/assets/8c90ae21-c924-44bd-b18a-0c8c8ac799ff" />
 

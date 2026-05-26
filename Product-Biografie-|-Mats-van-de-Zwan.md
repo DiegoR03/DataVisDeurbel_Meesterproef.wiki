@@ -57,6 +57,6 @@ Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect 
 
 <img width="971" height="425" alt="Screenshot 2026-05-26 at 11 25 01" src="https://github.com/user-attachments/assets/7622f27c-40ad-4b75-84fe-0ee59c1164e5" />
 
-<img width="469" height="856" alt="Screenshot 2026-05-26 at 11 07 39" src="https://github.com/user-attachments/assets/8c90ae21-c924-44bd-b18a-0c8c8ac799ff" />
+<img width="1728" height="870" alt="Screenshot 2026-05-26 at 14 13 19" src="https://github.com/user-attachments/assets/cc732fef-8efe-4ccd-ace2-f2c06d5a061b" />
 
-<img width="189" height="197" alt="Screenshot 2026-05-26 at 11 07 56" src="https://github.com/user-attachments/assets/7b296d13-6063-4bb6-8775-b6486a21a587" />
+

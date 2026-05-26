@@ -63,3 +63,4 @@ Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect 
 Verder heb ik vandaag meteen nog een aantal kleine bugfixes gedaan om zo de site net even dat beetje beter te laten werken.
 
 En om echt de dag mee te eindigen heb ik nog heel eventjes een aantal tickets aangemaakt op Trello die zowel met toegankelijkheid als performance te maken hebben. Hier wil ik volgende keer namelijk ook al eventjes wat aan gaan doen.
+

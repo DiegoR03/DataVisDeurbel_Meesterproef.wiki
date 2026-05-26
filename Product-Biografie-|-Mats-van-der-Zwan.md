@@ -45,6 +45,7 @@ Ik ben vandaag eerst begonnen met een begin maken aan een wereld kaart, om zo te
 We hebben vandaag dus ook een meeting gehad met Cyd omdat de opdrachtgever helaas nog niet kon. Hier hebben we ons niet echt op voorbereid, dus het was een beetje rommelig. We konden dit gelukkig als een soort testronde gebruiken, omdat dit nog niet met de 'echte' opdrachtgever was. Hierin hebben we redelijk wat feedback kunnen krijgen waar we volgende week mee aan de slag kunnen.
 
 ## Week 2 - Nu begint het echte werk.
+## Maandag
 We begonnen de dag met een gesprek met Victor. Hierin hebben we besproken wat goed ging, wat beter kan en wat de vervolgstappen zijn. We hebben met post-its een muur gemaakt met alle punten waar we snel aan konden denken. Dit zag er dus zo uit:
 
 <img width="1280" height="1144" alt="WhatsApp Image 2026-05-26 at 10 55 28" src="https://github.com/user-attachments/assets/100a03f4-6fef-408c-91d9-cb7bb476b425" />

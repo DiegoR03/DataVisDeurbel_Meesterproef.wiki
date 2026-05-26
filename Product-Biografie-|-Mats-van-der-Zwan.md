@@ -59,4 +59,6 @@ Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect 
 
 <img width="1728" height="870" alt="Screenshot 2026-05-26 at 14 13 19" src="https://github.com/user-attachments/assets/cc732fef-8efe-4ccd-ace2-f2c06d5a061b" />
 
+Verder heb ik vandaag meteen nog een aantal kleine bugfixes gedaan om zo de site net even dat beetje beter te laten werken.
 
+En om echt de dag mee te eindigen heb ik nog heel eventjes een aantal tickets aangemaakt op Trello die zowel met toegankelijkheid als performance te maken hebben. Hier wil ik volgende keer namelijk ook al eventjes wat aan gaan doen.

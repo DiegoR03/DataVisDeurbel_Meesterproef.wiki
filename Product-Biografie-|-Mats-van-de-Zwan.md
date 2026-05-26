@@ -38,3 +38,21 @@ Verder heb ik vandaag gewerkt aan de wave animatie die ook op de echte Visdeurbe
 Daarna heb ik ook nog even de styling bijgewerkt van de h1 en de header in zijn algemeen.
 
 ### Vrijdag
+Ik ben vandaag eerst begonnen met een begin maken aan een wereld kaart, om zo te laten zien waar alle Visdeurbellers vandaan komen. Voor de wereldkaart heb ik gebruikgemaakt van D3.js samen met TopoJSON. Ik heb eerst een normale kaart gemaakt en deze daarna gekoppeld aan onze CSV data. Daarna heb ik op basis van landcodes uit de dataset de landen automatische in laten kleuren afhankelijk van het aantal bezoekers van de Visdeurbel. Ik heb de kaart alvast geprobeerd om in de huisstijl te maken, maar hier wil ik volgende keer ook nog verder aan werken.
+
+<img width="853" height="441" alt="Screenshot 2026-05-26 at 11 05 15" src="https://github.com/user-attachments/assets/d0e1ddbc-db50-4b16-acc3-be2f7229746e" />
+
+We hebben vandaag dus ook een meeting gehad met Cyd omdat de opdrachtgever helaas nog niet kon. Hier hebben we ons niet echt op voorbereid, dus het was een beetje rommelig. We konden dit gelukkig als een soort testronde gebruiken, omdat dit nog niet met de 'echte' opdrachtgever was. Hierin hebben we redelijk wat feedback kunnen krijgen waar we volgende week mee aan de slag kunnen.
+
+## Week 2 - Nu begint het echte werk.
+We begonnen de dag met een gesprek met Victor. Hierin hebben we besproken wat goed ging, wat beter kan en wat de vervolgstappen zijn. We hebben met post-its een muur gemaakt met alle punten waar we snel aan konden denken. Dit zag er dus zo uit:
+
+<img width="1280" height="1144" alt="WhatsApp Image 2026-05-26 at 10 55 28" src="https://github.com/user-attachments/assets/100a03f4-6fef-408c-91d9-cb7bb476b425" />
+
+Hieruit hebben we gehaald dat het samenwerken in ons team al erg goed verloopt! Wat nog beter kan is de voorbereiding op het gesprek met de opdrachtgever, dus daar kunnen we voor het volgende gesprek nog mee aan de slag. 
+
+Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect toegevoegd wat ervoor zorgt dat je echt het idee hebt dat je over een land heen hovered.
+
+<img width="469" height="856" alt="Screenshot 2026-05-26 at 11 07 39" src="https://github.com/user-attachments/assets/8c90ae21-c924-44bd-b18a-0c8c8ac799ff" />
+
+<img width="189" height="197" alt="Screenshot 2026-05-26 at 11 07 56" src="https://github.com/user-attachments/assets/7b296d13-6063-4bb6-8775-b6486a21a587" />

@@ -41,5 +41,5 @@ Op de laatste dag voor de test heb ik nog de mogelijkheid gemaakt om op de afbee
 <img width="1495" height="678" alt="m-proces-site-2" src="https://github.com/user-attachments/assets/68b578df-4c50-4980-a2c9-b873efdca648" />
 <img width="1507" height="769" alt="m-proces-site-3" src="https://github.com/user-attachments/assets/48a45f82-7b54-47d3-a60a-c97c61f3b9a5" />
 
-UIt de test bleek dat de het idee wel leuk kan zijn, maar niet heel goed uitgevoerd was. De tooltip werkt vaak niet goed vanwege accassiblity en de foto's zijn hadngekozen. Volgende week ga ik dus verder kijken naar een leuke manier om een soort spotify wrapped te maken en de highlight van de vissen te laten zien.
+UIt de test bleek dat de ideeën wel leuk kan zijn, maar niet heel goed uitgewerkt waren. We hadden bijvoorbeeld een tooltip gemaakt voor een als je over een grafiek hoverd, dit werkt vaak niet goed vanwege accessiblity. Ook was het idee voor de visfoto van de maand wel leuk gedaan, maar de foto's worden door de personen zelf uitgekozen. Hiervoor moeten we dus volgende week een nieuw idee voor bedenken. Volgende week ga ik dus verder kijken naar een leuke manier om een soort spotify wrapped te maken en de highlight van de vissen te laten zien.
 

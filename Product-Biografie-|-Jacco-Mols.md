@@ -43,3 +43,25 @@ Op de laatste dag voor de test heb ik nog de mogelijkheid gemaakt om op de afbee
 
 UIt de test bleek dat de ideeën wel leuk kan zijn, maar niet heel goed uitgewerkt waren. We hadden bijvoorbeeld een tooltip gemaakt voor een als je over een grafiek hoverd, dit werkt vaak niet goed vanwege accessiblity. Ook was het idee voor de visfoto van de maand wel leuk gedaan, maar de foto's worden door de personen zelf uitgekozen. Hiervoor moeten we dus volgende week een nieuw idee voor bedenken. Volgende week ga ik dus verder kijken naar een leuke manier om een soort spotify wrapped te maken en de highlight van de vissen te laten zien.
 
+Dinsdag 26 Mei
+gesprek met Coach. Feedback ronden voor teamgenoten en vervolgstappen besproken
+Nieuwe ideeën bedacht voor Visfoto van de maand
+begin gemaakt aan nieuw idee in Figma en code
+
+Woensdag 27 Mei
+Verder gewerkt aan het vissen spel
+Workshop gevolgd van Leonie
+Begin gemaakt aan toegankelijkheid toevoegen aan spel
+
+## Week 2
+Aan het begin van de week zijn we begonnen met een gesprek samen met onze coach. Samen met Victor hebben we besproken wat we vorige week goed vonden gaan, slecht vonden en waar we ons graag verder op willen richten. We hebben alle punten op post-its gezet en hier de belangrijkste van uitgelicht. 
+
+<img width="1500" height="2000" alt="Vis-coach-gesprek-notes" src="https://github.com/user-attachments/assets/41e9f797-6d78-4cc5-81b4-43025786656f" />
+
+De punten waar we ons meer op willen richten zijn: 
+* Beter voorbereiden op de presentatie aan de opdrachtgever
+* Terug kijken naar de notities van de vorige test
+* Ons goed richten op de communicatie met de opdrachtgever
+* Werken met een betere structuur
+
+Na het gesprek hebben terug gekeken naar de feedback van vorige week. Een groot deel hiervan ging over het feit dat we te veel de originele website aan het na maken zijn. Daarom hebben we goed nagedacht over creatievere ideeën voor de visualisaties. 

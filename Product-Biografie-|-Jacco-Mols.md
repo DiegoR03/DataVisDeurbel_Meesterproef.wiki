@@ -56,7 +56,7 @@ Begin gemaakt aan toegankelijkheid toevoegen aan spel
 ## Week 2
 Aan het begin van de week zijn we begonnen met een gesprek samen met onze coach. Samen met Victor hebben we besproken wat we vorige week goed vonden gaan, slecht vonden en waar we ons graag verder op willen richten. We hebben alle punten op post-its gezet en hier de belangrijkste van uitgelicht. 
 
-<img width="1500" height="2000" alt="Vis-coach-gesprek-notes" src="https://github.com/user-attachments/assets/41e9f797-6d78-4cc5-81b4-43025786656f" />
+<img width="1500" height="1000" alt="Vis-coach-gesprek-notes" src="https://github.com/user-attachments/assets/41e9f797-6d78-4cc5-81b4-43025786656f" />
 
 De punten waar we ons meer op willen richten zijn: 
 * Beter voorbereiden op de presentatie aan de opdrachtgever

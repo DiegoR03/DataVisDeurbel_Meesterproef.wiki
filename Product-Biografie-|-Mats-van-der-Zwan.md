@@ -45,7 +45,7 @@ Ik ben vandaag eerst begonnen met een begin maken aan een wereld kaart, om zo te
 We hebben vandaag dus ook een meeting gehad met Cyd omdat de opdrachtgever helaas nog niet kon. Hier hebben we ons niet echt op voorbereid, dus het was een beetje rommelig. We konden dit gelukkig als een soort testronde gebruiken, omdat dit nog niet met de 'echte' opdrachtgever was. Hierin hebben we redelijk wat feedback kunnen krijgen waar we volgende week mee aan de slag kunnen.
 
 ## Week 2 - Nu begint het echte werk.
-## Maandag
+## Dinsdag
 We begonnen de dag met een gesprek met Victor. Hierin hebben we besproken wat goed ging, wat beter kan en wat de vervolgstappen zijn. We hebben met post-its een muur gemaakt met alle punten waar we snel aan konden denken. Dit zag er dus zo uit:
 
 <img width="1280" height="1144" alt="WhatsApp Image 2026-05-26 at 10 55 28" src="https://github.com/user-attachments/assets/100a03f4-6fef-408c-91d9-cb7bb476b425" />
@@ -63,4 +63,7 @@ Hierna ben ik verder gegaan met mijn wereldkaart. Ik heb een klein hover effect 
 Verder heb ik vandaag meteen nog een aantal kleine bugfixes gedaan om zo de site net even dat beetje beter te laten werken.
 
 En om echt de dag mee te eindigen heb ik nog heel eventjes een aantal tickets aangemaakt op Trello die zowel met toegankelijkheid als performance te maken hebben. Hier wil ik volgende keer namelijk ook al eventjes wat aan gaan doen.
+
+## Woensdag
+Ik ben vandaag begonnen met de toegankelijkheid van de kaart. Hierdoor is de kaart ook bruikbaar voor mensen die geen muis gebruiken. Alle landen zijn nu focusbaar gemaakt via de tab en zijn voorzien van beschrijvende aria-labels, zodat ook screenreaders het voor kunnen lezen. Ook heb ik de tooltip gekoppeld aan zowel hover als focus. Hierdoor blijft dezelfde informatie beschikbaar voor iedereen. Daarnaast heb ik ook nog een skiplink toegevoegd waarmee de wereldkaart overgeslagen kan worden. 
 

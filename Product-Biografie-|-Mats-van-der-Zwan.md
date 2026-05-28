@@ -72,5 +72,9 @@ Ik begon de dag vandaag met een workshop over privacy, toegankelijkheid en HTML 
 
 Daarna heb ik wat tips gekregen over de toegankelijkheid van mijn wereldkaart. Hij kwam met het idee om misschien een onzichtbare ordered list te maken voor screenreader gebruikers, zodat ze makkelijk door de hele lijst heen kunnen lopen als ze dit willen, hier moet ik nog een beetje meer onderzoek naar gaan doen, maar het is zeker iets om over na te denken.
 
+Hierna ben ik nog aan de slag gegaan met een debrief schrijven voor Studio Moan voor ons ontmoetingsgesprek voor morgen. Dan krijgen we meteen te horen of alles klopt wat wij denken, of dat er toch nog iets is wat niet klopt. Op die manier kunnen we dan eventuele problemen nog aanpassen/aanvullen. 
+
+Het laatste wat we vandaag hebben gedaan was de weekly nerd waarbij we op bezoek gingen bij Q42.
+
 
 

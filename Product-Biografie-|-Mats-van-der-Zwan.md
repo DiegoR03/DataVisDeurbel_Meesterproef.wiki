@@ -64,6 +64,13 @@ Verder heb ik vandaag meteen nog een aantal kleine bugfixes gedaan om zo de site
 
 En om echt de dag mee te eindigen heb ik nog heel eventjes een aantal tickets aangemaakt op Trello die zowel met toegankelijkheid als performance te maken hebben. Hier wil ik volgende keer namelijk ook al eventjes wat aan gaan doen.
 
-## Woensdag
+### Woensdag
 Ik ben vandaag begonnen met de toegankelijkheid van de kaart. Hierdoor is de kaart ook bruikbaar voor mensen die geen muis gebruiken. Alle landen zijn nu focusbaar gemaakt via de tab en zijn voorzien van beschrijvende aria-labels, zodat ook screenreaders het voor kunnen lezen. Ook heb ik de tooltip gekoppeld aan zowel hover als focus. Hierdoor blijft dezelfde informatie beschikbaar voor iedereen. Daarnaast heb ik ook nog een skiplink toegevoegd waarmee de wereldkaart overgeslagen kan worden. 
+
+### Donderdag
+Ik begon de dag vandaag met een workshop over privacy, toegankelijkheid en HTML van Vasilis. Uit deze workshop kwam wel wat interessants. De Visduerbel slaat natuurlijk veel soorten data op van mensen, maar vanaf wanneer is dit echt een privacy probleem, en moet je hier geen cookies voor gebruiken? Dit wil ik graag morgen bespreken met de opdrachtgever om te zien hoe hun hier tegenaan kijken.
+
+Daarna heb ik wat tips gekregen over de toegankelijkheid van mijn wereldkaart. Hij kwam met het idee om misschien een onzichtbare ordered list te maken voor screenreader gebruikers, zodat ze makkelijk door de hele lijst heen kunnen lopen als ze dit willen, hier moet ik nog een beetje meer onderzoek naar gaan doen, maar het is zeker iets om over na te denken.
+
+
 

@@ -13,6 +13,16 @@ Ik zal mij dit project op de komende onderwerpen focussen binnen het ontwerpen e
 1. Planning
 1. Documentatie
 
+## Workshops
+Week 1:
+- Product testen met Leonie (Volgensmij)
+- Github branchen met Victor
+
+<br>
+Week 2:
+- Code reviewen met Victor
+- WCAG & Wetgeving met Leonie
+
 ## Start
 
 ### Leerdoelen:
@@ -83,5 +93,228 @@ Door genoeg van deze svg's te combineren (van lijnen, opvulling en capsules naar
 // Chart + Tooltip <br>
 <img width="1700" height="525" alt="image" src="https://github.com/user-attachments/assets/e3f960c0-9797-4be7-a861-46559e1d2ea3" />
 
+### Gesprek met Cyd
+Tijdens het gesprek met Cyd hebben wij ons werk getoont en onderbouwt. Hoewel dit gesprek soepel liep hebben wij vrijwel meteen gehoord dat we het niet goed genoeg hadden voorbereid. Wij gingen eigenlijk het gesprek in zonder enige presentatie of voorbereiden met de gedachte dat het een normaal gesprek was. Daarnaast hebben wij individueel ons werk laten zien en kregen wij hier feedback op: <br>
+* Mats, header emoji werkt niet op windows
+* Rafi, vis van seizoen Komt direct uit design, andere manier veel interessanter Leuke scroll animation! text alignment klopt niet
+* Diego, beste tijdstip Het lijkt nu op allebei de charts gebruik anchor positioning voor de popup van elke bar chart een button maken of iets accassibility proof gebruiker wat betekent de Y as
+* Vis foto van de maan, Jacco niet helemaal de opdracht, foto's zijn hadngekozen let bij de label op toegankelijkheid, gebruik ook een vervangende naam voor elke vis is een spotify wrapped wel leuk!
+* Header gewoon weg laten en logo laten staan header past op dit moment ook niet
+* Als je een framework gebruikt kan je simpel een component maken en die hergebruiken Wijk vooral af van het design
+* code aanleveren op github - met uitleg van elke sectie, of toegankelijkheid hebt getest
+* blauwe kleur mag gebruikt worden, maar hou het subtiel
+<br><br>
+Ik moest meer focussen op het re-designen van het grafiek. Op dit moment heb ik heel erg de designs gebruikt van het originele figma besand, maar Cyd verwacht iets creatievers en nieuws. Zelf ben ik verder gaan brainstormen en ben ik op het volgende gekomen: <br>
+- Het grafiek heeft een onder water thema, hier zie je de bodem van een gracht/oceaan
+- Inplaats van een simpele kleur om de values te tonen wil ik zeewier of koraal gebruiken om de hoogte aan te tonen.
+- Ik wil zowel vissen als bubbles rond laten zweven/zwemmen om wat meer detail te tonen
+- Ik wil meerdere values tonen (bijvoorbeeld uploadedFisg en dismissedUpload, nog niet final), dit wil ik dat doen in combinatie met de bodem en het zeewier/koraal.
 
+## Week 2
+Ik ben week 2 begonnen het met opnieuw bedenken en redesignen van het grafiek. Vorige week heb ik al gebrainstormed en deze week wil ik ddit uitwerken. Voordat ik het ging uitwerken in HTML ben ik eerst gaan designen in Figma. Dit heb ik gedaan omdat het uitwerken van een design in `d3.js` best ingewikkeld is en veel verschillenden `attributes` gebruiken waardoor ik uren kan verliezen. Ik heb het oude design gebruikt in Figma ne deze om getoverd tot een gloed nieuw design die nog wel gebruik maakt van de huisstijl kleuren. Daarnaast heb ik aan Cyd gevraagd of ik de blauwe kleur in de huisstijl mocht gebruiken, haar antwoord hierop was: <br><br>
+"Het mag, maar probeer geen grote onderdelen te vullen met blauw. Het laden tussen de pagina's hebben een water vul animatie en deze valt weg als er veel blauw op de pagina aanwezig is." <br><br>
+Om dit te voorkomen heb ik gebruikt gemaakt van een gradient tussen de blauw kleur en de donker groene kleur, zo heb ik het effect van licht van het oppervlakte van het water, maar ook het donkere van de bodem van de gracht: <br><br>
+// Figma uitwerking: <br><br>
+<img width="1022" height="693" alt="image" src="https://github.com/user-attachments/assets/bf386f8c-61de-4799-bef0-40494dd3bedc" />
+<br><br>
+Nadat ik deze uitwerking met mijn team heb besproken ben ik gelijk gaan coderen in HTML, CSS en Javascript. Hoewel ik het vorige grafiek best goed heb uitgewerkt met `d3.js` was dit een nieuwe soort uitdaging. Ik moest niet aleen de colommen weer aan elkaar vast maken, maar ook werken met animaties. Ik ben begonnen met de colommen aan elkaar vast connecten en deze een gradient achtergrond te geven, maar een gradient achtergrond kan niet zoals met de normale `linear-background` in CSS, dit moet handmatig worden gedaan met `d3.js` sinds het een svg is:
+``` 
+const svg = d3.select("#chart")
+     .append("svg")
+     .attr("viewBox", `0 0 ${baseWidth} ${baseHeight}`)
+     .append("g")
+     .attr("transform", `translate(${margin.left},${margin.top})`);
 
+const defs = svg.append("defs");
+
+defs.append("clipPath")
+     .attr("id", "chart-clip")
+     .append("rect")
+     .attr("width", width)
+     .attr("height", height);
+
+const bgGradient = defs.append("linearGradient")
+     .attr("id", "bg-gradient")
+     .attr("x1", "0%").attr("y1", "0%")
+     .attr("x2", "0%").attr("y2", "100%");
+
+bgGradient.append("stop").attr("offset", "0%").attr("stop-color", "var(--color-blue-green)");
+bgGradient.append("stop").attr("offset", "100%").attr("stop-color", "var(--color-dark-green)");
+``` 
+<br><br>
+Deze code was ebst complex om te vinden en ik heb veel moeten zoeken en proberen totdat ik de juiste attributes had gevonden, maar uiteindelijk was het resultaat wel een mooie gradient. De CSS optie werkt niet omdat het (technisch gezien) een `svg` is, deze kan je niet aanpassen met een `linear-background` maar alleen met een `fill` en die kun je alleen een gradient geven met javascript (met hoe ik het gebruik). <br><br>
+
+Daarna ben ik verder gegaan met het uitwerken van de data doormiddel van zeewier en de bodem, dit was een flinke uitdaging en ik heb hier ook gebruik gemaakt van Gemini omdat ik dit echt niet alleen kon (leerdoel). Hoewel het in het begin niet helemaal voelde als mijn eigen code heb ik het wel eigen gemaakt door het flink aan te passen naar mijn eigen wensen. Om het zeewier voor elkaar te krijgen moest ik de eerder gefetchte data omzetten naar zeewier dat dynamisch is in lengte, hiervoor heb ik de volgende code gebruikt: <br><br>
+```
+const seaweedClip = defs.append("clipPath").attr("id", "seaweed-clip");
+
+    const clipPoints = [
+        { hour: visibleHours[0].hour, uploadedFish: visibleHours[0].uploadedFish, total: visibleHours[0].total, edgeX: 0 },
+        ...visibleHours.map(data => ({ ...data, edgeX: x(data.hour) + x.bandwidth() / 2 })),
+        { hour: visibleHours[visibleHours.length - 1].hour, uploadedFish: visibleHours[visibleHours.length - 1].uploadedFish, total: visibleHours[visibleHours.length - 1].total, edgeX: width }
+    ];
+
+    seaweedClip.append("path")
+        .datum(clipPoints)
+        .attr("d", d3.area()
+            .x(data => data.edgeX)
+            .y0(0)
+            .y1(data => y(data.uploadedFish || 0))
+            .curve(d3.curveBasis)
+        );
+
+    const seaweedContainer = svg.append("g").attr("clip-path", "url(#seaweed-clip)");
+
+    // visibleHours.forEach(createColumn)
+    visibleHours.forEach((data, hourIdx) => {
+        const colX = x(data.hour) + x.bandwidth() / 2;
+        const fishValue = data.uploadedFish || 0;
+        const groundY = y(fishValue);
+        const topY = y(data.total);
+        const seaweedHeight = Math.max(groundY - topY, 0);
+
+        const dismissedValue = data.dismissedUploading || 0;
+        const seaweedCount = dismissedValue > 0 ? Math.min(Math.max(Math.floor(dismissedValue / 500), 2), 6) : 0;
+
+        for (let i = 0; i < seaweedCount; i++) {
+            const offsetWidth = (i - (seaweedCount / 2)) * (x.bandwidth() / (seaweedCount + 1));
+            const bladeX = colX + offsetWidth;
+            const dynamicTopY = groundY - (seaweedHeight * (0.8 + (i % 3) * 0.1));
+
+            const seaweedPoints = [
+                [bladeX, groundY + 100],
+                [bladeX - (10 - i * 2), groundY - (seaweedHeight * 0.35)],
+                [bladeX + (10 - i * 2), groundY - (seaweedHeight * 0.65)],
+                [bladeX + (Math.sin(hourIdx + i) * 4), dynamicTopY]
+            ];
+
+            const lineGenerator = d3.line().curve(d3.curveBasis);
+
+            const colorVariants = [
+                "var(--color-purple)",
+                "var(--color-pink)"
+            ];
+            const bladeColor = colorVariants[i % colorVariants.length];
+
+            seaweedContainer.append("path")
+                .attr("d", lineGenerator(seaweedPoints))
+                .attr("fill", "none")
+                .attr("stroke", bladeColor)
+                .attr("opacity", 0.6)
+                .attr("stroke-width", isMobile ? 4 : 8)
+                .attr("stroke-linecap", "round")
+                .attr("z-index", 0);
+        }
+    });
+```
+<br><br>
+Deze code zorgt ervoor dat de lengte van het zeewier dynamisch wordt aangemaakt, maar zorgt er ook voor dat er een kleine data-lijn wordt aangemaakt zodat je sneller en gemakkelijker kan zien dat het hier om een grafiek gaat. De kleuren heb ik aangegeven met variabele uit de CSS sinds deze de huisstijl beter volgen, maar om het wat beter op het oog te laten vallen heb ik een kleine opacity verandering toegevoegd (Nog niet eind beslissing). De hoogte van het zeewier bepaald ik door de hoogte te berekenen vanaf te top van het grafiek. Ik berekent met `const dynamicTopY = groundY - (seaweedHeight * (0.8 + (i % 3) * 0.1));` het zeewier apart van de value van de bodem (sinds deze zin eigen value van `uploadedFish` heeft). Dat in combinatie met de seaweedHeight die ik eerder bereken met `const seaweedHeight = Math.max(groundY - topY, 0);` en wat andere values (die voornamelijk zijn ingevult door steeds een andere value in de voeren en weer te testen) is het zeewier zo accuraat als ik mogelijk kon maken. <br><br>
+
+Om het grafiek wat meer tot leven te brengen heb ik ook animaties toegevoegd doormiddel van bubbels en zwemmen vissen. Omdat ik dit met `d3.js` moet doen heb ik mijzelf gelimiteerd om het eerst te leren en daarna pas complexere animaties te maken (week 3). Hoewel ik al bekent ben met animaties en objecten toevoegen via javscript, was het niet met `svg`'s en  `d3.js`. Om dit te doen heb ik ook hulp gevraagt aan Gemini en heb ik mijn code eigen gemaakt. Ik heb twee functies gemaakt die allebei vrijwel dezelfde werking hebben maar dan met andere eind punten: `function initFishAnimation()` en `function initBubbleAnimation()`. Beide deze functies maken op dezelfde manier objecten aan, maar de uitwerking is anders sinds zij andere start punten hebben (horizontale en verticale as) en andere `svg` uitwerkingen hebben. <br><br>
+
+Voordat ik de `initFishAnimation` kon maken moest ik eerst de vis uitwerken in svg, ik heb dit eerst geprobeert met svg tools online, maar elke keer kwam er een vorm uit die helemaal niet leek op een vis, dus uiteindelijk heb ik aan geminin gevraagt om mijn bestaande svg code aan te passen naar dit: 
+<br><br>
+```
+function createFishPath() {
+    return "M0,6 C5,3 13,0 25,0 C32,0 40,5 45,8 L55,2 L52,10 L55,18 L45,12 C40,15 32,20 25,20 C13,20 5,17 0,14 C-3,12 -3,8 0,6 Z";
+}
+```
+<br><br>
+Daarna kon ik verder werken aan het uitwerken van beide animaties, hoewel deze ook met Gemini (gedeeltelijk) zijn gemaakt, begrijp ik elk stukje code en weer ik precies hoe het werkt, dit is mijn uitwerking: <br><br>
+
+```
+function initBubbleAnimation(svg, width, height, isMobile) {
+    const floatingGroup = svg.append("g")
+        .attr("class", "bubble-layer")
+        .attr("clip-path", "url(#chart-clip)")
+    
+    const numberOfBubbles = isMobile ? 15 : 20;
+
+    for(let i = 0; i < numberOfBubbles; i++) {
+        const bubble = floatingGroup.append("circle")
+            .attr("class", "individual-bubble")
+            .attr("fill", "rgba(255, 255, 255, 0.5)")
+            .attr("stroke", "rgba(255, 255, 255, 0.3)")
+            .attr("stroke-width", 1)
+
+        animateSingleBubble(bubble, width, height);
+    }
+
+    function animateSingleBubble(bubbleInstance, width, height) {
+        const radius= 2 + Math.random() * 6;
+        const startX = Math.random() * width;
+        const startY = height + 20;
+        const endY = -20;
+        const duration = 4000 + Math.random() * 5000;
+        const drift = (Math.random() * 40 -20);
+        const scale = 0.5 + Math.random() * 0.5;
+
+        bubbleInstance
+            .attr("cx", startX)
+            .attr("cy", startY)
+            .attr("r", radius)
+            .attr("opacity", 0.6)
+            .transition()
+            .duration(duration)
+            .ease(d3.easeLinear)
+            .attr("cx", startX + drift)
+            .attr("cy", endY)
+            .attr("r", radius * scale)
+            .attr("opacity", 0)
+            .on("end", () => {
+                animateSingleBubble(bubbleInstance, width, height);
+            });
+    }
+}
+
+function initFishAnimation(svg, width, height, isMobile) {
+    const fishGroup = svg.append("g")
+        .attr("class", "fish-layer")
+        .attr("clip-path", "url(#chart-clip)");
+
+    const numberOfFish = isMobile ? 3 : 5;
+    
+    for (let i = 0; i < numberOfFish; i++) {
+        const fish = fishGroup.append("path")
+            .attr("d", createFishPath())
+            .attr("fill", "var(--color-dark-green)")
+            .attr("stroke-width", 1.5)
+            .attr("class", "individual-fish")
+            .attr("opacity", 0.75);
+
+        animateSingleFish(fish);
+    }
+
+    function animateSingleFish(fishInstance) {
+        const direction = Math.random() > 0.5 ? 1 : -1;
+        const startX = direction === 1 ? -45 : width + 5;
+        const endX = direction === 1 ? width + 5 : -45;
+
+        const randomY = 50 + Math.random() * (height * 0.7);
+        const duration = 9000 + Math.random() * 3000;
+        const scale = 0.4 + Math.random() * 0.5;
+
+        const flipTransform = direction === -1 ? `scale(1, 1)` : `scale(-1, 1)`;
+
+        fishInstance
+            .attr("transform", `translate(${startX}, ${randomY}) ${flipTransform} scale(${scale})`)
+            .transition()
+            .duration(duration)
+            .ease(d3.easeLinear)
+            .attr("transform", `translate(${endX}, ${randomY + (Math.random() * 60 - 30)}) ${flipTransform} scale(${scale})`)
+            .attr("z-index", direction === 1 ? 1 : -1)
+            .on("end", () => {
+                animateSingleFish(fishInstance);
+            });
+    }
+}
+```
+
+<br><br>
+
+// Grafiek + nieuw design <br>
+<img width="1611" height="788" alt="image" src="https://github.com/user-attachments/assets/e9c0d41e-7613-4aca-91f0-0429607d1d03" />
+<br><br>
+
+// Grafiek + nieuw design + hover <br>
+<img width="1423" height="640" alt="image" src="https://github.com/user-attachments/assets/e6eb5b1e-0d1c-42b7-a5fd-7a50ffca80c1" />

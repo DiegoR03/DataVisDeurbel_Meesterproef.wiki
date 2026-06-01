@@ -234,6 +234,7 @@ header emoji van land-vlag werkt niet op windows
 * De text alignment klopt niet
 
 ### Het beste tijdstip van seizoen
+<img width="1700" height="525" alt="image" src="https://github.com/user-attachments/assets/e3f960c0-9797-4be7-a861-46559e1d2ea3" />
 * Het lijkt nu op allebei de charts
 * Gebruik anchor positioning voor de popup
 * Maak van elke bar chart een button of iets dat accessibility-proof is

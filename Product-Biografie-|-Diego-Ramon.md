@@ -14,14 +14,17 @@ Ik zal mij dit project op de komende onderwerpen focussen binnen het ontwerpen e
 1. Documentatie
 
 ## Workshops
-Week 1:
+### Week 1:
 - Product testen met Leonie (Volgensmij)
 - Github branchen met Victor
-
-<br>
-Week 2:
+<br><br>
+### Week 2:
 - Code reviewen met Victor
 - WCAG & Wetgeving met Leonie
+<br><br>
+### Week 3
+- Javascript voor gevorderde met Jad
+- 
 
 ## Start
 

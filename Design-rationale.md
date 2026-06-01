@@ -226,6 +226,7 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 * blauwe kleur mag gebruikt worden, maar hou het subtiel
 
 ### Bewegende header
+<img width="830" height="323" alt="Screenshot 2026-05-21 at 15 10 43" src="https://github.com/user-attachments/assets/393f984a-726f-415e-a1b7-890631a3ceae" />
 header emoji van land-vlag werkt niet op windows
 
 ### Vis van het seizoen

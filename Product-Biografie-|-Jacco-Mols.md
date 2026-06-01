@@ -7,6 +7,15 @@
 
 Bij dit project wil ik me graag richten op de usability en toegankelijkheid van de website. Vaak richt ik me gelijk op de code of het ontwerp, maar sta ik niet eerst stil bij de gebruiker.
 
+## Gevolgde Workshops
+### Week 1
+* Sanne: Begrijpen van opdrachtgever en toegankelijkheid
+* Cyd: Samenwerken in Github voor beginners
+
+### Week 2
+* Leonie: toegankelijkheid en WCAG
+* Victor: samenwerken in code
+
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
 
@@ -58,7 +67,7 @@ Ik had bijvoorbeeld bedacht om een meer interactie toe te voegen aan de website 
 
 Het principe van dit spel in elkaar zetten was niet heel erg moeilijk, door mijn nieuwe ervaring opgedaan bij deze minor had ik dat vrij snel in elkaar gezet. Om de data achter de schermen goed te krijgen was wel een uitdaging. In de data zijn de snapshots de foto's die de mensen van de vissen hebben gemaakt. Elke snapshot heeft een visnaam img url en een likelyhoodoffish, dus hoe groot de kans is dat er een vis is. Het was prima gelukt om de foto's te filteren op de visnamen, waardoor je de onbekende foto's niet meer ziet. Ook was het gelukt om een willekeurige foto op te halen door Math.floor en Math.random. Wat tegen viel, was het feit dat de likelyhoodoffish niet goed werkte. De meeste data objecten hebben een likelyhoodoffish van 0.3183742345, dus als ik filter op 0.5 krijg ik geen foto's. Daarom heb ik gefilterd op 0.345, zodat ik wel genoeg vissen krijg en de hele lage nummers er niet meer zijn. Gelukkig had Victor mij geholpen tijdens zijn workshop, waar hij snel liet zien hoe je kan filteren op likelyhoodoffish. Alsnog krijg je foto's te zien waar geen vissen op staan, dit betekent dat je no steeds foto's krijgt te zien zonder vissen erop.
 
-<img width="1411" height="808" alt="m-guessing-game-code" src="https://github.com/user-attachments/assets/95cc2623-2a55-4f94-9e3c-53e8d3b74ee8" />
+<img width="1080" height="808" alt="m-guessing-game-code" src="https://github.com/user-attachments/assets/95cc2623-2a55-4f94-9e3c-53e8d3b74ee8" />
 
 Op vrijdag hebben we voor het eerst onze concepten getest bij de opdrachtgever Studio Moan. Ze waren over het algemeen wel positief over onze concepten en vonden dat we hier zeker verder op kunnen bouwen. 
 

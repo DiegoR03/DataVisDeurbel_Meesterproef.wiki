@@ -242,6 +242,7 @@ header emoji van land-vlag werkt niet op windows
 * Het is niet duidelijk wat de Y as van de chart betekent
 
 ### Vis foto van de maand
+<img width="1080" height="500" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
 * Foto's worden op de hand uitgekozen
 * Let bij een label op toegankelijkheid
 * gebruik ook een vervangende naam voor elke vis

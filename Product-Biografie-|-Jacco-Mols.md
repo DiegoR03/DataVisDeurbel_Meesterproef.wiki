@@ -1,5 +1,3 @@
-# Product Biografie Jacco Mols
-
 ## Mijn leerdoelen
 1. Ik wil graag goed worden in het presenteren van mijn werk aan de opdrachtgever en/of de klant die ik heb gemaakt binnen het groepje.
 2. Beter worden in het nadenken over de toegankelijkheid van de website, dus bijvoorbeeld de navigatie, contrast, responsiveness. Ik denk dat ik hier meer ontwerp voor de gebruiker.

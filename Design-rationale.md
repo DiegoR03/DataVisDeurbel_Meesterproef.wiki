@@ -251,7 +251,10 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 * gebruik ook een vervangende naam voor elke vis
 * Een soort Spotify wrapped is wel een leuk alternatief idee 
 
+Uit de eerste test met Cyd bleek dat we nog te veel aan het ontwerpen zijn volgens de originele website. Het was van belang dat we nog bij elke sectie even terug keken naar het idee en ontwerp om nog met iets te komen dat nieuwer en origineler is. Verder waren we wel erg goed op weg in de back-end en was het ontwerp erg volgens de huisstijl.
+
 ## Week 2 test bij Studio Moan - Utrecht
+In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. Hieruit hebben erg veel nuttige feedback kunnen krijgen voor onze tweede versie
 
 ### Wereld map
 <img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
@@ -284,10 +287,10 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 <img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 58" src="https://github.com/user-attachments/assets/94d5a658-c85c-443b-81eb-8656998e1472" />
 
 * Geweigerde uploads niet perse nodig om te zien, is niet nuttig voor de bezoeker. 
-* ⁠moet net wat meer in de huisstijl, is net iets te 'spongebob'. 
-* ⁠idee van de grafiek is leuk
-* dag en nacht dingen erbij, van licht naar donker in kleur 
-* tekst pijltje moet een gewoom pijltje zijn 
+* ⁠Moet net wat meer in de huisstijl, is net iets te 'spongebob'. 
+* ⁠Idee van de grafiek is leuk
+* Dag en nacht dingen erbij, van licht naar donker in kleur 
+* Tekst pijltje moet een gewoon pijltje zijn 
 
 ### Kan jij deze vis raden
 <img width="1200" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
@@ -301,6 +304,16 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 * ⁠Leg uit wat een vis is, of een feitje over de vis.
 * Linken met Vis van het seizoen
 
+Uit deze test hebben we erg goede ontwerp punten gekregen waar we ons de volgende week op kunnen richten. De wereldkaart willen we graag aanpassen zodat de top 3 drukste landen worden getoond. Verder willen we graag gericht werken zodat we de vis van het seizoen en visfoto van de maand samen kunnen voegen. Hierin kan je leuke feitjes zien over elke vis in bijvoorbeeld een pop-over of aparte pagina. 
+
+## Week 3
+...
+
+## Week 4
+...
+
+## Week 5
+..
 ## De WCAG eisen
 
 ### Onderzoek web content accessibility guidelines

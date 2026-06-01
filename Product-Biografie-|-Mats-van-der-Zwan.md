@@ -74,7 +74,28 @@ Daarna heb ik wat tips gekregen over de toegankelijkheid van mijn wereldkaart. H
 
 Hierna ben ik nog aan de slag gegaan met een debrief schrijven voor Studio Moan voor ons ontmoetingsgesprek voor morgen. Dan krijgen we meteen te horen of alles klopt wat wij denken, of dat er toch nog iets is wat niet klopt. Op die manier kunnen we dan eventuele problemen nog aanpassen/aanvullen. 
 
-Het laatste wat we vandaag hebben gedaan was de weekly nerd waarbij we op bezoek gingen bij Q42.
+Het laatste wat we vandaag hebben gedaan was de weekly nerd waarbij we op bezoek gingen bij Q42. Hier heb ik veel notities gemaakt die terug te lezen zijn in mijn meesterschaps blog.
 
+### Vrijdag
+Vandaag was de dag dat we eindelijk de opdrachtgever gingen ontmoeten. Dit was in Utrecht bij Studio Moan. Nadat wij aankwamen en goed werden ontvangen gaven we een kleine presentatie. Hierin stelden wij ons voor, gaven we nog een kleine debrief (deze hadden we de dag van tevoren al opgestuurd), onze eerste itteratie, tweede iteratie en wat onze planning is voor komende week. Tijdens de presentatie hebben we goede, uitgebreide feedback gekregen van de opdrachtgever. Deze weet heel goed wat hij wel of niet wilt, wat het voor ons eigenlijk wel duidelijker maakt. Voor mijn feedback op de wereldkaart heb ik het volgende gekregen:
 
+- Lijst naast de wereld map
+⁠- Zo kunnen mensen er snel langs
+⁠- Legenda nieuwe plaatsing
+- ⁠Skip button meer bij de section houden 
+- ⁠Ongemakkelijk gevoel over arme landen
+- Achtergrond is wit, maar landen ook
+- ⁠Indeling hoe je het laat zien en wat je laat zien nog even veranderen
+- ⁠Mist interactie gevoel
+- ⁠Misschien per continent
+- ⁠Mist een beest "Visdeurbel saus feeling?"
+⁠- Text niet gecentreerd houden, is een no go
+
+Dit is veel feedback, maar dat is juist super fijn, want zo kan ik verder met itereren. 
+
+Na het gesprek is het alweer tijd om naar huis toe te gaan, en volgende week beginnen we met een gesprek met Victor over de meeting met de opdrachtgever.
+
+## Week 3
+### Maandag
+We begonnen vandaag met een gesprek met Victor. Hierin hebben we even besproken hoe het ging bij de opdrachtgever en lieten we ook zien wat we hebben gepresenteerd. Hierbij hebben we de feedback verteld die we erbij kregen en een beetje gespard over wat de vervolg stappen zijn. 
 

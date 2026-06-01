@@ -63,7 +63,7 @@ Ik had bijvoorbeeld bedacht om een meer interactie toe te voegen aan de website 
 
 <img width="980" height="754" alt="m-proces-guessing-game" src="https://github.com/user-attachments/assets/5063efda-7262-4849-9064-d5ff24255b25" />
 
-Om dit spel toegankelijker te maken voor meer mensen heb ik ervoor gezorgd om dat je door de antwoord opties heen te navigeren met je pijltjes en tab toetsen. Als een vis de focus state heeft kan je op enter drukken om met deze optie te beantwoorden.
+Om dit spel toegankelijker te maken voor meer mensen heb ik ervoor gezorgd om dat je door de antwoord opties heen te navigeren met je pijltjes en tab toetsen. Als een vis de focus state heeft kan je op enter drukken om met deze optie te beantwoorden. Bij de workshop van Leonie over toegankelijkheid en WCAG kreeg ik ook het idee om het spel anders te maken voor mensen die een screenreader gebruiken, je krijgt dan bijvoorbeeld een paar hints over de vis waaruit je de vis kan raden.
 
 <img width="1493" height="500" alt="m-proces-guessing game-2" src="https://github.com/user-attachments/assets/1df4d05f-7b58-43c0-9b30-37d79ab94502" />
 

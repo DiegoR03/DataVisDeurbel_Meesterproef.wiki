@@ -36,18 +36,58 @@
 # Debriefing
 
 ## Opdrachtgever
-De opdrachtgever voor de Visdeurbel is een project van de gemeente Utrecht, Hoogheemraadschap De Stichtse Rijnlanden (HDSR) en Mark van Heukelum van Dutch Wall Fish. Gemeente Utrecht en en HDSR zorgen voor het beheer en de kwaliteit van het water in de Vecht, de Kromme Rijn en de Utrechtse grachten.
+De opdrachtgever voor de Visdeurbel is een project van de gemeente Utrecht,
+Hoogheemraadschap De Stichtse Rijnlanden (HDSR) en Mark van Heukelum van Dutch Wall
+Fish. Gemeente Utrecht en en HDSR zorgen voor het beheer en de kwaliteit van het water
+in de Vecht, de Kromme Rijn en de Utrechtse grachten.
+
+* Contactpersonen: Peter Stekelenburg en Paul van de Kant
+* Bereikbaarheid: info@studiomoan.nl
+* Contactmomenten: De meetings vinden fysiek plaats bij Studio Moan in Utrecht.
 
 ## De opdracht in het kort
-De opdrachtgever wil voor de visdeurbel verschillende data visualisaties van de verworven data zien, bij voorkeur als one-pager. De pagina wordt dan geïntegreerd in de bestaande website. De website moet volledig toegankelijk zijn volgens de WCAG richtlijnen (WCAG A). Ook wordt de website vanuit de hele wereld bezocht, daarom moeten we ook nadenken over performance. De website moet natuurlijk ook volledig responsive zijn.
+De opdrachtgever wil voor de visdeurbel verschillende data visualisaties van de verworven data zien, bij voorkeur als one-pager. De pagina wordt dan geïntegreerd in de bestaande website. De website moet volledig toegankelijk zijn volgens de WCAG richtlijnen (WCAG A compliance). Ook wordt de website vanuit de hele wereld bezocht, daarom moeten we ook nadenken over performance. De website moet natuurlijk ook volledig responsive zijn.
 
-## Design challenge
-Hoe kunnen we met de verzamelde data van de Visdeurbel een zo leuk en goed mogelijk beeld geven van de staat van de Utrechtse wateren en hoe de Visdeurbel dit jaar is gebruikt.
+## Aanleiding
+Ieder voorjaar zwemmen er duizenden vissen dwars door de grachten en singels van Utrecht Naar de Kromme Rijn, op zoek naar een plek om zich voort te planten. Visdeurbel.nl laat mensen live meekijken bij de sluis en vissen helpen door op een digitale bel te drukken. Wat begon als speels experiment, groeide razendsnel uit tot een publieksfavoriet met miljoenen bezoekers. De visdeurbel in Utrecht trekt elk jaar miljoenen kijkers, dit jaar hebben ze data verzameld bij elke druk op de deurbel. Aan het einde van het visdeurbel seizoen (dat loopt van maart tot en met 1 juli) willen ze met de verzamelde data meerdere data visualisaties maken.
+
+## Design challenge en doelgroep
+Hoe kunnen we met de verzamelde data van de Visdeurbel een zo leuk en goed mogelijk beeld geven van de staat van de Utrechtse wateren en hoe de Visdeurbel dit jaar is gebruikt?
 
 * Als trouwe kijker van de Visdeurbel wil ik zien hoe anderen, en ik, de Visdeurbel hebben gebruikt, zodat ik kan nagenieten van het Visdeurbel seizoen.
 * Als gemeente Utrecht wil ik laten zien hoe populair de Visdeurbel is, zodat we kunnen laten zien hoe met behulp van de Visdeurbel Utrecht op de kaart wordt gezet.
 * Als ecoloog wil ik interessante data over de vissen laten zien, zodat mensen meer leren over de vissen in de Utrechtse wateren.
 
+## Waarom zijn wij de juiste mensen voor dit project?
+Wij als team hebben interesse in design, front-end development en datavisualisatie. Zo hebben Mats en Rafi al eerder de minor ‘datavisualisation’ gevolgd aan de Hogeschool Van Amsterdam. Hierdoor kunnen wij zowel de technische als de visuele kant van het project ontwikkelen. Diego heeft een eerder project gevolgd waar hij data moest verwerken op de front-end. Daarnaast werken wij volgens een georganiseerde aanpak en met strakke afspraken.
+
+Door onze interesse in gebruiksvriendelijkheid en storytelling willen wij data niet alleen
+correct weergeven, maar ook begrijpelijk en aantrekkelijk maken voor een breed publiek.
+
+## Wat gaan wij opleveren?
+Wij als team ontwikkelen een interactieve webpagina waarop de verschillende data van de
+Visdeurbel op verschillende manieren visueel wordt weergegeven aan de hand van
+datavisualisaties in de huisstijl van de Visdeurbel.
+
+Dit kan zijn:
+- Interactieve datavisualisaties
+- Mooie vormgegeven charts met een echte Visdeurbel stijl.
+- Responsive en toegankelijke visualisaties.
+
+Tijdens het project wordt verder onderzocht welke visualisaties relevant zijn voor de
+opdrachtgever.
+
+## Technische Aanpak
+De visualisaties worden ontwikkeld met HTML, CSS, JavaScript en D3.js. Hierbij werken wij
+modulair en houden wij rekening met performance, responsiveness en toegankelijkheid.
+
+## Randvoorwaarden
+- De visualisaties worden ontwikkeld voor gebruik binnen een webomgeving.
+- Toegankelijkheid en responsive design worden meegenomen binnen het ontwerp- en ontwikkelproces.
+- De opdrachtgever levert alle benodigdheden aan, zoals data en content.
+- De visualisaties moeten begrijpelijk zijn voor zowel technische als niet-technische gebruikers.
+- Er moet echte data worden gebruikt binnen de website, geen statische vormen of foto’s om de data te weergeven.
+- De webpagina moet de huisstijl aanhouden zonder uitzonderingen.
 
 # Code conventions voor dit project
 

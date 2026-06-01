@@ -214,6 +214,7 @@ Elke PR bevat:
 
 # Verantwoording ontwerp
 
+## Week 1
 
 ## De WCAG eisen
 

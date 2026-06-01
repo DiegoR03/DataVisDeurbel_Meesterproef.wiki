@@ -7,22 +7,6 @@
 
 Bij dit project wil ik me graag richten op de usability en toegankelijkheid van de website. Vaak richt ik me gelijk op de code of het ontwerp, maar sta ik niet eerst stil bij de gebruiker.
 
-Maandag 18 mei
-* Met team onderzoek gevoerd naar visdeurbel website en debriefing voorbereid
-* Gesprek met Coach
-* Debriefing met Cyd, omdat opdrachtgever helaas niet kon
-
-Dinsdag 19 Mei
-* Meeting met team online. volgende stappen besproken en taak verdeling
-* WCAG onderzoek
-* Schetsen & brainstormen van datavisualisatie
-
-Woensdag 20 Mei
-* schetsen omgezet in figma ontwerpen
-* Basis structuur html aangemaakt
-* Workshop gevolgd van Cyd over Technisch samenwerken in Github
-* Begin van data ophalen voor snapshot foto's
-
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
 
@@ -58,10 +42,26 @@ Aan het begin van de week zijn we begonnen met een gesprek samen met onze coach.
 
 <img width="1500" height="1000" alt="Vis-coach-gesprek-notes" src="https://github.com/user-attachments/assets/41e9f797-6d78-4cc5-81b4-43025786656f" />
 
-De punten waar we ons meer op willen richten zijn: 
+De punten waar we ons meer op willen richten voor deze week zijn: 
 * Beter voorbereiden op de presentatie aan de opdrachtgever
 * Terug kijken naar de notities van de vorige test
 * Ons goed richten op de communicatie met de opdrachtgever
 * Werken met een betere structuur
 
-Na het gesprek hebben terug gekeken naar de feedback van vorige week. Een groot deel hiervan ging over het feit dat we te veel de originele website aan het na maken zijn. Daarom hebben we goed nagedacht over creatievere ideeën voor de visualisaties. 
+Na het gesprek hebben terug gekeken naar de feedback van vorige week. Een groot deel hiervan ging over het feit dat we te veel de originele website aan het na maken zijn. Daarom hebben we goed nagedacht over creatievere ideeën voor de visualisaties. Uit onze brainstorm kregen we allemaal betere ideeën voor onze eigen onderdelen.
+
+Ik had bijvoorbeeld bedacht om een meer interactie toe te voegen aan de website door een spel onderdeel toe te voegen. In dit spel krijg je een willekeurige vis en moet je raden welke vis van het lijstje op de foto staat. Als je het hebt geraden, of op een van de vissen hebt geklikt, krijg je feedback waarin je kan zien of het antwoord goed of fout was, indien het fout was kan je ook het juiste antwoord zien. 
+
+<img width="980" height="754" alt="m-proces-guessing-game" src="https://github.com/user-attachments/assets/5063efda-7262-4849-9064-d5ff24255b25" />
+
+<img width="1493" height="734" alt="m-proces-guessing game-2" src="https://github.com/user-attachments/assets/1df4d05f-7b58-43c0-9b30-37d79ab94502" />
+
+Het principe van dit spel in elkaar zetten was niet heel erg moeilijk, door mijn nieuwe ervaring opgedaan bij deze minor had ik dat vrij snel in elkaar gezet. Om de data achter de schermen goed te krijgen was wel een uitdaging. In de data zijn de snapshots de foto's die de mensen van de vissen hebben gemaakt. Elke snapshot heeft een visnaam img url en een likelyhoodoffish, dus hoe groot de kans is dat er een vis is. Het was prima gelukt om de foto's te filteren op de visnamen, waardoor je de onbekende foto's niet meer ziet. Ook was het gelukt om een willekeurige foto op te halen door Math.floor en Math.random. Wat tegen viel, was het feit dat de likelyhoodoffish niet goed werkte. De meeste data objecten hebben een likelyhoodoffish van 0.3183742345, dus als ik filter op 0.5 krijg ik geen foto's. Daarom heb ik gefilterd op 0.345, zodat ik wel genoeg vissen krijg en de hele lage nummers er niet meer zijn. Alsnog krijg je foto's te zien waar geen vissen op staan, dit betekent dat je no steeds foto's krijgt te zien zonder vissen erop.
+
+<img width="1411" height="808" alt="m-guessing-game-code" src="https://github.com/user-attachments/assets/95cc2623-2a55-4f94-9e3c-53e8d3b74ee8" />
+
+Op vrijdag hebben we voor het eerst onze concepten getest bij de opdrachtgever Studio Moan. Ze waren over het algemeen wel positief over onze concepten en vonden dat we hier zeker verder op kunnen bouwen. 
+
+Voor mijn onderdeel was het idee in principe wel leuk, zodra je foto's ziet met een vis is het wel interessant om te raden welke vis het is, dit is dus niet altijd het geval. Daarnaast vond de opdrachtgever dat het ontwerp mensen niet uitnodigd om het spel te spelen, omdat het niet meteen duidelijk is. 
+
+Het bracht ons wel op het idee om een meer vis-gefocuste pagina of popover te maken, waar je leuke feitjes kan zien over de verschillende vissen. Bijvoorbeeld op welk uur de vissen actief zijn en dat je voorbeelden van foto's krijgt te zien die andere mensen hebben gemaakt. 

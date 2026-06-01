@@ -227,7 +227,8 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 
 ### Bewegende header
 <img width="830" height="323" alt="Screenshot 2026-05-21 at 15 10 43" src="https://github.com/user-attachments/assets/393f984a-726f-415e-a1b7-890631a3ceae" />
-header emoji van land-vlag werkt niet op windows
+
+* Header emoji van land-vlag werkt niet op windows
 
 ### Vis van het seizoen
 * Vis van seizoen ontwerp komt direct uit design, andere manier zou veel interessanter zijn
@@ -236,6 +237,7 @@ header emoji van land-vlag werkt niet op windows
 
 ### Het beste tijdstip van seizoen
 <img width="1700" height="500" alt="image" src="https://github.com/user-attachments/assets/e3f960c0-9797-4be7-a861-46559e1d2ea3" />
+
 * Het lijkt nu op allebei de charts
 * Gebruik anchor positioning voor de popup
 * Maak van elke bar chart een button of iets dat accessibility-proof is
@@ -243,6 +245,7 @@ header emoji van land-vlag werkt niet op windows
 
 ### Vis foto van de maand
 <img width="1080" height="500" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
+
 * Foto's worden op de hand uitgekozen
 * Let bij een label op toegankelijkheid
 * gebruik ook een vervangende naam voor elke vis
@@ -252,6 +255,7 @@ header emoji van land-vlag werkt niet op windows
 
 ### Wereld map
 <img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
+
 * ⁠Lijst naast de wereld map
 * ⁠Zo kunnen mensen er snel langs
 * ⁠Legenda nieuwe plaatsing

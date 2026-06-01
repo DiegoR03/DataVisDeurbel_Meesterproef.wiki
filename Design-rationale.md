@@ -214,7 +214,9 @@ Elke PR bevat:
 
 # Verantwoording ontwerp
 
-## week 1 test met cyd
+## week 1 test met Cyd
+We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van Studio Moan nog op vakantie waren. Uit deze test hebben we alsnog veel nuttige feedback en aandachtspunten gekregen waarop wij ons de vervolgweek op kunnen richten.
+
 ### Algemene feedback punten
 * Bereidt je test goed voor met vragen, debriefing laten zien en vertellen wat iedereen gaat doen. En maak een presentatie met je planning
 * Nog goed kijken naar wat er eigenlijk in de debriefing staat. Voorbereiding en vragen debriefing mag in een apart document. "Nieuwe functies" mag anders verwoord worden
@@ -222,7 +224,6 @@ Elke PR bevat:
 * Als je een framework gebruikt kan je simpel een component maken en die hergebruiken Wijk vooral af van het design
 * code aanleveren op Github - met uitleg van elke sectie, of toegankelijkheid hebt getest
 * blauwe kleur mag gebruikt worden, maar hou het subtiel
-
 
 ### Bewegende header
 header emoji van land-vlag werkt niet op windows
@@ -232,12 +233,19 @@ header emoji van land-vlag werkt niet op windows
 * Leuke scroll animatie
 * De text alignment klopt niet
 
-Diego, beste tijdstip Het lijkt nu op allebei de charts gebruik anchor positioning voor de popup van elke bar chart een button maken of iets accassibility proof gebruiker wat betekent de Y as
+### Het beste tijdstip van seizoen
+* Het lijkt nu op allebei de charts
+* Gebruik anchor positioning voor de popup
+* Maak van elke bar chart een button of iets dat accessibility-proof is
+* Het is niet duidelijk wat de Y as van de chart betekent
 
-Vis foto van de maan, Jacco niet helemaal de opdracht, foto's zijn hadngekozen let bij de label op toegankelijkheid, gebruik ook een vervangende naam voor elke vis is een spotify wrapped wel leuk!
+### Vis foto van de maand
+* Foto's worden op de hand uitgekozen
+* Let bij een label op toegankelijkheid
+* gebruik ook een vervangende naam voor elke vis
+* Een soort Spotify wrapped is wel een leuk alternatief idee 
 
-
-
+## Week 2
 
 ## De WCAG eisen
 

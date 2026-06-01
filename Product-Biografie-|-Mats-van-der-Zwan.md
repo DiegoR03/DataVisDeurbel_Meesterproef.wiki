@@ -99,3 +99,15 @@ Na het gesprek is het alweer tijd om naar huis toe te gaan, en volgende week beg
 ### Maandag
 We begonnen vandaag met een gesprek met Victor. Hierin hebben we even besproken hoe het ging bij de opdrachtgever en lieten we ook zien wat we hebben gepresenteerd. Hierbij hebben we de feedback verteld die we erbij kregen en een beetje gespard over wat de vervolg stappen zijn. 
 
+Na ons gesprek ben ik meteen aan de slag gegaan met het verwerken van de feedback en het aanpassen van de layout van de wereldkaart. Ik heb hier een lijst aan toegevoegd met de top drie landen en de styling heb ik van zowel de site als Figma gepakt. Het idee voor de layout heb ik van 'het journaal' gedeelte op de site van de Visdeurbel. Daarnaast hebben we het met elkaar gehad over het Figma bestand zelf, en hebben besloten om deze qua waardes lichtelijk te negeren en de site 1 op 1 qua waarden na te maken. Daardoor heb ik dus nu ook een grid gemaakt die perfect overeenkomt met de echte site. Daardoor kan het perfect geïntegreerd worden. Door deze aanpassingen klopt de grootte van de tekst nu ook ten opzichte van de site door ```clamp``` te gebruiken.
+
+<img width="1727" height="934" alt="Screenshot 2026-06-01 at 15 30 42" src="https://github.com/user-attachments/assets/621d0db7-734d-4183-a7c2-fe19d0963a16" />
+
+<img width="1258" height="689" alt="Screenshot 2026-06-01 at 15 31 09" src="https://github.com/user-attachments/assets/12b5fa73-5dbc-478d-895d-7112d9d0c9ad" />
+
+Als allerlaatste taak voor vandaag heb ik ervoor gezorgd dat mijn kaart nu ook samenwerkt met Astro. Hier zijn wij namelijk vandaag naartoe geswitched. 
+
+Helaas was dat alles waar ik vandaag tijd voor had. Morgen ga ik weer verder met de resterende feedback over de kaart zelf.
+
+
+### Dinsdag

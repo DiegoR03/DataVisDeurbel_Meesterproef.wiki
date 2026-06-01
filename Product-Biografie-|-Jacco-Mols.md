@@ -74,3 +74,9 @@ Op vrijdag hebben we voor het eerst onze concepten getest bij de opdrachtgever S
 Voor mijn onderdeel was het idee in principe wel leuk, zodra je foto's ziet met een vis is het wel interessant om te raden welke vis het is, dit is dus niet altijd het geval. Daarnaast vond de opdrachtgever dat het ontwerp mensen niet uitnodigd om het spel te spelen, omdat het niet meteen duidelijk is. 
 
 Het bracht ons wel op het idee om een meer vis-gefocuste pagina of popover te maken, waar je leuke feitjes kan zien over de verschillende vissen. Bijvoorbeeld op welk uur de vissen actief zijn en dat je voorbeelden van foto's krijgt te zien die andere mensen hebben gemaakt. 
+
+## Week 3
+
+In het begin van week 3 hebben we weer een meeting met onze coach gehad over hoe week 2 was gegaan. We hadden de presentatie van week 2 samen doorgenomen. Over het algemeen hebben we goede feedback gekregen van Victor over de presentatie en de werkzaamheden. Hij had ons ook aangeraden om Astro te gebruiken zodat je gemakkelijk componenten kan maken en hergebruiken. 
+
+In de middag hebben we dus ons project omgezet naar een Astro framework, wat uiteindelijk makkelijker was dan wij eerst hadden gedacht. Terwijl mijn teamgenoten heir druk mee bezig waren had ik nog de design Rationale aangevuld met de feedback van onze testrondes en uitkmosten daarvan.

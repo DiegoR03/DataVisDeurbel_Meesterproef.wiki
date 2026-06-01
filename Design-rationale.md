@@ -251,7 +251,7 @@ header emoji van land-vlag werkt niet op windows
 ## Week 2 test bij Studio Moan - Utrecht
 
 ### Wereld map
-<img width="1496" height="749" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
+<img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
 * ⁠Lijst naast de wereld map
 * ⁠Zo kunnen mensen er snel langs
 * ⁠Legenda nieuwe plaatsing
@@ -265,7 +265,7 @@ header emoji van land-vlag werkt niet op windows
 * Text niet gecentreerd houden, is een no go
 
 ### Vis van het seizoen
-<img width="1403" height="720" alt="Screenshot 2026-06-01 at 14 09 45" src="https://github.com/user-attachments/assets/c2ae4838-0fd7-483b-9cde-7e7f57b5845a" />
+<img width="1400" height="500" alt="Screenshot 2026-06-01 at 14 09 45" src="https://github.com/user-attachments/assets/c2ae4838-0fd7-483b-9cde-7e7f57b5845a" />
 
 * Nog niet af, WIP
 * ⁠Aquarium idee vinden ze vet. "Alsof je echt naar een gracht kijkt"
@@ -277,7 +277,7 @@ header emoji van land-vlag werkt niet op windows
 * ⁠Drag en drop idee om met de vissen de slepen. Daarna bijvoorbeeld terug laten zwemmen
 
 ### Beste tijdstip van het seizoen
-<img width="1493" height="707" alt="Screenshot 2026-06-01 at 14 09 58" src="https://github.com/user-attachments/assets/94d5a658-c85c-443b-81eb-8656998e1472" />
+<img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 58" src="https://github.com/user-attachments/assets/94d5a658-c85c-443b-81eb-8656998e1472" />
 
 * Geweigerde uploads niet perse nodig om te zien, is niet nuttig voor de bezoeker. 
 * ⁠moet net wat meer in de huisstijl, is net iets te 'spongebob'. 
@@ -286,7 +286,7 @@ header emoji van land-vlag werkt niet op windows
 * tekst pijltje moet een gewoom pijltje zijn 
 
 ### Kan jij deze vis raden
-<img width="1186" height="744" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
+<img width="1200" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
 
 * Galerij selectie per vis (Bijvoorbeeld 6 foto's van een Baars als je op een Baars klikt)
 * Het nodigt niet echt uit om te doen

@@ -19,9 +19,21 @@ We hebben ook gekeken welke van de grafieken we gaan gebruiken. We zijn hierbij 
 ## Woensdag
 Vandaag heb ik vissen gespot. Niet in het echt natuurlijk, maar met de visdeurbel. De vissen waren namelijk best actief deze ochtend. 
 
+# Week 3
+
+## Maandag
+We hadden vandaag als eerste een gesprek met Victor. We hebben laten zien wat we hadden gepresenteerd aan de opdrachtgever en laten zien wat onze website tot nu toe is. Hij kwam met het idee ook een drag en drop toe te voegen aan de website bij het aquarium. Als je ze dan erbuiten haalt dan verstikken ze ook. Dit vond ik best een leuk idee en dat ga ik zeker toepassen. 
+We hebben het besluit genomen om over te gaan naar Astro. Dit omdat je dan veel beter server side kan renderen en het allemaal wat sneller gaat.
+
+## Dinsdag
+Vandaag ben ik de dag begonnen met mijn code overzetten naar Astro. Dit is gelukkig redelijk makkelijk. Het fijne van Astro is namelijk dat het allemaal een beetje op normale html lijkt. 
+Ik ben ook weer verder gegaan met het aquarium. Ik heb er voor gezorgd dat de legenda er wat beter uit ziet. Het staat nu allemaal wat netter en ziet er wat georganiseerder uit. 
+
 # Bronnenlijst
+- https://visdeurbel.nl/
 - https://d3js.org/getting-started
 - https://observablehq.com/@d3/gallery?utm_source=d3js-org&utm_medium=page-nav&utm_campaign=try-observable
 - https://bewegingnl.com/web-animation-netherlands/scroll-geactiveerde-effecten-implementeren/
 - https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/cursor

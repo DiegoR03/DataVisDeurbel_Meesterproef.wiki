@@ -117,5 +117,9 @@ Daarnaast heb ik een ranglijst toegevoegd met de top drie landen waar de meeste 
 
 Ik heb als laatste nog wat elementen toegevoegd om de visdeurbelstijl toe te passen door een geanimeerde vis die rond zwemt en luchtbellen die subtiel onder de kaart bewegen. 
 
+<img width="1728" height="859" alt="Screenshot 2026-06-03 at 11 40 04" src="https://github.com/user-attachments/assets/5c803e6e-3a0b-4694-83bd-b8ec36fd17b5" />
+
+<img width="909" height="387" alt="Screenshot 2026-06-03 at 11 40 42" src="https://github.com/user-attachments/assets/ac9c2add-edc2-43a5-bff5-8c36ec60c8d3" />
+
 ### Woensdag
 Vandaag begon ik de dag met een workshop van Jad over JavaScript voor beginners. Dit was een fijne workshop om even lekker de basis goed bij te spijkeren. Daarna hebben we ook nog even kort gekeken en geoefend met JavaScript classes. Dit vond ik erg interessant en ook handig om te leren.

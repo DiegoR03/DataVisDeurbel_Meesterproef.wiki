@@ -79,4 +79,6 @@ Het bracht ons wel op het idee om een meer vis-gefocuste pagina of popover te ma
 
 In het begin van week 3 hebben we weer een meeting met onze coach gehad over hoe week 2 was gegaan. We hadden de presentatie van week 2 samen doorgenomen. Over het algemeen hebben we goede feedback gekregen van Victor over de presentatie en de werkzaamheden. Hij had ons ook aangeraden om Astro te gebruiken zodat je gemakkelijk componenten kan maken en hergebruiken. 
 
-In de middag hebben we dus ons project omgezet naar een Astro framework, wat uiteindelijk makkelijker was dan wij eerst hadden gedacht. Terwijl mijn teamgenoten heir druk mee bezig waren had ik nog de design Rationale aangevuld met de feedback van onze testrondes en uitkmosten daarvan.
+In de middag hebben we dus ons project omgezet naar een Astro framework, wat uiteindelijk makkelijker was dan wij eerst hadden gedacht. We hadden uiteindelijk 0 conflicts bij het mergen van het Astro project wat veel tijd scheelde. Terwijl mijn teamgenoten hier druk mee bezig waren had ik nog de design Rationale aangevuld met de feedback van onze testrondes en uitkomsten daarvan. 
+
+Verder had ik even terug gekeken naar onze feedback van de 2e test en wat de opdrachtgever nou echt nog zou willen in onze volgende versie. Ik heb daarom mijn vissen spel een laten staan en ben ik begonnen aan een vis-feitjes popover. Hierop kan je de leukste weetjes zien van de vis die je hebt geselecteerd, dus bijvoorbeeld: De meest recente snapshot, wanneer deze vis actief is, etc. 

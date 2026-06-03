@@ -111,3 +111,11 @@ Helaas was dat alles waar ik vandaag tijd voor had. Morgen ga ik weer verder met
 
 
 ### Dinsdag
+Ik heb vandaag heel wat aangepast aan de kaart zelf. Nu is de wereldkaart zo gemaakt dat gebruikers nu ook inzicht hebben over waar de Visdeurbel wordt gebruikt, maar ze kunnen nu de kaart op een meer interactieve manier verkennen. Gebruikers kunnen nu op een land klikken waarna er vanuit Utrecht een geanimeerde lijn wordt getekend naar dat land. De kaart zoomt dan ook subtiel in op dat land, zodat de focus wordt gelegd op de gekozen locatie. Ook hebben de landen nu een duidelijkere hover en focus gekregen door een paarse lijn. te trekken om de landen. 
+
+Daarnaast heb ik een ranglijst toegevoegd met de top drie landen waar de meeste visdeurbellers vandaan komen. De lijst is gekoppeld aan de kaart. Wanneer de gebruiker over een land in de lijst hovert, worden beide onderdelen gelijktijdig uitgelicht. Onder de ranglijst worden aanvullende statistieken van het geselecteerde land weergegeven, namelijk het aantal bezoekers, het aandeel van het totaal in percentages en de positie op de ranglijst.
+
+Ik heb als laatste nog wat elementen toegevoegd om de visdeurbelstijl toe te passen door een geanimeerde vis die rond zwemt en luchtbellen die subtiel onder de kaart bewegen. 
+
+### Woensdag
+Vandaag begon ik de dag met een workshop van Jad over JavaScript voor beginners. Dit was een fijne workshop om even lekker de basis goed bij te spijkeren. Daarna hebben we ook nog even kort gekeken en geoefend met JavaScript classes. Dit vond ik erg interessant en ook handig om te leren.

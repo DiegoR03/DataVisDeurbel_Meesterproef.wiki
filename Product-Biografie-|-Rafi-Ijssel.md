@@ -36,7 +36,7 @@ Ik ben de dag vandaag begonnen met een workshop. Dit was de workshop over "javas
 _Workshop voor beginners_
 
 <img width="1493" height="892" alt="image" src="https://github.com/user-attachments/assets/ee36336a-1437-4e03-842e-d0dea2238641" />
-*Workshop voor gevorderde*
+_ Workshop voor gevorderde _
 
 # Bronnenlijst
 - https://visdeurbel.nl/

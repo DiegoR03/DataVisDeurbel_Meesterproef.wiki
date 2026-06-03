@@ -14,6 +14,9 @@ Bij dit project wil ik me graag richten op de usability en toegankelijkheid van 
 * Leonie: toegankelijkheid en WCAG
 * Victor: samenwerken in code
 
+### Week 3
+* Leonie: Een testplan maken & communiceren met je opdrachtgever
+
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
 

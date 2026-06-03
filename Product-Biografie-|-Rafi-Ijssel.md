@@ -29,6 +29,15 @@ We hebben het besluit genomen om over te gaan naar Astro. Dit omdat je dan veel 
 Vandaag ben ik de dag begonnen met mijn code overzetten naar Astro. Dit is gelukkig redelijk makkelijk. Het fijne van Astro is namelijk dat het allemaal een beetje op normale html lijkt. 
 Ik ben ook weer verder gegaan met het aquarium. Ik heb er voor gezorgd dat de legenda er wat beter uit ziet. Het staat nu allemaal wat netter en ziet er wat georganiseerder uit. 
 
+## Woensdag
+Ik ben de dag vandaag begonnen met een workshop. Dit was de workshop over "javascript voor beginners" van Jad. Ik heb hierbij geleerd hoe we met functions, strings, objects, arrays en forEach werkt. Hierbij is ook uitgelegd dat je heel makkelijk met backticks kan werken. Toen de workshop voorbij was hebben we ook nog een gedeelte van de gevorderde workshop gedaan. We hebben hierbij het gedeelte van classes gedaan. Dit ging best goed af.
+
+<img width="1498" height="913" alt="image" src="https://github.com/user-attachments/assets/18f753dd-76d9-4814-8529-d873ba3d01be" />
+_Workshop voor beginners_
+
+<img width="1493" height="892" alt="image" src="https://github.com/user-attachments/assets/ee36336a-1437-4e03-842e-d0dea2238641" />
+_Workshop voor gevorderde_
+
 # Bronnenlijst
 - https://visdeurbel.nl/
 - https://d3js.org/getting-started

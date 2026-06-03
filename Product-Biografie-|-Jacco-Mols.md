@@ -82,3 +82,8 @@ In het begin van week 3 hebben we weer een meeting met onze coach gehad over hoe
 In de middag hebben we dus ons project omgezet naar een Astro framework, wat uiteindelijk makkelijker was dan wij eerst hadden gedacht. We hadden uiteindelijk 0 conflicts bij het mergen van het Astro project wat veel tijd scheelde. Terwijl mijn teamgenoten hier druk mee bezig waren had ik nog de design Rationale aangevuld met de feedback van onze testrondes en uitkomsten daarvan. 
 
 Verder had ik even terug gekeken naar onze feedback van de 2e test en wat de opdrachtgever nou echt nog zou willen in onze volgende versie. Ik heb daarom mijn vissen spel een laten staan en ben ik begonnen aan een vis-feitjes popover. Hierop kan je de leukste weetjes zien van de vis die je hebt geselecteerd, dus bijvoorbeeld: De meest recente snapshot, wanneer deze vis actief is, etc. 
+
+<img width="1477" height="753" alt="m-proces-fishdetails-1" src="https://github.com/user-attachments/assets/13b47644-eb20-4483-b9d3-bb3642e4710d" />
+
+De data ophalen van de meest recente foto was lastiger dan ik had gedacht. Ik haal met javaScript de tijden op van de snapshots uit het csv bestand en convert dit naar jS tijden. Dan sorteer ik de meest recente tijden op index = 0 en latere tijden op een hoger nummer. Later in mijn code zeg ik: const recent = recentSnapshots[fishName]?.[0]; wat de meest recente foto ophaald.
+<img width="1052" height="634" alt="m-proces-recent-pics-code" src="https://github.com/user-attachments/assets/693cc098-e09a-4547-80bc-7a9f91f2a907" />

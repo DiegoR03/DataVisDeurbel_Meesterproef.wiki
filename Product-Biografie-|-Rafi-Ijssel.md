@@ -49,7 +49,7 @@ Als feedback had ik ook gekregen dat er verschillende opties moesten komen over 
 
 _Het aquarium waarbij alle vissen te zien zijn_
 
-<img width="1508" height="781" alt="image" src="https://github.com/user-attachments/assets/1041ad78-e00e-4d6e-9671-b979a90dcf58" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/1041ad78-e00e-4d6e-9671-b979a90dcf58" />
 
 _Het aquarium met de top 3 vissen_
 

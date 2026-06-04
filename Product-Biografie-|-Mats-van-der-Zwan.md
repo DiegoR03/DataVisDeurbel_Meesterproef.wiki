@@ -123,3 +123,9 @@ Ik heb als laatste nog wat elementen toegevoegd om de visdeurbelstijl toe te pas
 
 ### Woensdag
 Vandaag begon ik de dag met een workshop van Jad over JavaScript voor beginners. Dit was een fijne workshop om even lekker de basis goed bij te spijkeren. Daarna hebben we ook nog even kort gekeken en geoefend met JavaScript classes. Dit vond ik erg interessant en ook handig om te leren.
+
+Verder heb ik vandaag een beetje mijn code aangepast zodat dit allemaal wat netter is, en ik heb op basis van de feedback van de opdrachtgever de skip world map knop altijd zichtbaar gemaakt, en deze bij de world map geplaatst. 
+
+Verder heb ik vandaag weinig kunnen doen aan de kaart zelf, omdat ik de code gewoon even goed moest neerzetten om dit duidelijk voor mijzelf neer te zetten.
+
+### Donderdag

@@ -40,6 +40,16 @@ _Workshop voor beginners_
 
 _Workshop voor gevorderde_
 
+
+## Donderdag
+Vandaag heb ik er voor gezorgd dat het "aquarium" er wat levediger uit zag. Ik heb hierbij voor gezorgd dat er bubbels van beneden naar boven gaan. Ook heb ik een laagje zand of slib toegevoegd op de bodem. Ook heb ik van de assets die we hebben gekregen van Studio Moan de planten en de fiets gebruikt. Die heb ik op de bodem gezet. 
+Als feedback had ik ook gekregen dat er verschillende opties moesten komen over wat je kan zien, dus heb ik ook een top 3 meest gespotte vissen toegevoegd. Dan komen alleen de meest gespotte in het aquarium en bovenin zie je hoe de vissen heten met een image erbij. Dat heb ik ook nog toegevoegd. 
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/f424cfb5-b975-41cf-b910-8638c121893f" />
+
+_Het aquarium_
+
+
 # Bronnenlijst
 - https://visdeurbel.nl/
 - https://d3js.org/getting-started

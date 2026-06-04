@@ -129,3 +129,4 @@ Verder heb ik vandaag een beetje mijn code aangepast zodat dit allemaal wat nett
 Verder heb ik vandaag weinig kunnen doen aan de kaart zelf, omdat ik de code gewoon even goed moest neerzetten om dit duidelijk voor mijzelf neer te zetten.
 
 ### Donderdag
+Ik begon vandaag met een workshop van Vasilis en dat was een design review. Hierin hebben we gewoon gekeken naar de dingen die we hebben gemaakt. Hierin had ik vooral de vraag wat ik kon doen met de mobile versie van de site met de wereldkaart. Uiteindelijk kwamen we tot de conclusie dat het handig is als de kaart zoomable en dragable wordt. Hierdoor kan je het ook gewoon op mobiel gebruiken.

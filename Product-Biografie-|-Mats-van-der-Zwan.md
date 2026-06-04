@@ -138,3 +138,5 @@ Ik heb ook nog een bug opgelost in de code waardoor je op refresh bij de guess t
 Ook heb ik vandaag veel van mijn code gerefactored. Ik heb heel mijn world map css en JavaScript beter geordend en duidelijke comments en commentblocks erbij gezet inclusief MARKs om zo het overzicht te houden.
 
 <img width="633" height="791" alt="Screenshot 2026-06-04 at 14 45 59" src="https://github.com/user-attachments/assets/54e78ce4-7c85-421b-bce3-e34c71552110" />
+
+Daarna gingen we nog naar de Voorhoede voor de weekly nerd. Hier is verteld over wat ze daar precies doen. Ook was er nog een talk over accessibility en een talk over offline first design. Ook dit is uiteraard weer terug te lezen in mijn blog.

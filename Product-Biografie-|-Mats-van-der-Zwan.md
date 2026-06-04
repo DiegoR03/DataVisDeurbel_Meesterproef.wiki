@@ -130,3 +130,11 @@ Verder heb ik vandaag weinig kunnen doen aan de kaart zelf, omdat ik de code gew
 
 ### Donderdag
 Ik begon vandaag met een workshop van Vasilis en dat was een design review. Hierin hebben we gewoon gekeken naar de dingen die we hebben gemaakt. Hierin had ik vooral de vraag wat ik kon doen met de mobile versie van de site met de wereldkaart. Uiteindelijk kwamen we tot de conclusie dat het handig is als de kaart zoomable en dragable wordt. Hierdoor kan je het ook gewoon op mobiel gebruiken.
+
+<img width="1728" height="868" alt="Screenshot 2026-06-04 at 14 46 43" src="https://github.com/user-attachments/assets/4d32d5dc-ba1b-48c6-a90e-46c73d5bd40f" />
+
+Ik heb ook nog een bug opgelost in de code waardoor je op refresh bij de guess the fish section uitkwam. Dit was een focus verwijderen op een button in de JavaScript. Dus dat was een goede fix. Verder heb ik ook nog wat kleine bugs opgelost met de kaart, zoals het weghalen van het Utrecht label wanneer je op een land hebt geklikt, zodat deze niet in de weg staat.
+
+Ook heb ik vandaag veel van mijn code gerefactored. Ik heb heel mijn world map css en JavaScript beter geordend en duidelijke comments en commentblocks erbij gezet inclusief MARKs om zo het overzicht te houden.
+
+<img width="633" height="791" alt="Screenshot 2026-06-04 at 14 45 59" src="https://github.com/user-attachments/assets/54e78ce4-7c85-421b-bce3-e34c71552110" />

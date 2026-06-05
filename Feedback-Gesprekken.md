@@ -1,0 +1,58 @@
+# Intro
+Hier plaatsen wij alle feedback gesprekken die wij hebben gehad met de opdrachtgever. Tijdens de gesprekken maken wij aantekeningen en schrijven wij belangrijke punten op die wij willen verwerken in de week erna. Wij zullen dit per onderdeel uitwerken en zorgen ervoor dat het overzichtelijk is.
+
+## 22/05/2026
+Algemeen
+- Bereidt je test goed voor met vragen, debriefing laten zien en vertellen wat iedereen gaat doen. En maak een presentatie met je planning
+- Nog goed kijken naar wat er eigenlijk in de bebriefing staat. Voorbereiding en vragen debriefing mag in een apart document. "Nieuwe functies" mag anders verwoord worden
+
+Website
+- Mats, header emoji werkt niet op windows
+- Rafi, vis van seizoen Komt direct uit design, andere manier veel interessanter Leuke scroll animation! text alignment klopt niet
+- Diego, beste tijdstip Het lijkt nu op allebei de charts gebruik anchor positioning voor de popup van elke bar chart een button maken of iets accessibility proof gebruiker wat betekent de Y as
+- Vis foto van de maan, Jacco niet helemaal de opdracht, foto's zijn hadngekozen let bij de label op toegankelijkheid, gebruik ook een vervangende naam voor elke vis is een spotify wrapped wel leuk!
+- Header gewoon weg laten en logo laten staan header past op dit moment ook niet
+- Als je een framework gebruikt kan je simpel een component maken en die hergebruiken Wijk vooral af van het design code aanleveren op github met uitleg van elke sectie, of toegankelijkheid hebt getest blauwe kleur mag gebruikt worden, maar hou het subtiel
+
+## 29/05/2026
+Wereld map
+- Lijst naast de wereld map
+- Zo kunnen mensen er snel langs
+- Legenda nieuwe plaatsing
+- Skip button meer bij de section houden 
+- Ongemakkelijk gevoel over arme landen
+- Achtergrond is wit, maar landen ook
+- Indeling hoe je het laat zien en wat je laat zien nog even veranderen
+- Mist interactie gevoel
+- Misschien per continent
+- Mist een beest "Visdeurbel saus feeling?"
+- Text niet gecentreerd houden, is een no go
+
+Vis van het seizoen
+- Nog niet af, WIP
+- Aquarium idee vinden ze vet. "Alsof je echt naar een gracht kijkt"
+- Idee: voeg een fiets wrak toe
+- Afbeeldingen in canvas plaatsen
+- Eventueel verhoudingen van vissen gebruiken
+- Meest top 3 gespotte vissen, of meest bijzondere vissen, etc. En maak hier dan user feedback bij. 
+- Maak het niet te druk qua vissen
+- Drag en drop idee om met de vissen de slepen. Daarna bijvoorbeeld terug laten zwemmen
+
+Beste tijdstip van het seizoen
+- geweigerde uploads niet perse nodig om te zien, is niet nuttig voor de bezoeker. 
+- moet net wat meer in de huisstijl, is net iets te 'spongebob'. 
+- idee van de grafiek is leuk
+- dag en nacht dingen erbij, van licht naar donker in kleur 
+- tekst pijltje moet een gewoom pijltje zijn 
+
+Kan jij deze vis raden
+- Galerij selectie per vis (Bijvoorbeeld 6 foto's van een Baars als je op een Baars klikt)
+- Het nodigt niet echt uit om te doen
+- Ze spelen het wel :)
+- Hij snapt niet gelijk wat hij moet doen 
+- Mag er nog steeds wel vet en leuk uit zien
+- Informatie per vis (Zoals activiteit, etc) vinden ze een goed idee.
+- Leg uit wat een vis is, of een feitje over de vis.
+- Linken met Vis van het seizoen
+
+## 05/06/2026

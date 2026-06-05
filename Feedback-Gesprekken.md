@@ -1,6 +1,20 @@
 # Intro
 Hier plaatsen wij alle feedback gesprekken die wij hebben gehad met de opdrachtgever. Tijdens de gesprekken maken wij aantekeningen en schrijven wij belangrijke punten op die wij willen verwerken in de week erna. Wij zullen dit per onderdeel uitwerken en zorgen ervoor dat het overzichtelijk is.
 
+### Voorbereiding en vragen debriefing
+- Wat is de huistijl?
+- Welke onderdelen vinden jullie het belangrijkst en wat missen jullie het meest van de huidige website?
+- Verwachten jullie een redesign, of een nieuwe website?
+- Verwachten meetings online, in Amsterdam of in Utrecht?
+- Hoe nemen we het snelst contact met jullie op?
+- Moet de website toegankelijk zijn voor mensen met een beperking?
+- Moet je de website kunnen personaliseren? Dus bijvoorbeeld inloggen?
+- Moet de wesite live geüpdate worden?
+- Zijn er bestaande materialen? Dus bijvoorbeeld logo's of foto's
+- Moet de content hetzelfde blijven als op de oude website?
+- Zijn er test personen die we kunnen benaderen? Moeten we die zelf vinden?
+- Vragen over Data
+
 ## 22/05/2026
 Algemeen
 - Bereidt je test goed voor met vragen, debriefing laten zien en vertellen wat iedereen gaat doen. En maak een presentatie met je planning

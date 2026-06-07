@@ -96,15 +96,17 @@ Dit werkte aan het begin van de week nog goed. Vanaf dinsdag ochtend begon mijn 
 
 <img width="1463" height="811" alt="m-proces-code-forFunctie" src="https://github.com/user-attachments/assets/d4a9fc05-4503-4346-9ec9-ec16224bfdf4" />
 
-Dit loste allemaal het probleem niet op, omdat het blijkbaar niet door mijn js bestand kwam. Bij mijn teamgenoten laadde de code wel in zoals het hoort. Verder was het wel gelukt om enige feitjes over de vis te laten zien, zoals hoeveel foto's er in totaal van gemaakt zijn. Hier heb ik helaas niet verder helaas niet super veel op verder kunnen werken omdat ik te veel tijd had besteed om het back-end probleem op te lossen. 
+Dit loste allemaal het probleem niet op, omdat het blijkbaar niet door mijn js bestand kwam. Bij mijn teamgenoten laadde de code wel in zoals het hoort. Verder was het wel gelukt om enige feitjes over de vis te laten zien, zoals hoeveel foto's er in totaal van gemaakt zijn. Hier heb ik helaas niet super veel op verder kunnen werken omdat ik te veel tijd had besteed om het back-end probleem op te lossen. 
 
 <img width="1500" height="733" alt="m-proces-fishdetails-code" src="https://github.com/user-attachments/assets/2f2bc60d-0d6f-4df8-b7c6-f4616f9b2284" />
 
 De dag voor de test zat ik nog steeds met dit probleem en had ik ook geprobeerd om te zoeken naar de oorzaak op index.astro. Ik kwam erachter dat het probleem kwam door hoe wij alle visData inladen op index.astro en niet door mijn eigen code. Dit was jammer, omdat ik super veel tijd had besteed om mijn js te optimaliseren en dit maar niet lukte. 
 
-Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je op klikte, in een popover. 
+Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je op klikte, in een popover. Daaronder had ik ook nog een feitje laten zien van de vis, namelijk hoeveel visfoto's er van elke zijn gemaakt in totaal.
 
 <img width="1497" height="1228" alt="m-proces-popover-fishDetail" src="https://github.com/user-attachments/assets/5ced2f22-2cb6-4f0b-a90a-3dedad0beaac" />
+
+De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief over de meeste nieuwe dingen die wij hadden toegevoegd aan onze versie. Ik vond het alleen erg jammer dat ik niet had kunnen maken wat ik wilde maken voor deze test vanwege mijn back-end probleem. Hij vond dat er ook niet veel was veranderd aan mijn onderdeel, wat ook klopte. Ook vond hij het idee niet geweldig, omdat nu de galerij van de vissen erg verstopt stond, en hij het idee geen goede toepassing vond van de andere onderdelen. Hier gaan we dus nog andere versies van maken volgende week.
 
 ## Week 4
 

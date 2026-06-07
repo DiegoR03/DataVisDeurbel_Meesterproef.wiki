@@ -92,6 +92,25 @@ Verder had ik even terug gekeken naar onze feedback van de 2e test en wat de opd
 De data ophalen van de meest recente foto was lastiger dan ik had gedacht. Ik haal met javaScript de tijden op van de snapshots uit het csv bestand en convert dit naar jS tijden. Dan sorteer ik de meest recente tijden op index = 0 en latere tijden op een hoger nummer. Later in mijn code zeg ik: const recent = recentSnapshots[fishName]?.[0]; wat de meest recente foto ophaald.
 <img width="1052" height="634" alt="m-proces-recent-pics-code" src="https://github.com/user-attachments/assets/693cc098-e09a-4547-80bc-7a9f91f2a907" />
 
-Dit werkte op aan het begin van de week nog goed. Vanaf dinsdag ochtend begon mijn site erg traag te laden op het moment dat je de website refreshed, het duurde namelijk 16 seconde voordat alle data was geladen. Dit maakte het enorm lastig voor mij om snel verder te werken en tot een beter ontwerp te komen. Ik had het grotere deel van de week besteed om dit probleem op te lossen. Ik kwam er als eerst achter dat ik de enige ben in het team die dit probleem heeft, wat ik raar vond, omdat we allemaal bijna evenveel data inladen en mijn laptop niet persé slecht is. Ik had als eerst het idee dat het door mijn eigen js bestand kwam. Als tip van Victor had ik mijn code deel voor deel uitgezet om te kijken wat het zo traag maakten. Daarnaast had ik ook mijn functies waar ik data filter en gebruik omgezet naar een for functie, hiermee ga je maar een keer door alle snapshots heen, in plaats van het gebruik van meerdere forEach functies. Dit loste allemaal het probleem niet op, omdat het blijkbaar niet door mijn js bestand komt, bij mijn teamgenoten werkt mijn deel wel heel makkelijk. 
+Dit werkte aan het begin van de week nog goed. Vanaf dinsdag ochtend begon mijn site erg traag te laden op het moment dat je de website refreshed, het duurde namelijk 16 seconde voordat alle data was geladen. Dit maakte het enorm lastig voor mij om snel verder te werken en tot een beter ontwerp te komen. Ik had het grotere deel van de week besteed om dit probleem op te lossen. Ik kwam er als eerst achter dat ik de enige ben in het team die dit probleem heeft, wat ik raar vond, omdat we allemaal bijna evenveel data inladen en mijn laptop niet persé slecht is. Mijn teamleden wisten hier ook geen raadt mee, het probleem was lastig te definiëren. Ik had als eerst het idee dat het door mijn eigen js bestand kwam. Als tip van Victor had ik mijn code deel voor deel uitgezet om te kijken wat het zo traag maakten. Daarnaast had ik ook mijn functies waar ik data filter omgezet naar een for functie, hiermee ga je maar een keer door alle snapshots heen, in plaats van het gebruik van meerdere forEach functies.
 
-De dag voor het gesprek zat ik nog steeds met dit probleem en had ik ook geprobeerd om te zoeken naar de oorzaak op index.astro. Ik kwam erachter dat het probleem kwam door 
+<img width="1463" height="811" alt="m-proces-code-forFunctie" src="https://github.com/user-attachments/assets/d4a9fc05-4503-4346-9ec9-ec16224bfdf4" />
+
+Dit loste allemaal het probleem niet op, omdat het blijkbaar niet door mijn js bestand kwam. Bij mijn teamgenoten laadde de code wel in zoals het hoort. Verder was het wel gelukt om enige feitjes over de vis te laten zien, zoals hoeveel foto's er in totaal van gemaakt zijn. Hier heb ik helaas niet verder helaas niet super veel op verder kunnen werken omdat ik te veel tijd had besteed om het back-end probleem op te lossen. 
+
+<img width="1500" height="733" alt="m-proces-fishdetails-code" src="https://github.com/user-attachments/assets/2f2bc60d-0d6f-4df8-b7c6-f4616f9b2284" />
+
+De dag voor de test zat ik nog steeds met dit probleem en had ik ook geprobeerd om te zoeken naar de oorzaak op index.astro. Ik kwam erachter dat het probleem kwam door hoe wij alle visData inladen op index.astro en niet door mijn eigen code. Dit was jammer, omdat ik super veel tijd had besteed om mijn js te optimaliseren en dit maar niet lukte. 
+
+Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je op klikte, in een popover. 
+
+<img width="1497" height="1228" alt="m-proces-popover-fishDetail" src="https://github.com/user-attachments/assets/5ced2f22-2cb6-4f0b-a90a-3dedad0beaac" />
+
+## Week 4
+
+## bronnen
+*  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for
+
+### Ai
+* Optimaliseren van data filters en functies, prompt: Ik gebruik nu meerdere forEach functies om onder andere de data in te laden. Hoe krijg ik hetzelfde resultaat zonder het gebruik van meerdere forEach functies?
+* Voorbeeld maken van hoe je data op een stricte manier filtert, prompt: Kan je een voorbeeld maken en uitleggen van een filter op de csv data?

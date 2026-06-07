@@ -16,6 +16,7 @@ Bij dit project wil ik me graag richten op de usability en toegankelijkheid van 
 
 ### Week 3
 * Leonie: Een testplan maken & communiceren met je opdrachtgever
+* Victor: Werken met Astro componenten & CMS structuren
 
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
@@ -84,9 +85,13 @@ In het begin van week 3 hebben we weer een meeting met onze coach gehad over hoe
 
 In de middag hebben we dus ons project omgezet naar een Astro framework, wat uiteindelijk makkelijker was dan wij eerst hadden gedacht. We hadden uiteindelijk 0 conflicts bij het mergen van het Astro project wat veel tijd scheelde. Terwijl mijn teamgenoten hier druk mee bezig waren had ik nog de design Rationale aangevuld met de feedback van onze testrondes en uitkomsten daarvan. 
 
-Verder had ik even terug gekeken naar onze feedback van de 2e test en wat de opdrachtgever nou echt nog zou willen in onze volgende versie. Ik heb daarom mijn vissen spel een laten staan en ben ik begonnen aan een vis-feitjes popover. Hierop kan je de leukste weetjes zien van de vis die je hebt geselecteerd, dus bijvoorbeeld: De meest recente snapshot, wanneer deze vis actief is, etc. 
+Verder had ik even terug gekeken naar onze feedback van de 2e test en wat de opdrachtgever nou echt nog zou willen in onze volgende versie. Ik heb daarom mijn vissen spel even laten staan en ben ik begonnen aan een vis-feitjes popover. Hierop kan je de leukste weetjes zien van de vis die je hebt geselecteerd, dus bijvoorbeeld: De meest recente snapshot, wanneer deze vis actief is, etc. Dit leek mij wel een leuk, omdat ze graag meer informatie wilde terug zien over de individuele vissen.
 
 <img width="1477" height="753" alt="m-proces-fishdetails-1" src="https://github.com/user-attachments/assets/13b47644-eb20-4483-b9d3-bb3642e4710d" />
 
 De data ophalen van de meest recente foto was lastiger dan ik had gedacht. Ik haal met javaScript de tijden op van de snapshots uit het csv bestand en convert dit naar jS tijden. Dan sorteer ik de meest recente tijden op index = 0 en latere tijden op een hoger nummer. Later in mijn code zeg ik: const recent = recentSnapshots[fishName]?.[0]; wat de meest recente foto ophaald.
 <img width="1052" height="634" alt="m-proces-recent-pics-code" src="https://github.com/user-attachments/assets/693cc098-e09a-4547-80bc-7a9f91f2a907" />
+
+Dit werkte op aan het begin van de week nog goed. Vanaf dinsdag ochtend begon mijn site erg traag te laden op het moment dat je de website refreshed, het duurde namelijk 16 seconde voordat alle data was geladen. Dit maakte het enorm lastig voor mij om snel verder te werken en tot een beter ontwerp te komen. Ik had het grotere deel van de week besteed om dit probleem op te lossen. Ik kwam er als eerst achter dat ik de enige ben in het team die dit probleem heeft, wat ik raar vond, omdat we allemaal bijna evenveel data inladen en mijn laptop niet persé slecht is. Ik had als eerst het idee dat het door mijn eigen js bestand kwam. Als tip van Victor had ik mijn code deel voor deel uitgezet om te kijken wat het zo traag maakten. Daarnaast had ik ook mijn functies waar ik data filter en gebruik omgezet naar een for functie, hiermee ga je maar een keer door alle snapshots heen, in plaats van het gebruik van meerdere forEach functies. Dit loste allemaal het probleem niet op, omdat het blijkbaar niet door mijn js bestand komt, bij mijn teamgenoten werkt mijn deel wel heel makkelijk. 
+
+De dag voor het gesprek zat ik nog steeds met dit probleem en had ik ook geprobeerd om te zoeken naar de oorzaak op index.astro. Ik kwam erachter dat het probleem kwam door 

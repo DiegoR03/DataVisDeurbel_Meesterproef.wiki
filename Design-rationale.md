@@ -322,42 +322,36 @@ Kaart
 * ⁠Meer onbrand, dus geen goud zilver brons ect.
 * ⁠Kijk even naar Fiji die wordt afgesneden.
 
-
 Vis van het seizoen
 * Zet erbij wat de getallen achter de vissen echt betekend.
 * ⁠De vissenrij bovenaan minder als knoppen weergeven.
-•⁠  ⁠Alle vissen zijn klein/dezelfde grootte, gebruik de ‘echte’ groottes voor de vissen.
-•⁠  ⁠Bodem is te cartoony, meer huisstijl.
-•⁠  ⁠Schaduw van het water anders, kijk naar de assets.
-•⁠  ⁠Doe misschien iets met de gracht zelf, hoe diep is de gracht, hoe breed?
-•⁠  ⁠Voeg leuke details toe die de gracht meer als de Utrechtse gracht laat lijken.
-•⁠  ⁠Kijk of je alles wat beter kan ordenen, net als bij de wereldkaart. Nu is het volledige breedte.
-
+* Alle vissen zijn klein/dezelfde grootte, gebruik de ‘echte’ groottes voor de vissen.
+* Bodem is te cartoony, meer huisstijl.
+* Schaduw van het water anders, kijk naar de assets.
+* Doe misschien iets met de gracht zelf, hoe diep is de gracht, hoe breed?
+* Voeg leuke details toe die de gracht meer als de Utrechtse gracht laat lijken.
+* Kijk of je alles wat beter kan ordenen, net als bij de wereldkaart. Nu is het volledige breedte.
 
 Hoelang voordat je de volgende vis ziet / visactiviteit afgelopen uur
-•⁠  ⁠De visdeurbel is uit, dus het heeft geen nut om vissen in het laatste uur te tonen.
-•⁠  ⁠Denk na over hoe je de tijdlijn kan aanpassen naar iets wat ‘niet actueel’ is.
-
-
+* De visdeurbel is uit, dus het heeft geen nut om vissen in het laatste uur te tonen.
+* ⁠Denk na over hoe je de tijdlijn kan aanpassen naar iets wat ‘niet actueel’ is.
 
 Beste tijdstip van het seizoen 
-•⁠  ⁠Gebruik de pijlen die ook op de site staan / of iets wat hierop lijkt.
-•⁠  ⁠Filter is klein. Neemt veel ruimte in en geeft een krap gevoel, geef alles wat meer ruimte.
-•⁠  ⁠Alle tekst in filter is nu uppercase, misschien lowercase?
-•⁠  ⁠Borderradius onderin wordt afgesneden.
-•⁠  ⁠Tijdslijnen zijn moeilijk te zien.
-•⁠  ⁠Doe misschien iets met dag en nacht.
-•⁠  ⁠Geef context om te zeggen wat je laat zien.
-•⁠  ⁠Probeer het dus een beetje aan te sluiten bij de visualisatie met het aquarium.
-•⁠  ⁠Gebruik niet te nieuwe elementen (hergebruik buttons ect)
-
-
+* ⁠Gebruik de pijlen die ook op de site staan / of iets wat hierop lijkt.
+* Filter is klein. Neemt veel ruimte in en geeft een krap gevoel, geef alles wat meer ruimte.
+* Alle tekst in filter is nu uppercase, misschien lowercase?
+* ⁠Borderradius onderin wordt afgesneden.
+* Tijdslijnen zijn moeilijk te zien.
+* Doe misschien iets met dag en nacht.
+* Geef context om te zeggen wat je laat zien.
+* Probeer het dus een beetje aan te sluiten bij de visualisatie met het aquarium.
+* Gebruik niet te nieuwe elementen (hergebruik buttons ect)
 
 Kan jij de vis raden?
-•⁠  ⁠Dat spelletje is niet echt iets nog, foto’s zijn lastig. Je kan dus beter niet gewoon 4 foto’s laten zien, maar mooie foto’s  en data die je gewoon kan vinden online. Daarnaast dus natuurlijk leuke feitjes over de vissen.
-•⁠  ⁠Het raad element is dus niet nodig. 
-•⁠  ⁠Besteed dus even wat tijd in wat je er echt mee wilt doen.
-•⁠  ⁠Het samenvoegen met het aquarium kan misschien wel te druk worden, maar doe hier onderzoek naar of dat handig is, of dat het een los gedeelte blijft.
+* ⁠Dat spelletje is niet echt iets nog, foto’s zijn lastig. Je kan dus beter niet gewoon 4 foto’s laten zien, maar mooie foto’s  en data die je gewoon kan vinden online. Daarnaast dus natuurlijk leuke feitjes over de vissen.
+* ⁠Het raad element is dus niet nodig. 
+* Besteed dus even wat tijd in wat je er echt mee wilt doen.
+* Het samenvoegen met het aquarium kan misschien wel te druk worden, maar doe hier onderzoek naar of dat handig is, of dat het een los gedeelte blijft.
 
 ## Week 4
 ...

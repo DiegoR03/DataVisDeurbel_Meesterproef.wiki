@@ -348,6 +348,7 @@ Beste tijdstip van het seizoen
 * Gebruik niet te nieuwe elementen (hergebruik buttons ect)
 
 Kan jij de vis raden?
+<img src="https://private-user-images.githubusercontent.com/173731698/604085782-5ced2f22-2cb6-4f0b-a90a-3dedad0beaac.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODA5MTMxNTIsIm5iZiI6MTc4MDkxMjg1MiwicGF0aCI6Ii8xNzM3MzE2OTgvNjA0MDg1NzgyLTVjZWQyZjIyLTJjYjYtNGYwYi1hOTBhLTNkZWRhZDBiZWFhYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDYwOFQxMDAwNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YzFhYjJkZjlkOTBhOTBjNzU2ZGRjZjU2ZDZiMjQ0MWFkZjViYmE3YmFlYzY5MmVmNWYxZTg5NDY1Y2Y3MzU1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.QuHugppg_Y7ekJZLuGXhfQ1MQ5yF7wo2hVuhD22C5HY" alt="documentation of fish component">
 * ⁠Dat spelletje is niet echt iets nog, foto’s zijn lastig. Je kan dus beter niet gewoon 4 foto’s laten zien, maar mooie foto’s  en data die je gewoon kan vinden online. Daarnaast dus natuurlijk leuke feitjes over de vissen.
 * ⁠Het raad element is dus niet nodig. 
 * Besteed dus even wat tijd in wat je er echt mee wilt doen.

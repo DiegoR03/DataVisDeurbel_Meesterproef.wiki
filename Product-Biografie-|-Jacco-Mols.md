@@ -109,6 +109,8 @@ Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je 
 De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief over de meeste nieuwe dingen die wij hadden toegevoegd aan onze versie. Ik vond het alleen erg jammer dat ik niet had kunnen maken wat ik wilde maken voor deze test vanwege mijn back-end probleem. Hij vond dat er ook niet veel was veranderd aan mijn onderdeel, wat ook klopte. Ook vond hij het idee niet geweldig, omdat nu de galerij van de vissen erg verstopt stond, en hij het idee geen goede toepassing vond van de andere onderdelen. Hier gaan we dus nog andere versies van maken volgende week.
 
 ## Week 4
+Op maandag hebben ons astro project omgezet naar de juiste structuur. En nieuwe ideeën bedacht voor een soort visspel met een ander doel(mensen informeren) en leer de vissen kennen, waar je info over elke vis zou kunnen zien. Ook gesprek met Victor.
+
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

@@ -140,3 +140,34 @@ Ook heb ik vandaag veel van mijn code gerefactored. Ik heb heel mijn world map c
 <img width="633" height="791" alt="Screenshot 2026-06-04 at 14 45 59" src="https://github.com/user-attachments/assets/54e78ce4-7c85-421b-bce3-e34c71552110" />
 
 Daarna gingen we nog naar de Voorhoede voor de weekly nerd. Hier is verteld over wat ze daar precies doen. Ook was er nog een talk over accessibility en een talk over offline first design. Ook dit is uiteraard weer terug te lezen in mijn blog.
+
+### Vrijdag
+We hebben weer een meeting gehad met de opdrachtgever om de voortgang te bespreken. Tijdens deze sessie hebben we veel feedback gekregen op onze visualisaties. 
+
+Op basis van de feedback heb ik verschillende punten opgeschreven waar ik nog aan kan werken voor de volgende iteratie. Zo moest ik kijken of de kaart meer gebruik kan maken van de paarse huisstijl kleur in plaats van het groen wat ik nu heb. Ook werd er gevraagd om de route standaard te tonen naar het land dat op dat moment op plek 1 staat in de ranglijst. Ook moeten de vissen op de lijn richting Utrecht kijken om zo de reis van de visdeurbellers naar Utrecht te verbeelden. 
+
+Verder kreeg ik feedback op andere details zoals het markeringspunt van Utrecht. Hier willen ze graag het logo van de visdeurbel zien. De statistieken kunnen wat sterker getoond worden door bijvoorbeeld iconen toe te voegen en de goud, zilver en bronze kleur moeten verdwijnen, omdat dit niet past bij de huisstijl. Ook werd aangegeven dat de belletjes bij de kaart meer afleidden dan dat ze iets toevoegen, dus ook deze kunnen weg.
+
+Er waren ook andere meer algemene punten. Zo moest de knop beter uitgelijnd worden. Ook moeten we wat beter de tekststijlen uit het designsysteem toepassen. We gaan nu meer af van de afmetingen van de site dan van Figma. Ook moest ik even onderzoek doen naar waarom bijvoorbeeld Fiji als land een beetje wordt afgesneden en door wordt gezet aan de andere kant van de kaart.
+
+Deze feedback maakte voor mij duidelijk wat ik voor de volgende iteratie moet doen.
+
+
+## Week 4
+### Maandag 
+We begonnen de week weer met een meeting met Victor. Hier hebben we onze progressie laten zien en hebben we onze vervolgstappen verteld. Daarna hebben we weer een 'wat ging goed, wat kan beter en vervolgstappen' sessie gehouden op het whiteboard. 
+
+<img width="1600" height="1200" alt="WhatsApp Image 2026-06-08 at 15 57 03" src="https://github.com/user-attachments/assets/69316375-5c96-4d2a-b660-9922421ae29e" />
+
+Hieruit kwam vooral dat we onze code op moesten gaan zetten naar componenten. 
+
+Hier hebben we vandaag dan ook hard aan gewerkt. We hadden eerst een index.js waar alle JavaScript vanuit werd aangestuurd. Dit zorgde ervoor dat de code minder overzichtelijk was en dit zorgde ervoor dat alle scripts geladen werden, ongeacht of de visualisaties daadwerkelijk op de pagina stonden. En dat wil je natuurlijk ook niet. 
+
+Door elke visualisatie te splitsen in hun eigen Astro-componenten is de code nu dus ook meer modular. Elk component heeft nu zijn eigen HTML, styling en JavaScript. De componenten halen nu hun data op vanuit de ```SERVER_VIS_DATA```, Zodat dezelfde dataset niet meerdere keren hoeft te worden ingeladen.
+
+Ik heb verschillende problemen opgelost zoals het initialiseren van de componenten na het laden van de pagina. Ook hebben we de afhankelijkheden van de index.js verwijderd. Nu hebben we dus betere en duidelijkere code geschreven, wat ook makkelijker te onderhouden is. 
+
+<img width="1421" height="903" alt="Screenshot 2026-06-08 at 15 59 48" src="https://github.com/user-attachments/assets/88c7e2bb-28f7-4212-8530-f973f5fb8992" />
+
+<img width="396" height="701" alt="Screenshot 2026-06-08 at 16 00 34" src="https://github.com/user-attachments/assets/09720e08-29f3-4d29-80bc-1b47a3c24ca5" />
+

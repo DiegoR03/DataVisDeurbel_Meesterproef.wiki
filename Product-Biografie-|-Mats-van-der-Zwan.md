@@ -171,3 +171,26 @@ Ik heb verschillende problemen opgelost zoals het initialiseren van de component
 
 <img width="396" height="701" alt="Screenshot 2026-06-08 at 16 00 34" src="https://github.com/user-attachments/assets/09720e08-29f3-4d29-80bc-1b47a3c24ca5" />
 
+### Dinsdag
+Ik begon de dag vandaag met de aanpassingen aan de kaart naar aanleiding van de feedback die ik heb gekregen van de opdrachtgever. Ik werk het lijstje van boven naar beneden af. 
+
+Zo heb ik dus de kaart veranderd van de groene kleur naar de paarse kleur van de huisstijl. 
+
+Daarna heb ik ervoor gezorgd dat bij het laden van de pagina al meteen een lijn is getrokken naar het land dat op plek 1 staat. Daarbij heb ik de emoji van de vis aangepast naar een svg van een vis. Dit staat net wat netter. Ook klopt het nu dat de lijn altijd naar Utrecht getekend wordt, en de vis de juiste kant op zwemt. 
+
+Ook heb ik het punt van Utrecht aangepast naar het logo van de visdeurbel, dit geeft ook net wat meer context over waar de visdeurbel zich bevind. 
+
+<img width="644" height="689" alt="Screenshot 2026-06-09 at 12 23 26" src="https://github.com/user-attachments/assets/5d46e308-93ce-481d-aa4f-71a74dcda75f" />
+
+<img width="1211" height="788" alt="Screenshot 2026-06-09 at 12 17 38" src="https://github.com/user-attachments/assets/db822567-fc7a-4a8d-b28b-3da99bdba7fc" />
+
+Daarna heb ik weer een JavaScript workshop van Jad gevolgd. Dit was een medium workshop waarin de volgende punten voorbij kwamen:
+- Strings
+- Arrays (destructuring)
+- Objects (destructuring)
+- Optional chaining
+- Nullish coalescing
+- Search
+
+Dit was een leerzame workshop waarin er een goede basis werd uitgelegd. 
+

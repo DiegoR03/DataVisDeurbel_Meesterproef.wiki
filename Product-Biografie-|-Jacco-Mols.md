@@ -137,3 +137,9 @@ Dit ontwerp heb ik op gegeven moment wel aangepast, ik vond dat de details nog s
 ### Ai
 * Optimaliseren van data filters en functies, prompt: Ik gebruik nu meerdere forEach functies om onder andere de data in te laden. Hoe krijg ik hetzelfde resultaat zonder het gebruik van meerdere forEach functies?
 * Voorbeeld maken van hoe je data op een stricte manier filtert, prompt: Kan je een voorbeeld maken en uitleggen van een filter op de csv data?
+
+### Content
+* https://nl.wikipedia.org/wiki/Kolblei
+* https://nl.wikipedia.org/wiki/Snoek
+* https://nl.wikipedia.org/wiki/Baars
+* https://nl.wikipedia.org/wiki/Alver

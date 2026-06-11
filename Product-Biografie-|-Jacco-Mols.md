@@ -111,6 +111,17 @@ De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief
 ## Week 4
 Op maandag hebben ons astro project omgezet naar de juiste structuur. En nieuwe ideeën bedacht voor een soort visspel met een ander doel(mensen informeren) en leer de vissen kennen, waar je info over elke vis zou kunnen zien. Ook gesprek met Victor.
 
+We zijn de week weer begonnen met een gesprek bij Victor op kantoor. We hebben het gehad over onze vervolgstappen, enige problemen waar we tegenaan liepen en een validatie van onze samenwerking in ons team op post-its. We vinden de samenwerking nog steeds heel goed gaan, maar vonden wel dat we nog moesten kijken naar onze structuur in Astro. 
+
+Onze eerste vervolgstap was het terugkijken naar de feedback van week daarop en de structuur van onze code zo veranderen, dat wij met componenten werken en meer server-side inladen. De feedback voor mijn deel was best duidelijk, ik had namelijk niet enorm grote stappen kunnen maken maken vanwege mijn probleem met de data. Nadat we Astro hadden omgezet naar componenten kon ik wel gemakkelijk delen van de website uit zetten, waardoor het sneller laadde. 
+
+Na een terugblik op onze feedback ben heb ik weer een ontwerp gemaakt in Figma, dat ik erg op lijn vind liggen met de wensen van de opdrachtgever. Ik had bedacht om een sectie te maken waarin je alle vissen van visdeurbel kan leren kennen. Als je op een van de vissen klikt krijg je er meer informatie over te zien, alleen is deze keer de gallerij en informatie niet zo verstopt.
+
+Sinds ik al veel code had en wij nu in componenten werken was het niet zo erg moeilijk om de code om te zetten naar mijn gewenste ontwerp. Ik heb eerst een render functie die html rendert in een ul gebaseerd op soorten vissen voor twee verschillende plekken omdat ik dezelfde afbeeldingen 2 keer gebruik. Nu heb ik dat opgedeeld per component. 
+
+<img width="1502" height="808" alt="m-code-forEach-fishButton" src="https://github.com/user-attachments/assets/f8964e83-433e-4413-acbd-3f097dffd301" />
+
+<img width="1508" height="812" alt="m-code-renderHTML" src="https://github.com/user-attachments/assets/86250802-86fc-416f-a8aa-57e58b80f82a" />
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

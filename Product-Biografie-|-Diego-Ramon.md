@@ -24,7 +24,11 @@ Ik zal mij dit project op de komende onderwerpen focussen binnen het ontwerpen e
 <br><br>
 ### Week 3
 - Javascript voor gevorderde met Jad
-- 
+- Design review met Vasilis
+<br><br>
+### Week 4
+- Javascript voor gevorderde met Jad
+- Geen tweede workship ivm CSS day
 
 ## Start
 
@@ -120,6 +124,7 @@ Om dit te voorkomen heb ik gebruikt gemaakt van een gradient tussen de blauw kle
 // Figma uitwerking: <br><br>
 <img width="1022" height="693" alt="image" src="https://github.com/user-attachments/assets/bf386f8c-61de-4799-bef0-40494dd3bedc" />
 <br><br>
+### Achtergrond
 Nadat ik deze uitwerking met mijn team heb besproken ben ik gelijk gaan coderen in HTML, CSS en Javascript. Hoewel ik het vorige grafiek best goed heb uitgewerkt met `d3.js` was dit een nieuwe soort uitdaging. Ik moest niet aleen de colommen weer aan elkaar vast maken, maar ook werken met animaties. Ik ben begonnen met de colommen aan elkaar vast connecten en deze een gradient achtergrond te geven, maar een gradient achtergrond kan niet zoals met de normale `linear-background` in CSS, dit moet handmatig worden gedaan met `d3.js` sinds het een svg is:
 ``` 
 const svg = d3.select("#chart")
@@ -147,6 +152,7 @@ bgGradient.append("stop").attr("offset", "100%").attr("stop-color", "var(--color
 <br><br>
 Deze code was ebst complex om te vinden en ik heb veel moeten zoeken en proberen totdat ik de juiste attributes had gevonden, maar uiteindelijk was het resultaat wel een mooie gradient. De CSS optie werkt niet omdat het (technisch gezien) een `svg` is, deze kan je niet aanpassen met een `linear-background` maar alleen met een `fill` en die kun je alleen een gradient geven met javascript (met hoe ik het gebruik). <br><br>
 
+### data visualisatie zeewier
 Daarna ben ik verder gegaan met het uitwerken van de data doormiddel van zeewier en de bodem, dit was een flinke uitdaging en ik heb hier ook gebruik gemaakt van Gemini omdat ik dit echt niet alleen kon (leerdoel). Hoewel het in het begin niet helemaal voelde als mijn eigen code heb ik het wel eigen gemaakt door het flink aan te passen naar mijn eigen wensen. Om het zeewier voor elkaar te krijgen moest ik de eerder gefetchte data omzetten naar zeewier dat dynamisch is in lengte, hiervoor heb ik de volgende code gebruikt: <br><br>
 ```
 const seaweedClip = defs.append("clipPath").attr("id", "seaweed-clip");
@@ -213,6 +219,7 @@ const seaweedClip = defs.append("clipPath").attr("id", "seaweed-clip");
 <br><br>
 Deze code zorgt ervoor dat de lengte van het zeewier dynamisch wordt aangemaakt, maar zorgt er ook voor dat er een kleine data-lijn wordt aangemaakt zodat je sneller en gemakkelijker kan zien dat het hier om een grafiek gaat. De kleuren heb ik aangegeven met variabele uit de CSS sinds deze de huisstijl beter volgen, maar om het wat beter op het oog te laten vallen heb ik een kleine opacity verandering toegevoegd (Nog niet eind beslissing). De hoogte van het zeewier bepaald ik door de hoogte te berekenen vanaf te top van het grafiek. Ik berekent met `const dynamicTopY = groundY - (seaweedHeight * (0.8 + (i % 3) * 0.1));` het zeewier apart van de value van de bodem (sinds deze zin eigen value van `uploadedFish` heeft). Dat in combinatie met de seaweedHeight die ik eerder bereken met `const seaweedHeight = Math.max(groundY - topY, 0);` en wat andere values (die voornamelijk zijn ingevult door steeds een andere value in de voeren en weer te testen) is het zeewier zo accuraat als ik mogelijk kon maken. <br><br>
 
+### Vissen animaties
 Om het grafiek wat meer tot leven te brengen heb ik ook animaties toegevoegd doormiddel van bubbels en zwemmen vissen. Omdat ik dit met `d3.js` moet doen heb ik mijzelf gelimiteerd om het eerst te leren en daarna pas complexere animaties te maken (week 3). Hoewel ik al bekent ben met animaties en objecten toevoegen via javscript, was het niet met `svg`'s en  `d3.js`. Om dit te doen heb ik ook hulp gevraagt aan Gemini en heb ik mijn code eigen gemaakt. Ik heb twee functies gemaakt die allebei vrijwel dezelfde werking hebben maar dan met andere eind punten: `function initFishAnimation()` en `function initBubbleAnimation()`. Beide deze functies maken op dezelfde manier objecten aan, maar de uitwerking is anders sinds zij andere start punten hebben (horizontale en verticale as) en andere `svg` uitwerkingen hebben. <br><br>
 
 Voordat ik de `initFishAnimation` kon maken moest ik eerst de vis uitwerken in svg, ik heb dit eerst geprobeert met svg tools online, maar elke keer kwam er een vorm uit die helemaal niet leek op een vis, dus uiteindelijk heb ik aan geminin gevraagt om mijn bestaande svg code aan te passen naar dit: 
@@ -321,3 +328,194 @@ function initFishAnimation(svg, width, height, isMobile) {
 
 // Grafiek + nieuw design + hover <br>
 <img width="1423" height="640" alt="image" src="https://github.com/user-attachments/assets/e6eb5b1e-0d1c-42b7-a5fd-7a50ffca80c1" />
+
+
+### Feedback punten
+* Geweigerde uploads niet perse nodig om te zien, is niet nuttig voor de bezoeker.
+* Moet net wat meer in de huisstijl, is net iets te 'spongebob'.
+* Idee van de grafiek is leuk
+* Dag en nacht dingen erbij, van licht naar donker in kleur
+* Tekst pijltje moet een gewoom pijltje zijn
+
+## Week 3
+Week 3 begon zoals week 2, maar deze keer moesten wij weer naar het kantoor van onze coach. Bij zijn kantoor hebben wij ons product nog een keer gepresenteert. Hier kregen wij nog wat feedback houe wij ons volgende gesprek met de opdrachtgever aan kunnen pakken, waar wij op moetten letten en eventuele andere tips. 
+<br>
+Na dit gesprek zijn wij gelijk doro naar school gegaan en hebben wij de feedback nogmaals bekeken. Wij hebben de feedback daarna per onderdeel verdeelt en zijn gelijk verder gegaan met de takenverdeling updaten, een Github release maken en nieuwe branches maken zodat wij gelijk verder konden.
+<br><br>
+Ik ben gelijk begonnen met het verwerken van mijn feedback voor de section "Het beste tijdstip van het seizoen". Er was veel te doen voor deze section, even een recap:
+* Geweigerde uploads niet perse nodig om te zien, is niet nuttig voor de bezoeker.
+* Moet net wat meer in de huisstijl, is net iets te 'spongebob'.
+* Idee van de grafiek is leuk
+* Dag en nacht dingen erbij, van licht naar donker in kleur
+* Tekst pijltje moet een gewoom pijltje zijn
+
+### Nieuw grafiek
+Ik moest doen mijn hele grafiek re-designen, verbeteren en een andere manier vinden om de data te tonen. Ik ben gelijk gaan brainstormen en Figma ingedoken om dit te verbeterem. Hoewel dit flink wat tijd heeft gekost heb ik uiteindelijk wel een beter idee verzonnen:
+`Een grafiek (huidig) maar zonder het spongebob thema. Het maakt gebruik van dezelfde huisstijl als de Visdeurbel nu doet, je hebt nog wel vissen en bubbels op de achtergrond, maar je kan deze keer per vis kijken wat het beste tijdstip is.`
+<br><br>
+
+Ik ben gelijk begonnen met coderen en heb veel veranderingen gemaakt:
+- Ik heb de kleuren van het grafiek zelf veranderd. De water achtergrond is vervavngen voor de licht goude achtergrond van de originele website in combinatie met de paarse kleur als data visualisatie. 
+- Ik heb een navigatie balk gemaakt aan de linker kant van het grafiek. Hier kan je kiezen uit "Totale activiteit", "Uploadedfish" en de andere vissen. De totale activiteit spreek voor zichzelf, die laat alle interacties met de deurbel zien. De UploadedFish laat zien wanneer iemand daadwerkelijk een foto heeft geüpload, dit betekent dat het alle vissen samen zijn opgeteld. En de vissen individueel laten zien op welk tijdstep over een hele periode het beste moment is om een bepaalde vis te spotten.
+- Daarnaast heb ik onder en naast de grafiek door middel van tekst en pijlen aangegeven om welke waardes het gaat
+<br><br>
+<img width="1847" height="572" alt="image" src="https://github.com/user-attachments/assets/dd70ed74-61b4-4c84-a56d-6b79e956a4b3" />
+
+### Gemiddelde tijd / Vis activiteit
+Nadat ik het grafiek af had ben ik een andere section gaan maken zodat wij nóg een visualisatie konden aantonen bij de opdrachtgever. Dit is de al bestaande sectie die aangeeft hoeveel foto's er zijn ingestuurd en hoelang het duurt voordat je een vis zien. Voor ons is het de opdracht om deze om te zetten naar een visualisatie voor wanneer de visdeurbel offline staat. (Ik heb deze section in een vrij korte tijd gemaakt en ben helemaal vergeten dat de visdeurbel offline gaat)
+<br><br>
+Voor het eerste gedeelte heb ik een soort visuele timer gemaakt zodat je kan zien hoelang het duurt voordat je gemiddeld een vis zien in combinatie met een echt werkende klok, en toon ik aan welke vis als laatste is gespot. Zo krijgen bezoeker een beetje een idee welke vis zij kunnen verwachten en hoelang dat ongeveer kan duren. Dit heb ik gedaan emt de volgende code (niet alles, want het past anders niet :P)
+```
+clockGroup.append("circle").attr("r", radius - 6).attr("fill", "none").attr("stroke", "var(--color-dark-green)").attr("stroke-width", 4);
+    clockGroup.append("rect").attr("x", -6).attr("y", -radius).attr("width", 12).attr("height", 6).attr("fill", "var(--color-dark-green)").attr("rx", 2);
+
+    const gradenMinuten = (gemiddeldeMinuten / 60) * 360;
+
+    const wijzer = clockGroup.append("line")
+        .attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", -(radius - 16))
+        .attr("stroke", "var(--color-purple)")
+        .attr("stroke-width", 4)
+        .attr("stroke-linecap", "round");
+
+    const secondenWijzer = clockGroup.append("line")
+        .attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", -(radius - 12))
+        .attr("stroke", "var(--color-purple)").attr("opacity", 0.6).attr("stroke-width", 2).attr("stroke-linecap", "round")
+        .attr("class", "stopwatch-second-hand");
+
+    wijzer.transition().duration(1200).ease(d3.easeElasticOut.amplitude(1).period(0.4)).attr("transform", `rotate(${gradenMinuten})`);
+
+    let huidigeSeconde = new Date().getSeconds();
+    secondenWijzer.transition().duration(1200).ease(d3.easeElasticOut.amplitude(1).period(0.4)).attr("transform", `rotate(${huidigeSeconde * 6})`);
+
+    window.stopwatchInterval = d3.interval(() => {
+        huidigeSeconde++;
+        secondenWijzer.transition().duration(100).ease(d3.easeLinear).attr("transform", `rotate(${huidigeSeconde * 6})`);
+    }, 1000);
+
+    clockGroup.append("circle").attr("r", 5).attr("fill", "var(--color-dark-green)");
+
+    const textDiv = wrapper.append("div").attr("id", "stopwatch-text");
+    const minutenTekst = gemiddeldeMinuten === 1 ? "minuut" : "minuten";
+
+    textDiv.html(`
+        Gemiddeld duurt het <span class="stopwatch-text-highlight">${gemiddeldeMinuten} ${minutenTekst}</span> voordat je 
+        een 🐟 vis ziet. De <span class="stopwatch-text-highlight">${latestFishName}</span> was als laatst gespot.
+    `);
+```
+<br><br>
+Door weer met `d3.js` te werken heb ik een klok kunnen tekenen die daarna in combinatie met `const startWindow = new Date(endWindow.getTime() - (60 * 60 * 1000));` zo accuraat mogelijk de echte seconde wijzer volgen. Hiermee heb ik uiteindelijk als resultaat een simpel maar werkende section kunnen maken:
+<br><br>
+<img width="1852" height="545" alt="image" src="https://github.com/user-attachments/assets/127f0521-39b9-432e-a636-bc852db47515" />
+<br><br>
+Ik wilde het niet laten op één gedeelte dus heb ik, via de pijl knopjes eronder, nog een gedeelte gebouwd die te maken heeft emt deze tijd. Ik heb een tijdlijn gemaakt van het laatste opgenomen uur zodat bezoeker niet alleen de laatst gespotte vis kunnen zien, maar ook alle vissen van het afgelopen uur. Dit heb ik gedaan met de volgende code:
+```
+g.append("g")
+        .attr("transform", `translate(0, ${tlHeight / 2})`)
+        .attr("class", "timeline-axis")
+        .call(xAxis);
+
+    if (groupedFish.length === 0) {
+        g.append("text")
+            .attr("x", tlWidth / 2).attr("y", tlHeight / 2 - 5).attr("text-anchor", "middle")
+            .text("Geen vissen gezien in dit uur.");
+    } else {
+        const dotsGroup = g.append("g").attr("class", "dots-layer");
+        const interactionGroup = g.append("g").attr("class", "interaction-layer");
+
+        dotsGroup.selectAll(".fish-dot")
+            .data(groupedFish)
+            .enter()
+            .append("circle")
+            .attr("class", (d, i) => `fish-dot dot-index-${i}`)
+            .attr("cx", d => xScale(d.date))
+            .attr("cy", tlHeight / 2)
+            .attr("r", 6);
+
+        dotsGroup.selectAll(".fish-label")
+            .data(groupedFish)
+            .enter()
+            .append("text")
+            .attr("class", "fish-timeline-label")
+            .attr("x", d => xScale(d.date))
+            .attr("y", (tlHeight / 2) - 12)
+            .attr("text-anchor", "start")
+            .attr("transform", d => `rotate(-45, ${xScale(d.date)}, ${(tlHeight / 2) - 12})`)
+            .text(d => d.names.length === 1 ? "1 vis" : `${d.names.length} vissen`);
+
+        interactionGroup.selectAll(".interaction-rect")
+            .data(groupedFish)
+            .join("circle")
+            .attr("cx", d => xScale(d.date))
+            .attr("cy", tlHeight / 2)
+            .attr("r", 6)
+            .attr("fill", "rgba(255,255,255,0)")
+            .style("cursor", "pointer")
+            .on("mouseenter", function (event, d) {
+                const i = groupedFish.indexOf(d);
+                d3.select(`.dot-index-${i}`)
+                    .attr("r", 8)
+                    .style("fill", "var(--color-dark-green)");
+
+                let tooltipContent = `<h3>${tijdFormaat(d.date)}</h3><div id='line'></div>`;
+                d.names.forEach(name => {
+                    tooltipContent += `<p>🐟 <strong>${name}</strong><br></p>`;
+                });
+
+                d3.select("#tooltip")
+                    .style("display", "block")
+                    .html(tooltipContent);
+            })
+            .on("mousemove", function (event) {
+                const tooltip = d3.select("#tooltip");
+                const tooltipNode = tooltip.node();
+                const tooltipWidth = tooltipNode ? tooltipNode.getBoundingClientRect().width : 180;
+
+                let leftPosition = event.pageX + 15;
+                if (event.clientX + tooltipWidth + 20 > window.innerWidth) {
+                    leftPosition = event.pageX - tooltipWidth - 15;
+                }
+                tooltip
+                    .style("left", leftPosition + "px")
+                    .style("top", (event.pageY - 40) + "px");
+            })
+            .on("mouseleave", function (event, d) {
+                const i = groupedFish.indexOf(d);
+                d3.select(`.dot-index-${i}`)
+                    .attr("r", 6)
+                    .style("fill", "");
+                d3.select("#tooltip").style("display", "none");
+            });
+    }
+```
+<br><br>
+Deze tijdlijn is in de span van een paar uur gemaakt dus werkt niet helemaal perfect zoals ik het zou willen, maar het laat de data zien op een dynamische manier en op een duidelijke manier. Volgende week (als deze tijdlijn wordt goedgekeurd) wil ik graag verder werken aan het verbeteren van de tijdlijn en meer toepassen van de huisstijl:
+<br><br>
+<img width="1852" height="546" alt="image" src="https://github.com/user-attachments/assets/09204b53-03fc-4fd1-9686-e795613ae8f8" />
+
+
+### Feedback punten
+
+Hoelang voordat je de volgende vis ziet / visactiviteit afgelopen uur
+* De visdeurbel is uit, dus het heeft geen nut om vissen in het laatste uur te tonen.
+* Denk na over hoe je de tijdlijn kan aanpassen naar iets wat ‘niet actueel’ is.
+
+Beste tijdstip van het seizoen
+* Gebruik de pijlen die ook op de site staan / of iets wat hierop lijkt.
+* Filter is klein. Neemt veel ruimte in en geeft een krap gevoel, geef alles wat meer ruimte.
+* Alle tekst in filter is nu uppercase, misschien lowercase?
+* Borderradius onderin wordt afgesneden.
+* Tijdslijnen zijn moeilijk te zien.
+* Doe misschien iets met dag en nacht.
+* Geef context om te zeggen wat je laat zien.
+* Probeer het dus een beetje aan te sluiten bij de visualisatie met het aquarium.
+* Gebruik niet te nieuwe elementen (hergebruik buttons ect)
+
+
+## Week 4
+<img width="1600" height="715" alt="image" src="https://github.com/user-attachments/assets/eacbace8-7f0e-4c5d-b453-9a3a999851c4" />
+<img width="1600" height="713" alt="image" src="https://github.com/user-attachments/assets/b1cda609-32e8-4fbb-a7a3-87ba8dadedf3" />
+
+
+<img width="1168" height="919" alt="image" src="https://github.com/user-attachments/assets/3edf453c-ed1f-4ad0-aa48-471e550a1746" />
+
+

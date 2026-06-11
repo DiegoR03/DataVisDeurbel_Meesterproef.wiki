@@ -117,11 +117,17 @@ Onze eerste vervolgstap was het terugkijken naar de feedback van week daarop en 
 
 Na een terugblik op onze feedback ben heb ik weer een ontwerp gemaakt in Figma, dat ik erg op lijn vind liggen met de wensen van de opdrachtgever. Ik had bedacht om een sectie te maken waarin je alle vissen van visdeurbel kan leren kennen. Als je op een van de vissen klikt krijg je er meer informatie over te zien, alleen is deze keer de gallerij en informatie niet zo verstopt.
 
-Sinds ik al veel code had en wij nu in componenten werken was het niet zo erg moeilijk om de code om te zetten naar mijn gewenste ontwerp. Ik heb eerst een render functie die html rendert in een ul gebaseerd op soorten vissen voor twee verschillende plekken omdat ik dezelfde afbeeldingen 2 keer gebruik. Nu heb ik dat opgedeeld per component. 
+Sinds ik al veel code had en wij nu in componenten werken was het niet zo erg moeilijk om de code om te zetten naar mijn gewenste ontwerp. Ik heb eerst een render functie die html rendert in een ul gebaseerd op soorten vissen voor twee verschillende plekken omdat ik dezelfde afbeeldingen 2 keer gebruik. Nu heb ik dat opgedeeld per component. Verder zorg ik er nu voor dat ik in een forEach functie dat ik de data van de aangeklikte vis ophaal, waaronder de afbeeldingen en de naam. Verder voeg ik een classList toe van 'active' die de popover open of dicht doet en door de variabel isOpen kan je ook de huidig geopenden optie sluiten, wat voor een fijnere UX zorgt.
+
+<img width="1508" height="812" alt="m-code-renderHTML" src="https://github.com/user-attachments/assets/86250802-86fc-416f-a8aa-57e58b80f82a" />
 
 <img width="1502" height="808" alt="m-code-forEach-fishButton" src="https://github.com/user-attachments/assets/f8964e83-433e-4413-acbd-3f097dffd301" />
 
-<img width="1508" height="812" alt="m-code-renderHTML" src="https://github.com/user-attachments/assets/86250802-86fc-416f-a8aa-57e58b80f82a" />
+<img width="1489" height="744" alt="m-week4-ontwerp" src="https://github.com/user-attachments/assets/90155e50-e245-4538-a511-c7f0a7b35a81" />
+
+Dit ontwerp heb ik op gegeven moment wel aangepast, ik vond dat de details nog steeds erg verstopt waren en als alle opties dicht waren was de hele sectie erg leeg. Daarom heb ik het zo veranderd dat je een algemene placeholder hebt voor de popover die altijd een optie open heeft staan.
+
+<img width="1489" height="740" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

@@ -111,7 +111,9 @@ De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief
 ## Week 4
 Op maandag hebben ons astro project omgezet naar de juiste structuur. En nieuwe ideeën bedacht voor een soort visspel met een ander doel(mensen informeren) en leer de vissen kennen, waar je info over elke vis zou kunnen zien. Ook gesprek met Victor.
 
-We zijn de week weer begonnen met een gesprek bij Victor op kantoor. We hebben het gehad over onze vervolgstappen, enige problemen waar we tegenaan liepen en een validatie van onze samenwerking in ons team op post-its. We vinden de samenwerking nog steeds heel goed gaan, maar vonden wel dat we nog moesten kijken naar onze structuur in Astro. 
+We zijn de week weer begonnen met een gesprek bij Victor op kantoor. We hebben het gehad over onze vervolgstappen, enige problemen waar we tegenaan liepen en een validatie van onze samenwerking in ons team op post-its. We vinden de samenwerking nog steeds heel goed gaan, maar vonden wel dat we nog moesten kijken naar onze structuur in Astro.
+
+<img width="1600" height="1200" alt="m-proces-victor-2" src="https://github.com/user-attachments/assets/a255845a-3598-420f-95b4-86900f3b59ca" />
 
 Onze eerste vervolgstap was het terugkijken naar de feedback van week daarop en de structuur van onze code zo veranderen, dat wij met componenten werken en meer server-side inladen. De feedback voor mijn deel was best duidelijk, ik had namelijk niet enorm grote stappen kunnen maken maken vanwege mijn probleem met de data. Nadat we Astro hadden omgezet naar componenten kon ik wel gemakkelijk delen van de website uit zetten, waardoor het sneller laadde. 
 

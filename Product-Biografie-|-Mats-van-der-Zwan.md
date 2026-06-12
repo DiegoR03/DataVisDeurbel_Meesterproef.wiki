@@ -194,3 +194,22 @@ Daarna heb ik weer een JavaScript workshop van Jad gevolgd. Dit was een medium w
 
 Dit was een leerzame workshop waarin er een goede basis werd uitgelegd. 
 
+### Woensdag
+Vandaag hebben we helaas niet heel veel kunnen doen, omdat The Web You Want dag 2 alweer aangebroken was! Hier hebben we een aantal interessante talk gehad, maar ook een aantal die ik niet zo heel boeiend vond. Ik heb notes gemaakt bij de talk van Leonie Watson, en deze kan je terug vinden op mijn meesterschaps blog.
+
+### Donderdag 
+Vandaag stond vooral in het teken van het op orde krijgen van mijn documentatie. Ik heb alles aangevuld wat ik nog extra wou laten zien, maar dit is eigenlijk alles waar ik vandaag aan heb gewerkt. 
+
+
+### Vrijdag
+Vandaag hebben we weer een gesprek gehad met de opdrachtgever, en daar hebben we weer feedback van ontvangen. Voor de wereldkaart die ik heb gemaakt heb ik nog deze laatste puntjes ontvangen:
+
+- Heel veel paars, probeer dat goud achtige kleurtje, of roze of blauwgroen. Dit is voor de lijn en voor de vis.
+- Check ook de landcontouren.
+- De vis heeft een groene lijn, wat wegvalt op de lijnen van de landen.
+- Ruimte tussen emoji en statistieken.
+- Actieve styling voor landen.
+- De slag wereld kaart over knop ietsjes naar onder.
+
+Hier ga ik de laatste dagen nog aan werken. Ook is ons verteld om verder geen nieuwe dingen te maken, maar om gewoon de puntjes op de i te zetten. 
+

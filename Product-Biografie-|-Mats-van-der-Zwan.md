@@ -220,4 +220,12 @@ Verder heb ik vandaag niet zo veel meer kunnen doen.
 ### Maandag
 We begonnen met een meeting met Victor. Hier hebben we weer onze voortgang/feedback besproken. Ook hebben we een klein beetje gewerkt aan de code wat rechttrekken samen met Victor.
 
+Ik heb vandaag veel gewerkt aan het toepassen van de huisstijl voor de hele site. Zo heb ik alle verschillende knoppen die we hebben op de site allemaal een consistente vormgeving gegeven. Dit zorgt ervoor dat je meer het gevoel hebt dat het allemaal bij elkaar hoort. 
 
+Ook de focus indicatoren heb ik aangepast naar de juiste stijl en overal toegepast. 
+
+Ik heb er ook voor gezorgd dat alle spacing klopt t.o.v de echte site, en de juiste font sizes zijn toegepast per heading en paragraphs. 
+
+<img width="374" height="107" alt="Screenshot 2026-06-15 at 16 04 41" src="https://github.com/user-attachments/assets/1aede72b-2e45-480e-83cb-95ca4a47590c" />
+
+<img width="486" height="93" alt="Screenshot 2026-06-15 at 16 05 09" src="https://github.com/user-attachments/assets/8488dcda-eafa-44c3-ac2e-39dbc60eb7d2" />

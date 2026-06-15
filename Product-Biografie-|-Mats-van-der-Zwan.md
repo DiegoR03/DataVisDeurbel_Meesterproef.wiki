@@ -213,3 +213,11 @@ Vandaag hebben we weer een gesprek gehad met de opdrachtgever, en daar hebben we
 
 Hier ga ik de laatste dagen nog aan werken. Ook is ons verteld om verder geen nieuwe dingen te maken, maar om gewoon de puntjes op de i te zetten. 
 
+Verder heb ik vandaag niet zo veel meer kunnen doen.
+
+
+## Week 5
+### Maandag
+We begonnen met een meeting met Victor. Hier hebben we weer onze voortgang/feedback besproken. Ook hebben we een klein beetje gewerkt aan de code wat rechttrekken samen met Victor.
+
+

@@ -229,3 +229,7 @@ Ik heb er ook voor gezorgd dat alle spacing klopt t.o.v de echte site, en de jui
 <img width="374" height="107" alt="Screenshot 2026-06-15 at 16 04 41" src="https://github.com/user-attachments/assets/1aede72b-2e45-480e-83cb-95ca4a47590c" />
 
 <img width="486" height="93" alt="Screenshot 2026-06-15 at 16 05 09" src="https://github.com/user-attachments/assets/8488dcda-eafa-44c3-ac2e-39dbc60eb7d2" />
+
+### Dinsdag
+Vandaag stond in het teken van de laatste loodjes leggen, omdat we morgen al de presentatie hebben aan de opdrachtgever! Ik ben vandaag dus begonnen met het toepassen van de allerlaatste feedback die ik heb gekregen. 
+

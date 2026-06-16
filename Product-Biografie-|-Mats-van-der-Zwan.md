@@ -233,3 +233,17 @@ Ik heb er ook voor gezorgd dat alle spacing klopt t.o.v de echte site, en de jui
 ### Dinsdag
 Vandaag stond in het teken van de laatste loodjes leggen, omdat we morgen al de presentatie hebben aan de opdrachtgever! Ik ben vandaag dus begonnen met het toepassen van de allerlaatste feedback die ik heb gekregen. 
 
+Ik begon met het aanpassen van de kleur van de vis, omdat ik als feedback had ontvangen om dit aan te passen. Ook heb ik de lijn van de vis aangepast. 
+
+<img width="184" height="81" alt="Screenshot 2026-06-16 at 09 51 50" src="https://github.com/user-attachments/assets/22919247-666f-488e-ac10-9dc6925f040b" />
+
+Daarna heb ik bij de statistieken van de landen de spacing een beetje aangepast, omdat dit te dicht op elkaar stond. 
+
+De grootste verandering is dat ik er nu voor heb gezorgd dat wanneer je op een land klikt, de kaart daarop inzoomt, maar wel ten alle tijden Utrecht en de lijn in beeld houdt, hierdoor is dat altijd zichtbaar, wat bijdraagt aan de visualisatie.
+
+<img width="1728" height="941" alt="Screenshot 2026-06-16 at 10 52 51" src="https://github.com/user-attachments/assets/3bcc2409-8460-413d-906c-052912358727" />
+
+<img width="446" height="758" alt="Screenshot 2026-06-16 at 10 53 51" src="https://github.com/user-attachments/assets/3c7107d9-58f7-4984-8b08-819d28e8f556" />
+
+Ook heb ik nog even de tooltip aangepast zodat deze net wat beter bij de huisstijl past.
+

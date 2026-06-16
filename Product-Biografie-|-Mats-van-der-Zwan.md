@@ -247,3 +247,73 @@ De grootste verandering is dat ik er nu voor heb gezorgd dat wanneer je op een l
 
 Ook heb ik nog even de tooltip aangepast zodat deze net wat beter bij de huisstijl past.
 
+## Bronnenlijst
+### D3.js
+Gebruikt voor het visualiseren van de wereldkaart, projecties, interacties, zoomfunctionaliteit en SVG-rendering.
+
+* D3 Geo. https://d3js.org/d3-geo
+* D3 Zoom. https://d3js.org/d3-zoom
+* D3 Selection. https://d3js.org/d3-selection
+
+### TopoJSON
+Gebruikt voor het omzetten van wereldkaartdata naar GeoJSON-features die door D3 gerenderd kunnen worden.
+
+* Bostock, M. TopoJSON Client. https://github.com/topojson/topojson-client
+* World Atlas. Country Boundaries Data. https://github.com/topojson/world-atlas
+
+### SVG en animaties
+Gebruikt voor het tekenen van de vis, de route tussen landen en Utrecht en de bewegende visanimatie.
+
+* MDN SVG Paths Tutorial. https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
+* MDN animateMotion. https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion
+* MDN SVG Basics. https://developer.mozilla.org/en-US/docs/Web/SVG
+
+
+### JavaScript
+Gebruikt voor data-analyse, sorteringen, toegankelijkheid en interacties.
+
+* MDN Array.prototype.sort(). https://developer.mozilla.org/enUS/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+* MDN Map. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+* MDN Set. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
+* MDN URLSearchParams. https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+
+
+### Toegankelijkheid
+Gebruikt voor keyboard-navigatie, focus states en screenreader-ondersteuning.
+
+* MDN. Keyboard-navigable JavaScript widgets. https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets
+* W3C Web Accessibility Initiative. ARIA Authoring Practices Guide. https://www.w3.org/WAI/ARIA/apg/
+
+
+### Landcodes en vlaggen
+Gebruikt voor het omzetten van landcodes naar leesbare landnamen en vlaggen.
+
+* i18n-iso-countries. https://www.npmjs.com/package/i18n-iso-countries
+
+
+### Astro
+Gebruikt voor het opzetten van componenten en het structureren van de website.
+
+* Astro Documentation. https://docs.astro.build
+
+
+### CSS en responsive design
+Gebruikt voor layout, component styling en responsive gedrag.
+
+* MDN. CSS Grid Layout. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+* MDN. Flexbox. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox
+* MDN. Media Queries. https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries
+
+
+### Huisstijl en ontwerp
+Gebaseerd op de aangeleverde Visdeurbel-huisstijl, feedbacksessies met de opdrachtgever en bestaande Visdeurbel-uitingen.
+
+* Visdeurbel. Huisstijlrichtlijnen en ontwerpfeedback. Interne projectdocumentatie.
+* Feedbacksessies met opdrachtgever tijdens sprintreviews en voortgangsgesprekken.
+
+
+### AI-ondersteuning
+Gebruikt voor technische ondersteuning, code reviews, refactoring, SVG-animaties, D3-visualisaties en toegankelijkheidsverbeteringen.
+
+* OpenAI. (2026). ChatGPT (GPT-5.5). https://chatgpt.com
+

@@ -512,10 +512,44 @@ Beste tijdstip van het seizoen
 
 
 ## Week 4
+Week 4 begon vrij normaal, maar ook met een bepaalde druk, het einde kwam meer in zicht en de zenuwen begonnen wel op te bouwen. Wij begonnen weer bij onze coach, zoals vorige week hadden wij ons product nogmaals gepresenteert. Wij kregen nog wat nuttige feedback op zowel ons product als de product biografie en de design rationale! Wij kregen ook nog wat korte tips voor het volgende gesprek, maar op basis van onze info ging dit gesprek een stuk beter.
+<br>
+Na dit gesprek zijn wij gelijk weer door naar school gegaan. Eenmaal op school gingen wij eerst de feedback terug kijken zodat wij een soort mini planning konden maken wat wij nog konden doen, welke onderdelen vervanging nodig hadden en wie wat doet. 
+<br><br>
+Ik ben gelijk weer begonnen met het verwerken van mijn feedback voor zowel de sections "Het beste tijdstip van het seizoen" als "Vis activiteit". Ik zal een korte recap geven vopor beide sections
+#### Het beste tijdstip van het seizoen
+* Knoppen zijn paars en het is niet duidelijk dat het knoppen zijn
+* Uploadedfish is niet duidelijk voor de bezoeken
+* Geen duidelijk verschil tussen dag en nacht
+* De vissen die op de achtergrond zwemmen hebben maar 1 vorm, voeg net zoals "De vis an het seizoen" verschillende vissen toe
+* Nog steeds te cartoon achtig
+* Ruimte tussen de tekst links (Deurbellers ->) en de navigatie knoppen is te klein
+* Gebruik de pijlen van de website bij de teksten
+
+#### Vis activiteit
+* Data is niet relevant, het laat de gemiddelde tijd van 'nu' zien terwijl de vis deurbel offline gaat, dus er zal geen 'nu' tijd meer zijn.
+* Tijdlijn is ook niet relevant. Tijdlijn laat het afgelopen uur zien, maar de visdeurbel gaat offline. 
+* Hele idee van de section goed, maar uitvoering moet voor het seizoen worden
+<br><br>
+
+Ik ben gelijk verder gaan werken en brainstormen hoe ik de sections nu wil uitwerken, ik zal weer zoals gewoonlijk elke section uitschrijven hieronder:
+
+### Het beste tijdstip van het seizoen
+Hoewel ik flink wat aanpassingen moest maken, hoefde ik niet het hele grafiek opnieuw te maken, dit was een gigantische opluchtig. Ik ben gelijk gaan brainstormen hoe ik de feedback kon vertalen naar oplossingen. Ten eertse moest ik de styling voor de buttons aanpassing zodat het meer past bij de huisstijl, dit houdt in:
+* Een witte achtergrond
+* Donker groene border
+* Donker groene tekst
+* Paarse active state
+* Beige container achtergrond kleur
+
+<img width="1168" height="919" alt="image" src="https://github.com/user-attachments/assets/3edf453c-ed1f-4ad0-aa48-471e550a1746" />
+
+### Vis activiteit
 <img width="1600" height="715" alt="image" src="https://github.com/user-attachments/assets/eacbace8-7f0e-4c5d-b453-9a3a999851c4" />
 <img width="1600" height="713" alt="image" src="https://github.com/user-attachments/assets/b1cda609-32e8-4fbb-a7a3-87ba8dadedf3" />
 
 
-<img width="1168" height="919" alt="image" src="https://github.com/user-attachments/assets/3edf453c-ed1f-4ad0-aa48-471e550a1746" />
 
+
+### Feedback punten
 

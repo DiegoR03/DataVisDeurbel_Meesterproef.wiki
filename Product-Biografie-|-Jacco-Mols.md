@@ -131,7 +131,7 @@ Dit ontwerp heb ik op gegeven moment wel aangepast, ik vond dat de details nog s
 
 <img width="1489" height="740" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
 
-De opdracht vond dit ontwerp stukken beter dan de verstopte popover, hij vond het ook super leuk dat je nu foto's kon zien per vis. Wat waar ik nog wel aan moest werken was de hierarchy van de elementen
+De opdracht vond dit ontwerp stukken beter dan de verstopte popover, hij vond het ook super leuk dat je nu foto's kon zien per vis. Waar ik nog wel aan moest werken was de hierarchy van de elementen in de popover, de titel van de sectie en de titel van de vis bijvoorbeeld zijn nu even groot. Verder vond hij de knoppen bij dit onderdeel niet passen bij de gehele website omdat we allemaal andere knoppen gebruiken.
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

@@ -109,7 +109,6 @@ Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je 
 De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief over de meeste nieuwe dingen die wij hadden toegevoegd aan onze versie. Ik vond het alleen erg jammer dat ik niet had kunnen maken wat ik wilde maken voor deze test vanwege mijn back-end probleem. Hij vond dat er ook niet veel was veranderd aan mijn onderdeel, wat ook klopte. Ook vond hij het idee niet geweldig, omdat nu de galerij van de vissen erg verstopt stond, en hij het idee geen goede toepassing vond van de andere onderdelen. Hier gaan we dus nog andere versies van maken volgende week.
 
 ## Week 4
-Op maandag hebben ons astro project omgezet naar de juiste structuur. En nieuwe ideeën bedacht voor een soort visspel met een ander doel(mensen informeren) en leer de vissen kennen, waar je info over elke vis zou kunnen zien. Ook gesprek met Victor.
 
 We zijn de week weer begonnen met een gesprek bij Victor op kantoor. We hebben het gehad over onze vervolgstappen, enige problemen waar we tegenaan liepen en een validatie van onze samenwerking in ons team op post-its. We vinden de samenwerking nog steeds heel goed gaan, maar vonden wel dat we nog moesten kijken naar onze structuur in Astro.
 
@@ -132,6 +131,12 @@ Dit ontwerp heb ik op gegeven moment wel aangepast, ik vond dat de details nog s
 <img width="1489" height="740" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
 
 De opdracht vond dit ontwerp stukken beter dan de verstopte popover, hij vond het ook super leuk dat je nu foto's kon zien per vis. Waar ik nog wel aan moest werken was de hierarchy van de elementen in de popover, de titel van de sectie en de titel van de vis bijvoorbeeld zijn nu even groot. Verder vond hij de knoppen bij dit onderdeel niet passen bij de gehele website omdat we allemaal andere knoppen gebruiken.
+
+
+## Week 5
+Deze week hadden we maar 2 dagen om aanpassingen te brengen aan ons product gebaseerd op de feedback van vorige week. Ik heb er bijvoorbeeld voor gezorgd dat de knoppen meer bij de huisstijl passen van de website en een soort gelijke styling als de andere onderdelen. Daarnaast heb ik meer informatie toegepast over de vis en verschillende visfeitjes gemaakt.
+
+Verder had ik deze week nog op advies van Victor mijn quiz onderdeel aangepast, zodat het duidelijker is dat je het spel kan spelen. 
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

@@ -116,22 +116,53 @@ Voor de datavisualisaties is gebruikgemaakt van D3.js, een JavaScript-library wa
   * Week 1: Hele leuke animatie. De emoji van de landvlag werkt echter niet op Windows. Advies: laat de header uiteindelijk weg en laat alleen het logo staan, de header past op dit moment niet.
 
 ### Visdeurbellers over de hele wereld
-In week 2 is er een wereldmap toegevoegd met D3 om aan te tonen waar de visdeurbellers vandaan komen.
-* Week 2 Feedback:
-  * Maak een lijst naast de wereldkaart zodat mensen er snel langs kunnen navigeren.
-  * Geef de legenda een nieuwe plaatsing en houd de skip-button dichter bij de sectie zelf.
-  * De witte landen op een witte achtergrond geven een ongemakkelijk gevoel over arme/lege landen; verander de indeling van wat en hoe je het laat zien.
-  * Het mist nu nog interactiegevoel en de specifieke "Visdeurbel saus feeling". Tekst gecentreerd houden is hier een no-go. Bouw het eventueel op per continent.
-  * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
-<br><br>
-* Week 3 Feedback:
-  * Gebruik paars in de kaart in plaats van groen. Het bolletje moet het visdeurbel-logo worden.
-  * Trek een lijn die altijd op het land op rang nummer 1 start, en laat visjes over de lijn in de richting van Utrecht bewegen.
-  * Lijn de knop naar rechts uit, voeg icoontjes toe bij de landstatistieken en kijk goed naar de gehanteerde text styles.
-  * Zorg dat het on-brand is: gebruik dus géén goud, zilver of brons.
-  * Verwijder de losse belletjes; deze leiden meer af dan dat ze iets toevoegen.
-  * Technisch punt: Kijk even goed naar Fiji, dat eiland wordt momenteel afgesneden.
+* Iteratie 1: 
+  * Onderbouwing: In deze eerste versie heb ik een interactieve wereldkaart toegevoegd met D3.js om inzichtelijk te maken waar visdeurbellers vandaan komen. Het doel was om bezoekers op een visuele manier te laten zien hoe internationaal het bereik van De Visdeurbel is. Landen werden ingekleurd op basis van het aantal bezoekers en gebruikers konden landen selecteren om meer informatie te zien. Daarnaast heb ik een legenda toegevoegd zodat gebruikers de betekenis van de kleuren konden begrijpen. De focus lag in deze fase vooral op het neerzetten van de basisfunctionaliteit en het verwerken van de bezoekersdata in een begrijpelijke visualisatie.
 
+   * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
+
+   * Feedback: 
+    * Maak een lijst naast de wereldkaart zodat mensen er snel langs kunnen navigeren.
+    * Geef de legenda een nieuwe plaatsing en houd de skip-button dichter bij de sectie zelf.
+    * De witte landen op een witte achtergrond geven een ongemakkelijk gevoel over arme/lege landen; verander de indeling van wat en hoe je het laat zien.
+    * Het mist nu nog interactiegevoel en de specifieke “Visdeurbel saus feeling”. Tekst gecentreerd houden is hier een no-go. Bouw het eventueel op per continent.
+<br><br>
+
+
+
+* Iteratie 2: 
+  * Onderbouwing: Op basis van de ontvangen feedback heb ik de wereldkaart uitgebreid met meer context en interactie. Naast de kaart heb ik een top-3 lijst geplaatst zodat gebruikers direct kunnen zien welke landen de meeste visdeurbellers hebben geleverd en hier eenvoudig tussen kunnen navigeren. Je kunt op landen klikken om daar statistieken van te zien. Vanuit dit land wordt een route naar Utrecht getoond, waarbij visjes over de lijn bewegen. Hiermee krijgt de visualisatie meer persoonlijkheid en wordt de relatie tussen bezoekers en Utrecht beter zichtbaar. Utrecht is zichtbaar op de kaart door middel van een label en een gekleurd bolletje. Verder is ook Antartica nu weggehaald, omdat deze veel ruimte innam op de kaart, maar weinig toegevoegde waarde had, aangezien niemand vanaf daar de Visdeurbel zou bezoeken.
+
+  * <img width="1728" height="873" alt="Screenshot 2026-06-19 at 00 41 01" src="https://github.com/user-attachments/assets/69f7ae0a-5f50-4941-b45e-ed389bdd269d" />
+
+  * Feedback: 
+    * Gebruik paars in de kaart in plaats van groen. Het bolletje moet het Visdeurbel-logo worden.
+    * Trek een lijn die altijd op het land op rang nummer 1 start, en laat visjes over de lijn in de richting van Utrecht bewegen.
+    * Lijn de knop naar rechts uit, voeg icoontjes toe bij de landstatistieken en kijk goed naar de gehanteerde text styles.
+    * Zorg dat het on-brand is: gebruik dus géén goud, zilver of brons.
+    * Verwijder de losse belletjes; deze leiden meer af dan dat ze iets toevoegen.
+    * Technisch punt: Kijk even goed naar Fiji, dat eiland wordt momenteel afgesneden.
+    * De vis heeft een groene lijn, wat wegvalt op de lijnen van de landen.
+    * De actieve styling voor landen mag wat duidelijker.
+<br><br>
+
+
+* Iteratie 3: 
+  * Onderbouwing: Om de kaart meer karakter te geven heb ik de kleuren aangepast naar de paarse tinten uit de huisstijl van De Visdeurbel. Daarnaast wordt nu automatisch het populairste land geselecteerd bij het laden van de pagina, deze trekt automatisch een lijn richting De Visdeurbel in Utrecht. De section is nu verder perfect uitgelijnd zoals ze dat op de echte visdeurbelsite ook doen. Verder heb ik icoontjes toegevoegd bij de statistieken om zo voor meer duidelijkheid te zorgen. De decoratieve belletjes zijn verwijdert, omdat deze teveel afleiding veroorzaakte. De kaart is ook een klein beetje opgeschoven om te zorgen dat Fiji niet wordt afgeknipt. Ook heb ik voor de accessibility de actieve styling wat aangepast, zodat deze een duidelijker contrast heeft tegenover de andere landen. Ik heb nu ook een custom svg visje dat over de lijn beweegt. Deze lijn en de vis zelf zijn ook van kleur veranderd, omdat het anders wel erg eentonig werd als alles paars is. 
+
+Deze versie van de kaart is wat ik heb gepresenteerd bij de laatste presentatie aan de opdrachtgever, hierna heb ik nog wat feedback ontvangen voor wat ik eventueel voor de expo nog aan zou kunnen passen om net dat laatste beetje over de lijn te trekken.
+
+  * <img width="1728" height="941" alt="Screenshot 2026-06-16 at 10 52 51" src="https://github.com/user-attachments/assets/3bcc2409-8460-413d-906c-052912358727" />
+
+  * Feedback: 
+    * Probeer nog net wat meer verschil in paars te krijgen voor dat beetje extra contrast.
+    * Probeer ook wat leuker de top 3 lijst aan te pakken, door de paarse hover een andere kleur te geven.
+
+
+* Iteratie 4/eindproduct: 
+  * Onderbouwing: Het uiteindelijke ontwerp combineert bezoekersdata met interactieve elementen die aansluiten bij de identiteit van De Visdeurbel. Door gebruik te maken van routes naar Utrecht, bewegende vissen, huisstijlkleuren en toegankelijke navigatie ontstaat een visualisatie die zowel informatief als speels is. Tegelijkertijd blijft de kaart bruikbaar voor verschillende doelgroepen door de toevoeging van keyboard-navigatie, focus states en een skip-link voor toegankelijkheid. Ook heb ik dus bij dit laatste ontwerp nog de hover kleur bij de top 3 landen aangepast naar een mooie goud gele kleur die uit de huisstijl komt, en ik heb geprobeerd het contrast tussen de landen net wat heftiger te maken door de scales aan te passen.
+
+  * <img width="1280" height="605" alt="WhatsApp Image 2026-06-18 at 12 50 04" src="https://github.com/user-attachments/assets/854cbf1a-51b0-48c7-a12c-45a1c178e1eb" />
 
 ### Vis van het seizoen
 Dit onderdeel begon als een statisch overzicht en groeide gaandeweg uit naar een interactief aquarium-concept.

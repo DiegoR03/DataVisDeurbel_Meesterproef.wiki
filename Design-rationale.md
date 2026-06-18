@@ -94,6 +94,12 @@ modulair en houden wij rekening met performance, responsiveness en toegankelijkh
 ### Vormen
 ### Componenten
 
+## Code structuur
+Iedereen heeft zijn eigen Javascript, CSS en HTMl bestanden waar zij in werken. Zo voorkomen wij merge conflicts en andere problemen. Aan het einde importen wij alle componenten in, dit doen wij in de index.astro. 
+* Boven in de server-side code laden wij alle componenten in met `import [locatie]`. 
+* De CSS laden wij apart in, dit doen wij in de server-side van de componenten zelf, ook met `import [locatie]`. 
+* Als laatste importen wij de Javsacript codes met de gebruikelijke `<script>` tag.
+
 ## Verantwoording ontwerp
 ### Algemeen
 * Voorbereiding & Presentatie: Bereid de tests goed voor met vragen, laat de debriefing zien en vertel wat ieders rol is. Maak een presentatie (slides) met de planning om structuur in het verhaal te brengen. Voorbereiding en vragen mogen in een apart document.

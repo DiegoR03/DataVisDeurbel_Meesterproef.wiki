@@ -141,17 +141,35 @@ Dit onderdeel begon als een statisch overzicht en groeide gaandeweg uit naar een
    * Feedback: Het ontwerp komt nu nog direct uit het huidige design. Een andere insteek zou veel interessanter zijn. De scroll-animatie is leuk, maar de text alignment klopt niet.
 
 <br><br>
+
+* Iteratie 2: Bij het tweede feedback moment was dit onderdeel nog niet af. Wel kwam er al feedback over. Voor het project Vis van het seizoen zijn we momenteel de eerste concepten aan het uitwerken. Het idee om een aquarium-omgeving te creëren werd zeer enthousiast ontvangen; het geeft de gebruiker echt het gevoel alsof ze in een gracht kijken. Om dit effect te versterken, willen we een fietswrak aan de bodem toevoegen.
+
+De afbeeldingen worden geplaatst, waarbij we de vissen in hun natuurlijke verhoudingen tonen. We houden het beeld bewust rustig en focussen op een top 3 van de meest gespotte of bijzondere vissen, gecombineerd met een optie voor user feedback.
 * Week 2 Feedback: Het aquarium-idee vinden ze heel vet ("Alsof je echt naar een gracht kijkt"). Dit is momenteel een Work In Progress (WIP).
   * Ideeën voor de uitwerking: Plaats de afbeeldingen in een HTML5 Canvas. Voeg een Utrechts detail toe zoals een fietswrak. Maak het niet te druk qua vissen, maar toon bijvoorbeeld een top 3 van meest gespotte of bijzondere vissen (inclusief user feedback).
   * Interactie: Voeg een drag-and-drop optie toe om met de vissen te slepen, waarna ze vervolgens weer terugzwemmen.
 <br><br>
-* Week 3 Feedback:
-  * Zet er duidelijk bij wat de getallen achter de vissen echt betekenen.
-  * Geef de vissenrij bovenaan minder vorm als harde knoppen.
-  * Alle vissen zijn nu klein en hebben dezelfde grootte; gebruik de 'echte' biologische groottes voor de visualisatie van de vissen.
-  * De bodem is nog te cartoony en moet meer in de huisstijl passen. Pas de waterschaduw aan op basis van de beschikbare assets.
-  * Verwerk elementen van de Utrechtse gracht zelf: hoe diep is deze, hoe breed? Voeg leuke, herkenbare details toe.
-  * Orden de lay-out wat beter (net als bij de wereldkaart) in plaats van de volledige breedte te gebruiken.
+
+* Iteratie 3:
+   * Voor de derde iteratie was er een visualisatie. Hierbij kon je alle vissen zien zwemmen. Hoe meer je van de vis zag in het aquarium, hoe vaker die gespot was. Ook kon je bovenin het scherm alle vissen zien en daarnaast in het bubbeltje het aantal zien met hoe vaak je gespot waren. Ook was er een knop om te wisselen tussen alle vissen en de top 3 vissen die gespot zijn. Ik heb hierbij gelijk de feedback verwerkt van vorige week. Dus er was al gelijk een wrak in het water te zien en een wissel tussen top 3 en alle.
+
+   * <img width="1512" height="816" alt="Scherm­afbeelding 2026-06-18 om 21 19 38" src="https://github.com/user-attachments/assets/6a45958a-129d-4649-8306-1355bd8d409d" />
+
+* Week 3 Feedback: 
+   * Zet er duidelijk bij wat de getallen achter de vissen echt betekenen. Geef de vissenrij bovenaan minder vorm als harde knoppen. Alle vissen zijn nu klein en hebben dezelfde grootte; gebruik de 'echte' biologische groottes voor de visualisatie van de vissen. De bodem is nog te cartoony en moet meer in de huisstijl passen. Pas de waterschaduw aan op basis van de beschikbare assets. Verwerk elementen van de Utrechtse gracht zelf: hoe diep is deze, hoe breed? Voeg leuke, herkenbare details toe. Orden de lay-out wat beter (net als bij de wereldkaart) in plaats van de volledige breedte te gebruiken.
+
+* Iteratie 4:
+   * Voor de vierde iteratie is er gezorgd dat het minder een aquarium gevoel geeft en meer een gracht. Daarom is er nu een stenen muur achtergrond, zodat je sneller ziet dat het in de gracht van Utrecht bevind. De vissen zijn ook naar de zijkant verplaatst en de gracht wat kleiner gemaakt, zodat het wat minder overweldigend is. Ook is erbij gezet wat het getal naast de vis betekent. 
+   * <img width="1511" height="803" alt="Scherm­afbeelding 2026-06-18 om 21 23 23" src="https://github.com/user-attachments/assets/50cec158-9955-42c6-89be-5e3c04ca0f60" />
+   * <img width="1512" height="812" alt="Scherm­afbeelding 2026-06-18 om 21 25 31" src="https://github.com/user-attachments/assets/22160d9e-7a43-4fbc-a325-fe72897504b7" />
+   * Feedback: Schaal de vissen beter op echte groottes, zodat er een beter verschil is tussen de vissen. X gespot hoeft niet als je dit al uitlegt in de zin erboven. Zorg dat de knoppen wat duidelijker zijn zoals de map bovenaan. En moeten de knoppen van alle vissen echt daarboven staan? Of niet bij de lijst?. Hele leuke achtergrond op deze manier! Als je visknoppen uiteindelijk niet lukken zorg dan dat het er niet uit ziet als een knop
+
+
+ 
+
+
+
+
 
 
 ### Vis activiteit

@@ -268,3 +268,32 @@ De wcag draait om de volgende onderwerpen:
 Om de website zo inclusief mogelijk te maken houden we ons graag minimaal aan de standaard eisen van de wcag, Verdere verbeteringen zullen benoemd worden in de design rationale.
 
 ## Verklaring WCAG in onze website
+
+## Bronnen
+* https://www.w3schools.com/js/js_dates.asp
+* https://www.w3schools.com/jsref/jsref_filter.asp
+* https://www.w3schools.com/js/js_const.asp
+* https://d3js.org/d3-scale/linear
+* https://d3js.org/d3-selection/joining-data
+* https://d3js.org/d3-shape/line
+* https://d3js.org/d3-selection/events
+* https://d3js.org/d3-shape/area
+* https://d3js.org/d3-axis
+* https://d3js.org/d3-geo
+* https://d3js.org/d3-zoom
+* https://d3js.org/d3-ease
+* https://d3js.org/d3-timer/interval
+* https://d3js.org/d3-selection/selecting
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty
+* https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString
+* https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+* 
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
+* https://github.com/topojson/topojson-client
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion
+* https://www.npmjs.com/package/i18n-iso-countries
+<br><br>
+### AI:
+* Gemini
+* ChatGPT

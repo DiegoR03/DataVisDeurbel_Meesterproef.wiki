@@ -135,7 +135,11 @@ In week 2 is er een wereldmap toegevoegd met D3 om aan te tonen waar de visdeurb
 
 ### Vis van het seizoen
 Dit onderdeel begon als een statisch overzicht en groeide gaandeweg uit naar een interactief aquarium-concept.
-* Week 1 Feedback: Het ontwerp komt nu nog direct uit het huidige design. Een andere insteek zou veel interessanter zijn. De scroll-animatie is leuk, maar de text alignment klopt niet.
+* Iteratie 1:
+   * Als eerste iteratie van dit onderdeel was er heel letterlijk naar de figma gekeken. De 3 grafieken die erin stonden letterlijk namaken. Voor dit onderdeel heb ik met d3 grafieken laten maken, waarbij je dus met live data kon zien hoeveel vissen er waren gespot. Je kon hierbij alleen de 3 meest gespotte vissen zien. Voor de rest zat er een kleine scroll animatie op. 
+   * <img width="1512" height="835" alt="Scherm­afbeelding 2026-06-18 om 21 16 56" src="https://github.com/user-attachments/assets/2b0324cc-0e85-4f23-9c4d-a20fd940dd7a" />
+   * Feedback: Het ontwerp komt nu nog direct uit het huidige design. Een andere insteek zou veel interessanter zijn. De scroll-animatie is leuk, maar de text alignment klopt niet.
+
 <br><br>
 * Week 2 Feedback: Het aquarium-idee vinden ze heel vet ("Alsof je echt naar een gracht kijkt"). Dit is momenteel een Work In Progress (WIP).
   * Ideeën voor de uitwerking: Plaats de afbeeldingen in een HTML5 Canvas. Voeg een Utrechts detail toe zoals een fietswrak. Maak het niet te druk qua vissen, maar toon bijvoorbeeld een top 3 van meest gespotte of bijzondere vissen (inclusief user feedback).

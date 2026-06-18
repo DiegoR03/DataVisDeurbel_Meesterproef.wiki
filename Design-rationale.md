@@ -153,10 +153,10 @@ De afbeeldingen worden geplaatst, waarbij we de vissen in hun natuurlijke verhou
 * Iteratie 4:
    * Voor de vierde iteratie is er gezorgd dat het minder een aquarium gevoel geeft en meer een gracht. Daarom is er nu een stenen muur achtergrond, zodat je sneller ziet dat het in de gracht van Utrecht bevind. De vissen zijn ook naar de zijkant verplaatst en de gracht wat kleiner gemaakt, zodat het wat minder overweldigend is. Ook is erbij gezet wat het getal naast de vis betekent. 
    * <img width="1300" alt="Scherm­afbeelding 2026-06-18 om 21 23 23" src="https://github.com/user-attachments/assets/50cec158-9955-42c6-89be-5e3c04ca0f60" />
-<br>
+
    * <img width="1300" alt="Scherm­afbeelding 2026-06-18 om 21 25 31" src="https://github.com/user-attachments/assets/22160d9e-7a43-4fbc-a325-fe72897504b7" />
    * Feedback: Schaal de vissen beter op echte groottes, zodat er een beter verschil is tussen de vissen. X gespot hoeft niet als je dit al uitlegt in de zin erboven. Zorg dat de knoppen wat duidelijker zijn zoals de map bovenaan. En moeten de knoppen van alle vissen echt daarboven staan? Of niet bij de lijst?. Hele leuke achtergrond op deze manier! Als je visknoppen uiteindelijk niet lukken zorg dan dat het er niet uit ziet als een knop
-<br><br>
+
 * Iteratie 5:
    * Voor de vijfde iteratie was er gezorgd dat die klaar is, het moest namelijk gepresenteerd worden aan de opdrachtgever. Al het feedback is hierbij dus ook verwerkt. De vissen zijn nu geschaald op groottes en als bonus is er ook bij dat hun zwemsnelheid accuraat geschaald is. De "x gespot" is weggehaald en de tekst daarboven is nu in de huisstijl. Ook staan alle knoppen nu links van de gracht. En niet alleen staan ze nu links, maar ze zijn nu ook zo gestijlt als alle andere knoppen, in de huisstijl dus. De visknoppen zijn niet minder als een knop gestijlt omdat ze nu ook echt wat doen. Je kan er op klikken en dan zie je in de gracht alleen die vis rondzwemmen. Ook is er een hover boven de vissen toegevoegd, zodat je gelijk kan zien welke vis het is en niet eerst in het lijstje hoeft te zoeken naar welke het nou is. Ook is er aan de zijkant van de gracht een waterpeilpaal neergezet, zodat je kan zien hoe hoog het water staat. De tekst staat nu ook eindelijk goed en er is meer in de gracht neergezet, zodat het net wat voller lijkt.
    *  <img width="1300" alt="Scherm­afbeelding 2026-06-18 om 21 26 58" src="https://github.com/user-attachments/assets/6dcf0a28-2bfd-43e5-bde6-e08dbab80fa4" />

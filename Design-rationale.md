@@ -231,6 +231,8 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 * Header emoji van land-vlag werkt niet op windows
 
 ### Vis van het seizoen
+<img width="1400" height="500" alt="Screenshot 2026-06-01 at 14 09 45" src="https://github.com/user-attachments/assets/c2ae4838-0fd7-483b-9cde-7e7f57b5845a" />
+
 * Vis van seizoen ontwerp komt direct uit design, andere manier zou veel interessanter zijn
 * Leuke scroll animatie
 * De text alignment klopt niet
@@ -272,7 +274,7 @@ In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. Hieruit hebben
 * Text niet gecentreerd houden, is een no go
 
 ### Vis van het seizoen
-<img width="1400" height="500" alt="Screenshot 2026-06-01 at 14 09 45" src="https://github.com/user-attachments/assets/c2ae4838-0fd7-483b-9cde-7e7f57b5845a" />
+
 
 * Nog niet af, WIP
 * ⁠Aquarium idee vinden ze vet. "Alsof je echt naar een gracht kijkt"

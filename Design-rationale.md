@@ -201,46 +201,55 @@ Dit onderdeel richtte zich op de actuele statistieken van de visdeurbel.
 
 
 
-### Leer onze vissen kennen
-
+### Leer onze vissen kenne
 * Iteratie 1
   * Onderbouwing: Voor de eerste iteratie van dit onderdeel had heel simpel een galerij gemaakt van de visfoto's van de maand. Mijn idee was om een extra detail te tonen over elke foto als je er op klikt. Je kan dan boven de foto zien wanneer de foto was genomen en welke vis op de foto staat. Ook als je met je muis over een foto heen gaat krijg je een tooltip te zie waar de naam van de vis op staat. Dit vond ik een leuke toevoeging aan de galerij en iets dat wat meer interactie bracht dan alleen maar beeld. Mijn doel was om wat meer informatie te tonen bij de afbeeldingen zodat je de gebruikers wat meer kan betrekken bij het ontwerp
   * <img width="1495" height="500" alt="m-proces-site-2" src="https://github.com/user-attachments/assets/68b578df-4c50-4980-a2c9-b873efdca648" />
-<img width="1507" height="500" alt="m-proces-site-3" src="https://github.com/user-attachments/assets/48a45f82-7b54-47d3-a60a-c97c61f3b9a5" />
+  * <img width="900" height="500" alt="m-proces-site-3" src="https://github.com/user-attachments/assets/48a45f82-7b54-47d3-a60a-c97c61f3b9a5" />
   * Feedback: Het idee van de Visfoto van de maand werd positief ontvangen, maar de foto’s worden handmatig uitgekozen waardoor het concept niet helemaal aansluit op de werkelijkheid. Daarom ga ik volgende week op zoek naar een nieuw concept.
 
 <br></br>
 
 * Iteratie 2
   * Onderbouwing: Om de individuele vissen meer op de voorgrond te zetten had ik bedacht om een popover te maken voor elke vis apart. In de popover kan je dan verschillende informatie over de vissen lezen, foto's bekijken van die vis en verschillende visfeitjes zien. Ik heb me vooral gericht op het ontwerpen van de popover. Om de popover te openen heb ik een lijst van alle vissen gemaakt in een lijst van knoppen. Als je op een van de knoppen klikt opent de vergelijkbare popover met alle informatie. 
-  * <img width="1497" height="1228" alt="m-proces-popover-fishDetail" src="https://github.com/user-attachments/assets/5ced2f22-2cb6-4f0b-a90a-3dedad0beaac" />
+  * <img width="900" height="500" alt="m-proces-popover-fishDetail" src="https://github.com/user-attachments/assets/5ced2f22-2cb6-4f0b-a90a-3dedad0beaac" />
   * Feedback: De visgalerij stond nog te veel verstopt, waardoor gebruikers deze niet snel zouden vinden. Ook vond de opdrachtgever dat het concept nog niet goed aansloot op de rest van de website
 
 <br><br>
 
 * Iteratie 3
   * Onderbouwing: Mijn doel van deze versie was om de informatie over elke vis niet zo verstopt te zetten. Ik had er daarom voor gekozen om een algemene popover te maken aan de rechter kant van het scherm en aan de linker kant een lijst te maken van knoppen waarmee je de informatie kan aanpassen in de popover gebaseerd op welke knop je klikte. Ik wilde deze keer graag wat leukere foto's laten zien en heb daarom 4 afbeeldingen uitgekozen om te laten zien hoe leuk dit zou kunnen zijn. Ik vond dat een paarse achtergrond wel erg leuk staan bij deze sectie en ook passend bij de huisstijl.
-  * <img width="1489" height="740" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
-  * Feedback: Dit ontwerp werd veel beter ontvangen dan de eerdere verstopte popover. De opdrachtgever vond het vooral leuk dat je nu per vis foto’s kunt bekijken. Wel moet de hiërarchie in de popover nog verbeterd worden, omdat de titel van de sectie en de titel van de vis nu even groot zijn. Ook passen de knoppen nog niet goed bij de rest van de website en moeten deze beter aansluiten op de bestaande stijl.
+  * <img width="900" height="500" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
+  * Feedback: De opdrachtgever vond dit ontwerp duidelijk beter dan de eerdere verstopte popover. Vooral het feit dat je nu per vis foto’s kunt bekijken werd als erg positief ervaren. Wel moet er nog gewerkt worden aan de hiërarchie binnen de popover, omdat de titel van de sectie en de titel van de vis nu nog even groot zijn. Daarnaast sluiten de knoppen nog niet goed aan bij de rest van de website, omdat deze afwijken van de bestaande stijl.
+
+<br></br>
+
+* Iteratie 4
+  * Onderbouwing: Voor deze iteratie had ik veel gewerkt aan het ontwerp en hierarchy van de popover. Ik had er bijvoorbeeld voor gezorgd dat de knoppen meer op een stijl liggen met die van de andere secties. Ook heb ik de tekst over de vissen groter gemaakt en nog enige visfeitjes toegevoegd. Daarnaast heb ik ervoor gezorgd dat je op de afbeeldingen kan klikken om ze te openen.
+  * <img width="900" height="500" alt="m-proces-week5-leervissenkenne" src="https://github.com/user-attachments/assets/db5b9dd2-c9a7-4ae1-84f8-3f78a13d725d" />
+  * <img width="900" height="500" alt="FISH" src="https://github.com/user-attachments/assets/76bfb11c-133b-4044-a282-d3deac9215f7" />
+  * Feedback: De opdrachtgever vond het leuk dat je per vis foto’s kunt bekijken. Wel werd meegegeven om nog te letten op de hiërarchie van de verschillende onderdelen en de opbouw van de tekst binnen de popover. Ook passen de knoppen nog niet goed bij de rest van de website. Als idee werd nog meegegeven om dit onderdeel eventueel te combineren met een andere sectie en er een soort Pokémon-kaart van te maken.
+
+<br></br>
+
+* Iteratie 5
+  * Onderbouwing: Voor de laatste iteraties van dit onderdeel vond ik het interessant als ik iets in de richten van een soort pokemon kaart maak. Op zo'n kaart krijg je namelijk soort stats te lezen, waardoor de gebruiker niet veel moeite hoeft te doen om alle informatie binnen te krijgen. Je kan nu dus door de carousel heen klikken om van kaart naar kaart te navigeren in een soort cirkel. In elke kaart kan je ook verschillende afbeeldingen bekijken.
+  * <img width="900" height="500" alt="PokemonCards" src="https://github.com/user-attachments/assets/84997967-618d-4eaf-806f-1deaa8a9ea95" />
 
 <br></br>
 
 ### Kan jij de vis herkennen?
 * iteratie 1
-  * Feedback: (Vis foto van de maand): Foto's worden op de hand uitgekozen. Let bij de labels goed op de toegankelijkheid en gebruik een vervangende naam voor elke vis. Een soort 'Spotify Wrapped' opzet is een leuk alternatief idee voor dit overzicht.
+  * Onderbouwing: Om voor meer interactie te zorgen hadden we in de tweede week het idee om een soort visquiz te maken. Hierin krijgen gebruikers een willekeurige afbeelding te zien, je kan vervolgens om een van de visopties klikken om te raden welke vis er op de afbeelding staat. Deze afbeeldingen komen uit de data en zijn gefilterd op likelyhoodoffish en of het onbekende vissen zijn.
+  * <img width="900" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
+  * Feedback:  De opdrachtgevers spelen het spelletje wel, maar de gebruiker snapt in deze vorm niet direct wat de bedoeling is. Het nodigt nog niet echt uit om te doen. Het mag er visueel nog wel cooler en leuker uit gaan zien. Suggestie: Maak een galerij-selectie per vis (bijvoorbeeld 6 duidelijke foto's van een Baars wanneer je op 'Baars' klikt).
 
-<br></br>
-
-* iteratie 2
-* Week 2 Feedback: De opdrachtgevers spelen het spelletje wel, maar de gebruiker snapt in deze vorm niet direct wat de bedoeling is. Het nodigt nog niet echt uit om te doen. Het mag er visueel nog wel cooler en leuker uit gaan zien.
-  * Suggestie: Maak een galerij-selectie per vis (bijvoorbeeld 6 duidelijke foto's van een Baars wanneer je op 'Baars' klikt).
-  * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
+* Iteratie 2
+  * Onderbouwing: Wij vonden dat de quiz nog wel een leuke toevoeging was op de gehele website en hebben daarom nog laatste aanpassingen gebracht aan dit onderdeel. Zo hebben we de quizkeuzes veranderd naar knoppen zodat het duidelijk is dat je erop kan klikken. En de teksten verder aangepast wat beter aanduidt wat je met deze sectie kan doen.
+  * <img width="900" height="500" alt="??" src="https://github.com/user-attachments/assets/9e6c04ff-7d54-4548-b6ca-a4e6fd41104d" />
+  * Feedback: Het ziet er met een ander ontwerp veel duidelijker uit wat de gebruiker nou echt moet doen. Toch zien we wel graag foto's terug waar vissen op staan in plaats van lege foto's.
 
 <br><br>
-
-* Iteratie 3
-  * Week 3 Feedback: Het pure raad-element is bij nader inzien niet de juiste richting, omdat de deurbelfoto's vaak erg onduidelijk zijn voor een quiz. Je kunt in plaats van 4 willekeurige foto’s beter kiezen voor kwalitatieve foto’s en biologische data die online te vinden zijn, aangevuld met leuke feitjes over de vissen.
-  * Besteed extra tijd aan wat het uiteindelijke doel van deze sectie wordt. Onderzoek of het samenvoegen met het aquarium-concept handig is, of dat dit een losstaand gedeelte moet blijven om te voorkomen dat het te druk wordt.
 
 
 ## De WCAG eisen
@@ -284,6 +293,18 @@ Om de website zo inclusief mogelijk te maken houden we ons graag minimaal aan de
 * https://developer.mozilla.org/en-US/docs/Web/Accessibility/Keyboard-navigable_JavaScript_widgets
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
 * 
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for
+* https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/dataset
+* https://developer.mozilla.org/en-Web/HTML/Global_attributes/tabindex
+* https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random
+* https://developer.mozilla.org/en-US/docs/Web/API/setTimeout
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/focus
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join
+* https://developer.mozilla.org/en-US/docs/Web/API/Element/closest
+
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
 * https://github.com/topojson/topojson-client
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion

@@ -253,18 +253,18 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 * gebruik ook een vervangende naam voor elke vis
 * Een soort Spotify wrapped is wel een leuk alternatief idee 
 
-Uit de eerste test met Cyd bleek dat we nog te veel aan het ontwerpen zijn volgens de originele website. Het was van belang dat we nog bij elke sectie even terug keken naar het idee en ontwerp om nog met iets te komen dat nieuwer en origineler is. Verder waren we wel erg goed op weg in de back-end en was het ontwerp erg volgens de huisstijl.
+Uit de eerste test met Cyd bleek dat we nog te veel aan het ontwerpen zijn volgens de originele website. Het was van belang dat we nog bij elke sectie even terug keken naar het idee en ontwerp om nog met iets te komen dat nieuwer en origineler is. Ook mochten we beter ons best doen om het te presenteren, we hadden geen power point voorbereid en er zat geen duidelijke structuur in ons verhaal. Verder waren we wel erg goed op weg in de back-end en was het ontwerp erg volgens de huisstijl.
 
 ## Week 2 test bij Studio Moan - Utrecht
-In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. Hieruit hebben erg veel nuttige feedback kunnen krijgen voor onze tweede versie
+In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. We hadden deze keer ons best gedaan om ons team en werk goed te presenteren en introduceren. We hebben presentatie slides gemaakt om te vertellen hoe dit traject verder verloopt en wat wij allemaal hadden gemaakt. Hieruit hebben erg veel nuttige feedback kunnen krijgen voor onze tweede versie
 
 ### Wereld map
 <img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
 
-* ⁠Lijst naast de wereld map
+* ⁠Maak een lijst naast de wereld map
 * ⁠Zo kunnen mensen er snel langs
-* ⁠Legenda nieuwe plaatsing
-* ⁠Skip button meer bij de section houden 
+* ⁠Geef de legenda een nieuwe plaatsing
+* Skip button meer bij de section houden 
 * ⁠Ongemakkelijk gevoel over arme landen
 * Achtergrond is wit, maar landen ook
 * Indeling hoe je het laat zien en wat je laat zien nog even veranderen
@@ -274,7 +274,6 @@ In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. Hieruit hebben
 * Text niet gecentreerd houden, is een no go
 
 ### Vis van het seizoen
-
 
 * Nog niet af, WIP
 * ⁠Aquarium idee vinden ze vet. "Alsof je echt naar een gracht kijkt"

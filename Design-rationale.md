@@ -128,8 +128,6 @@ Voor de datavisualisaties is gebruikgemaakt van D3.js, een JavaScript-library wa
     * Het mist nu nog interactiegevoel en de specifieke “Visdeurbel saus feeling”. Tekst gecentreerd houden is hier een no-go. Bouw het eventueel op per continent.
 <br><br>
 
-
-
 * Iteratie 2: 
   * Onderbouwing: Op basis van de ontvangen feedback heb ik de wereldkaart uitgebreid met meer context en interactie. Naast de kaart heb ik een top-3 lijst geplaatst zodat gebruikers direct kunnen zien welke landen de meeste visdeurbellers hebben geleverd en hier eenvoudig tussen kunnen navigeren. Je kunt op landen klikken om daar statistieken van te zien. Vanuit dit land wordt een route naar Utrecht getoond, waarbij visjes over de lijn bewegen. Hiermee krijgt de visualisatie meer persoonlijkheid en wordt de relatie tussen bezoekers en Utrecht beter zichtbaar. Utrecht is zichtbaar op de kaart door middel van een label en een gekleurd bolletje. Verder is ook Antartica nu weggehaald, omdat deze veel ruimte innam op de kaart, maar weinig toegevoegde waarde had, aangezien niemand vanaf daar de Visdeurbel zou bezoeken.
 
@@ -146,7 +144,6 @@ Voor de datavisualisaties is gebruikgemaakt van D3.js, een JavaScript-library wa
     * De actieve styling voor landen mag wat duidelijker.
 <br><br>
 
-
 * Iteratie 3: 
   * Onderbouwing: Om de kaart meer karakter te geven heb ik de kleuren aangepast naar de paarse tinten uit de huisstijl van De Visdeurbel. Daarnaast wordt nu automatisch het populairste land geselecteerd bij het laden van de pagina, deze trekt automatisch een lijn richting De Visdeurbel in Utrecht. De section is nu verder perfect uitgelijnd zoals ze dat op de echte visdeurbelsite ook doen. Verder heb ik icoontjes toegevoegd bij de statistieken om zo voor meer duidelijkheid te zorgen. De decoratieve belletjes zijn verwijdert, omdat deze teveel afleiding veroorzaakte. De kaart is ook een klein beetje opgeschoven om te zorgen dat Fiji niet wordt afgeknipt. Ook heb ik voor de accessibility de actieve styling wat aangepast, zodat deze een duidelijker contrast heeft tegenover de andere landen. Ik heb nu ook een custom svg visje dat over de lijn beweegt. Deze lijn en de vis zelf zijn ook van kleur veranderd, omdat het anders wel erg eentonig werd als alles paars is. 
 
@@ -158,9 +155,14 @@ Deze versie van de kaart is wat ik heb gepresenteerd bij de laatste presentatie 
     * Probeer nog net wat meer verschil in paars te krijgen voor dat beetje extra contrast.
     * Probeer ook wat leuker de top 3 lijst aan te pakken, door de paarse hover een andere kleur te geven.
 
+* Iteratie 4 / eindproduct:
+  * Onderbouwing: In het eindproduct heb ik geprobeerd om de wereldkaart niet alleen als datavisualisatie te laten werken, maar ook echt als onderdeel van De Visdeurbel. De kaart laat nog steeds zien waar bezoekers vandaan komen, maar door de route naar Utrecht en de bewegende vis krijgt de data meer betekenis: je ziet als gebruiker letterlijk hoe bezoekers vanuit verschillende landen richting de Visdeurbel komen.
 
-* Iteratie 4/eindproduct: 
-  * Onderbouwing: Het uiteindelijke ontwerp combineert bezoekersdata met interactieve elementen die aansluiten bij de identiteit van De Visdeurbel. Door gebruik te maken van routes naar Utrecht, bewegende vissen, huisstijlkleuren en toegankelijke navigatie ontstaat een visualisatie die zowel informatief als speels is. Tegelijkertijd blijft de kaart bruikbaar voor verschillende doelgroepen door de toevoeging van keyboard-navigatie, focus states en een skip-link voor toegankelijkheid. Ook heb ik dus bij dit laatste ontwerp nog de hover kleur bij de top 3 landen aangepast naar een mooie goud gele kleur die uit de huisstijl komt, en ik heb geprobeerd het contrast tussen de landen net wat heftiger te maken door de scales aan te passen.
+Op basis van de laatste feedback heb ik de visuele hiërarchie verder aangepakt. De hoverkleur van de top 3 landen heb ik aangepast naar een goudgele kleur uit de huisstijl. Hierdoor valt interactie beter op, zonder terug te gaan naar de eerdere goud-, zilver- en bronsranglijst die te veel als een wedstrijd aanvoelde. De ranking blijft dus duidelijk, maar sluit nu beter aan bij de visuele identiteit van de site.
+
+Ook heb ik het contrast tussen landen versterkt door de kleurenschaal aan te passen. In eerdere versies lagen de paarstinten dicht bij elkaar, waardoor het verschil tussen landen met weinig en veel bezoekers minder goed zichtbaar was. Door de schaal duidelijker te maken, wordt de kaart sneller leesbaar en kunnen gebruikers beter zien welke landen relatief veel bezoekers hebben.
+
+Daarnaast heb ik aandacht besteed aan toegankelijkheid. De kaart is niet alleen met de muis te gebruiken, maar bevat ook focus states, keyboard-navigatie en een skip-link waarmee gebruikers de interactieve kaart kunnen overslaan. Hierdoor blijft de visualisatie bruikbaar voor verschillende soorten gebruikers. Het eindresultaat combineert daarmee data, interactie, huisstijl en toegankelijkheid in één onderdeel.
 
   * <img width="1280" height="605" alt="WhatsApp Image 2026-06-18 at 12 50 04" src="https://github.com/user-attachments/assets/854cbf1a-51b0-48c7-a12c-45a1c178e1eb" />
 

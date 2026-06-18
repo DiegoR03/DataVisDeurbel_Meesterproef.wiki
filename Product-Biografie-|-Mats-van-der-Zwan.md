@@ -247,6 +247,18 @@ De grootste verandering is dat ik er nu voor heb gezorgd dat wanneer je op een l
 
 Ook heb ik nog even de tooltip aangepast zodat deze net wat beter bij de huisstijl past.
 
+
+### Woensdag
+Vandaag was het zover, de laatste presentatie aan de opdrachtgever. Hier hebben we samen met het andere visdeurbel groepje onze laatste versies laten zien van ons product. De klant was erg tevreden over onze producten en kon niet wachten om hier verder iets mee te doen.
+
+Tijdens onze presentatie kregen we actief nog wat laatste feedback van de opdrachtgever. Deze laatste puntjes wil ik morgen nog gaan verwerken in ons product waarna we echt klaar zijn met het codeer en design gedeelte van deze opdracht.
+
+
+
+
+
+
+
 ## Bronnenlijst
 ### D3.js
 Gebruikt voor het visualiseren van de wereldkaart, projecties, interacties, zoomfunctionaliteit en SVG-rendering.

@@ -95,17 +95,79 @@ modulair en houden wij rekening met performance, responsiveness en toegankelijkh
 ### Componenten
 
 ## Verantwoording ontwerp
+### Algemeen
+* Voorbereiding & Presentatie: Bereid de tests goed voor met vragen, laat de debriefing zien en vertel wat ieders rol is. Maak een presentatie (slides) met de planning om structuur in het verhaal te brengen. Voorbereiding en vragen mogen in een apart document.
+* Code & Ontwikkeling: Lever code aan op GitHub met een heldere uitleg van elke sectie en toon aan of de toegankelijkheid (accessibility) is getest. Als je een framework gebruikt, maak dan simpele componenten die herbruikbaar zijn.
+* Huisstijl: Wijk bewust af van het bestaande design om met iets originelers te komen. De blauwe kleur mag gebruikt worden, maar houd het subtiel. "Nieuwe functies" mag anders verwoord worden.
+* Bewegende header:
+  * Week 1: Hele leuke animatie. De emoji van de landvlag werkt echter niet op Windows. Advies: laat de header uiteindelijk weg en laat alleen het logo staan, de header past op dit moment niet.
+
 ### Visdeurbellers over de hele wereld
+In week 2 is er een wereldmap toegevoegd met D3 om aan te tonen waar de visdeurbellers vandaan komen.
+* Week 2 Feedback:
+  * Maak een lijst naast de wereldkaart zodat mensen er snel langs kunnen navigeren.
+  * Geef de legenda een nieuwe plaatsing en houd de skip-button dichter bij de sectie zelf.
+  * De witte landen op een witte achtergrond geven een ongemakkelijk gevoel over arme/lege landen; verander de indeling van wat en hoe je het laat zien.
+  * Het mist nu nog interactiegevoel en de specifieke "Visdeurbel saus feeling". Tekst gecentreerd houden is hier een no-go. Bouw het eventueel op per continent.
+  * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
+<br><br>
+* Week 3 Feedback:
+  * Gebruik paars in de kaart in plaats van groen. Het bolletje moet het visdeurbel-logo worden.
+  * Trek een lijn die altijd op het land op rang nummer 1 start, en laat visjes over de lijn in de richting van Utrecht bewegen.
+  * Lijn de knop naar rechts uit, voeg icoontjes toe bij de landstatistieken en kijk goed naar de gehanteerde text styles.
+  * Zorg dat het on-brand is: gebruik dus géén goud, zilver of brons.
+  * Verwijder de losse belletjes; deze leiden meer af dan dat ze iets toevoegen.
+  * Technisch punt: Kijk even goed naar Fiji, dat eiland wordt momenteel afgesneden.
+
 
 ### Vis van het seizoen
+Dit onderdeel begon als een statisch overzicht en groeide gaandeweg uit naar een interactief aquarium-concept.
+* Week 1 Feedback: Het ontwerp komt nu nog direct uit het huidige design. Een andere insteek zou veel interessanter zijn. De scroll-animatie is leuk, maar de text alignment klopt niet.
+<br><br>
+* Week 2 Feedback: Het aquarium-idee vinden ze heel vet ("Alsof je echt naar een gracht kijkt"). Dit is momenteel een Work In Progress (WIP).
+  * Ideeën voor de uitwerking: Plaats de afbeeldingen in een HTML5 Canvas. Voeg een Utrechts detail toe zoals een fietswrak. Maak het niet te druk qua vissen, maar toon bijvoorbeeld een top 3 van meest gespotte of bijzondere vissen (inclusief user feedback).
+  * Interactie: Voeg een drag-and-drop optie toe om met de vissen te slepen, waarna ze vervolgens weer terugzwemmen.
+<br><br>
+* Week 3 Feedback:
+  * Zet er duidelijk bij wat de getallen achter de vissen echt betekenen.
+  * Geef de vissenrij bovenaan minder vorm als harde knoppen.
+  * Alle vissen zijn nu klein en hebben dezelfde grootte; gebruik de 'echte' biologische groottes voor de visualisatie van de vissen.
+  * De bodem is nog te cartoony en moet meer in de huisstijl passen. Pas de waterschaduw aan op basis van de beschikbare assets.
+  * Verwerk elementen van de Utrechtse gracht zelf: hoe diep is deze, hoe breed? Voeg leuke, herkenbare details toe.
+  * Orden de lay-out wat beter (net als bij de wereldkaart) in plaats van de volledige breedte te gebruiken.
+
 
 ### Vis activiteit
+Dit onderdeel richtte zich op de actuele status van de deurbel.
+* Week 3 Feedback: Omdat de visdeurbel momenteel uit staat, heeft het geen nut om vissen van het afgelopen uur te tonen. Denk goed na over hoe je deze tijdlijn kunt aanpassen naar een weergave die ‘niet actueel’ of historisch is.
+
 
 ### Het beste tijdstip 
+* Week 1 Feedback: Het lijkt nu op allebei de charts en het is niet duidelijk wat de Y-as van de chart betekent. Gebruik anchor positioning voor de popup-tooltip. Zorg dat het accessibility-proof is door van elke bar chart een button of toegankelijk element te maken.
+<br><br>
+* Week 2 Feedback: Het idee van de grafiek is leuk. Het is nu echter nog iets te 'Spongebob' en moet meer in de officiële huisstijl worden gegoten. Geweigerde uploads zijn niet nuttig voor de bezoeker, dus die hoeven niet getoond te worden. Verwerk dag- en nacht-elementen door de kleuren te laten verlopen van licht naar donker. Het tekst-pijltje moet een grafisch pijltje worden.
+  * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 09 58" src="https://github.com/user-attachments/assets/94d5a658-c85c-443b-81eb-8656998e1472" />
+<br><br>
+* Week 3 Feedback:
+  * Geef context om de bezoeker duidelijk te vertellen wat je precies laat zien. Sluit de visuele stijl aan bij de visualisatie van het aquarium.
+  * Hergebruik bestaande buttons en elementen in plaats van te veel nieuwe stijlen te introduceren.
+  * Het filter is te klein, neemt relatief veel ruimte in en geeft een krap gevoel. Geef de elementen meer ademruimte. Zet de tekst in het filter eventueel om van uppercase naar lowercase.
+  * De border-radius aan de onderkant wordt momenteel afgesneden en de tijdslijnen zijn nog moeilijk te zien.
 
 ### Leer onze vissen kennen
+Dit onderdeel kwam voort uit de behoefte om meer educatieve waarde en achtergrondinformatie aan de website toe te voegen.
+* Week 1 Feedback (Vis foto van de maand): Foto's worden op de hand uitgekozen. Let bij de labels goed op de toegankelijkheid en gebruik een vervangende naam voor elke vis. Een soort 'Spotify Wrapped' opzet is een leuk alternatief idee voor dit overzicht.
+<br><br>
+* Week 2 Feedback: Het idee om informatie per vis te tonen (zoals hun activiteit) vinden de opdrachtgevers erg goed. Leg uit wat een vis precies is of toon een leuk feitje. Maak hierbij een directe link met de Vis van het seizoen. Dit kan bijvoorbeeld getoond worden in een pop-over of op een aparte pagina.
 
 ### Kan jij de vis herkennen?
+In week 2 is er geëxperimenteerd met een raadspelletje op basis van de ingezonden foto's.
+* Week 2 Feedback: De opdrachtgevers spelen het spelletje wel, maar de gebruiker snapt in deze vorm niet direct wat de bedoeling is. Het nodigt nog niet echt uit om te doen. Het mag er visueel nog wel cooler en leuker uit gaan zien.
+  * Suggestie: Maak een galerij-selectie per vis (bijvoorbeeld 6 duidelijke foto's van een Baars wanneer je op 'Baars' klikt).
+  * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
+<br><br>
+* Week 3 Feedback: Het pure raad-element is bij nader inzien niet de juiste richting, omdat de deurbelfoto's vaak erg onduidelijk zijn voor een quiz. Je kunt in plaats van 4 willekeurige foto’s beter kiezen voor kwalitatieve foto’s en biologische data die online te vinden zijn, aangevuld met leuke feitjes over de vissen.
+  * Besteed extra tijd aan wat het uiteindelijke doel van deze sectie wordt. Onderzoek of het samenvoegen met het aquarium-concept handig is, of dat dit een losstaand gedeelte moet blijven om te voorkomen dat het te druk wordt.
 
 
 ## De WCAG eisen

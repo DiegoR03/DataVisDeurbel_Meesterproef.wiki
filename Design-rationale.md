@@ -212,34 +212,42 @@ Elke PR bevat:
 - Feedback concreet en vriendelijk :)
 - Grote aanpassingen altijd eerst bespreken.
 
-# Verantwoording ontwerp
+**# Verantwoording ontwerp**
 
 ## week 1 test met Cyd
-We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van Studio Moan nog op vakantie waren. Uit deze test hebben we alsnog veel nuttige feedback en aandachtspunten gekregen waarop wij ons de vervolgweek op kunnen richten.
+We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van Studio Moan nog op vakantie waren. Uit deze test hebben we alsnog veel nuttige feedback en aandachtspunten gekregen waarop wij ons de vervolgweek op kunnen richten. 
 
-### Algemene feedback punten
-* Bereidt je test goed voor met vragen, debriefing laten zien en vertellen wat iedereen gaat doen. En maak een presentatie met je planning
-* Nog goed kijken naar wat er eigenlijk in de debriefing staat. Voorbereiding en vragen debriefing mag in een apart document. "Nieuwe functies" mag anders verwoord worden
-* Header gewoon weg laten en logo laten staan header past op dit moment ook niet
-* Als je een framework gebruikt kan je simpel een component maken en die hergebruiken Wijk vooral af van het design
-* code aanleveren op Github - met uitleg van elke sectie, of toegankelijkheid hebt getest
-* blauwe kleur mag gebruikt worden, maar hou het subtiel
+Voor het product hebben we ons gericht op 4 verschillende visualisaties. Een wereldkaart, de vissen van het seizoen, Het beste tijdstip van het seizoen en de visfoto's van de maand. Wij vonden dat deze onderdelen het meeste zouden toevoegen aan de website en interessante kennis zou overbrengen naar de gebruikers. Het was nog niet gelukt om de wereldkaart in week 1 toe te passen op de gehele website, waardoor die er nog niet bij staat in die week. We hebben daarin tegen wel een bewegende header toe kunnen voegen.
+
+___### Algemene feedback punten & tips___
+___* Bereidt je test goed voor met vragen, debriefing laten zien en vertellen wat iedereen gaat doen. En maak een presentatie met je planning___
+___* Nog goed kijken naar wat er eigenlijk in de debriefing staat. Voorbereiding en vragen debriefing mag in een apart document. "Nieuwe functies" mag anders verwoord worden___
+___* Header gewoon weg laten en logo laten staan header past op dit moment ook niet___
+___* Als je een framework gebruikt kan je simpel een component maken en die hergebruiken Wijk vooral af van het design___
+___* code aanleveren op Github - met uitleg van elke sectie, of toegankelijkheid hebt getest___
+___* blauwe kleur mag gebruikt worden, maar hou het subtiel___
 
 ### Bewegende header
 <img width="830" height="323" alt="Screenshot 2026-05-21 at 15 10 43" src="https://github.com/user-attachments/assets/393f984a-726f-415e-a1b7-890631a3ceae" />
 
+**Feedback**
 * Header emoji van land-vlag werkt niet op windows
+* Verder een hele leuke animatie
 
 ### Vis van het seizoen
 <img width="1400" height="500" alt="Screenshot 2026-06-01 at 14 09 45" src="https://github.com/user-attachments/assets/c2ae4838-0fd7-483b-9cde-7e7f57b5845a" />
 
+**Feedback**
 * Vis van seizoen ontwerp komt direct uit design, andere manier zou veel interessanter zijn
 * Leuke scroll animatie
 * De text alignment klopt niet
 
 ### Het beste tijdstip van seizoen
+Voor dit onderdeel hebben we ervoor gekozen om een grafiek te maken die is opgedeeld in balken. Elke balk staat voor een ander tijdstip op de dag, als je over een balk hovered krijg je een tooltip te zien met hoeveel vissen er op dat tijdstip zijn geüpload. 
+
 <img width="1700" height="500" alt="image" src="https://github.com/user-attachments/assets/e3f960c0-9797-4be7-a861-46559e1d2ea3" />
 
+**Feedback**
 * Het lijkt nu op allebei de charts
 * Gebruik anchor positioning voor de popup
 * Maak van elke bar chart een button of iets dat accessibility-proof is
@@ -248,6 +256,7 @@ We hebben de eerste week de test uitgevoerd met Cyd Stumpel, omdat collega's van
 ### Vis foto van de maand
 <img width="1080" height="500" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
 
+**Feedback**
 * Foto's worden op de hand uitgekozen
 * Let bij een label op toegankelijkheid
 * gebruik ook een vervangende naam voor elke vis
@@ -258,7 +267,8 @@ Uit de eerste test met Cyd bleek dat we nog te veel aan het ontwerpen zijn volge
 ## Week 2 test bij Studio Moan - Utrecht
 In week 2 waren we voor het eerst bij de opdrachtgever op bezoek. We hadden deze keer ons best gedaan om ons team en werk goed te presenteren en introduceren. We hebben presentatie slides gemaakt om te vertellen hoe dit traject verder verloopt en wat wij allemaal hadden gemaakt. Hieruit hebben erg veel nuttige feedback kunnen krijgen voor onze tweede versie
 
-### Wereld map
+### Wereldmap
+Wij wilde graag een sectie maken waarin we aantoonde waar de visduerbellers vandaan komen en hoeveel dat er zijn, dit hebben we gedaan door een wereldmap te maken met D3. De landen waar meer deurbellers vandaan komen zijn donker groen en waar weinig vandaag komen heel licht groen of wit.
 <img width="1500" height="500" alt="Screenshot 2026-06-01 at 14 09 22" src="https://github.com/user-attachments/assets/b93c57d6-a361-481a-98d7-f0755835a4d5" />
 
 * ⁠Maak een lijst naast de wereld map

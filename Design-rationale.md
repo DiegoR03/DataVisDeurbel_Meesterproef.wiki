@@ -193,7 +193,7 @@ Dit onderdeel richtte zich op de actuele statistieken van de visdeurbel.
   * <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/8ce25f63-8ad3-4079-b4bf-6842e5a90422" />
   * Feedback: Welke kleuren voor dag of nacht? Er is nu te veel tekst om te lezen, het wordt te druk. Snapt de uitleg wel, maar verstop dit achter een i’tje. Maak het wat figuratiever, laat het bijvoorbeeld meer ogen als water. Pas een soort curve boog toe met de zon (soort zonsopgang en zonsondergang) in de grafiek, zodat mensen begrijpen dat het gaat over de uren en de tijd. Het vismenuutje is allemaal in het midden gezet. Lijn het naar links uit bijvoorbeeld. Visjes naar voren boven de grafiek plaatsen.
 <br><br>
-* Week 5
+* Iteratie 5
   * Onderbouwing: Dit is de laatste iteratie, bij deze versie heb ik alle feedback in één meegenomen om de mooiste en laatste iteratie te bouwen. Ik heb op basis van de feedback van de opdrachtgever het aquarium idee weer terug gebracht, maar deze keer op een subtielere manier. Om de website consistent te houden heb ik dezelfde stenen achtergrond gebruik als `Vis van het seizoen`. Daarnaast heb ik de knoppen omgezet naar knoppen met sliders erin, dit volgt 100% de huisstijl van de originele visdeurbel website. Om het dag en nacht concept wat subtieler te maken heb ik de achtergrond dynamisch gemaakt. Tijdens het gesprek met de opdrachtgever gaf hij aan da thij de achtergrond kleuren te hard vond, dus nu passen de kleuren zich aan in de vorm van een gradient tijdens een hover over een kolom heen. Om nog meer toe te voegen aan het dag/nacht gedeelte heb ik een zonnelijn gemaakt waar je de stand van de zon kan zien in het grafiek. Hoe hoger de zon, hoe meer licht. Als laatse heb ik de tekst verplaats naar een aparte popover die je kan vinden bij de `?` knop. 
   * <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/53ed6b18-00d1-4d50-bf14-e36e0d13ee13" />
   * <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/cefbb7ee-48f5-4b85-aa11-d8264eb3a8c4" />
@@ -202,22 +202,44 @@ Dit onderdeel richtte zich op de actuele statistieken van de visdeurbel.
 
 
 ### Leer onze vissen kennen
-* Iteratie 1:
-* Onderbouwing
 
-* Week 1 Feedback (Vis foto van de maand): Foto's worden op de hand uitgekozen. Let bij de labels goed op de toegankelijkheid en gebruik een vervangende naam voor elke vis. Een soort 'Spotify Wrapped' opzet is een leuk alternatief idee voor dit overzicht.
+* Iteratie 1
+  * Onderbouwing: Voor de eerste iteratie van dit onderdeel had heel simpel een galerij gemaakt van de visfoto's van de maand. Mijn idee was om een extra detail te tonen over elke foto als je er op klikt. Je kan dan boven de foto zien wanneer de foto was genomen en welke vis op de foto staat. Ook als je met je muis over een foto heen gaat krijg je een tooltip te zie waar de naam van de vis op staat. Dit vond ik een leuke toevoeging aan de galerij en iets dat wat meer interactie bracht dan alleen maar beeld. Mijn doel was om wat meer informatie te tonen bij de afbeeldingen zodat je de gebruikers wat meer kan betrekken bij het ontwerp
+  * <img width="1495" height="500" alt="m-proces-site-2" src="https://github.com/user-attachments/assets/68b578df-4c50-4980-a2c9-b873efdca648" />
+<img width="1507" height="500" alt="m-proces-site-3" src="https://github.com/user-attachments/assets/48a45f82-7b54-47d3-a60a-c97c61f3b9a5" />
+  * Feedback: Het idee van de Visfoto van de maand werd positief ontvangen, maar de foto’s worden handmatig uitgekozen waardoor het concept niet helemaal aansluit op de werkelijkheid. Daarom ga ik volgende week op zoek naar een nieuw concept.
+
+<br></br>
+
+* Iteratie 2
+  * Onderbouwing: Om de individuele vissen meer op de voorgrond te zetten had ik bedacht om een popover te maken voor elke vis apart. In de popover kan je dan verschillende informatie over de vissen lezen, foto's bekijken van die vis en verschillende visfeitjes zien. Ik heb me vooral gericht op het ontwerpen van de popover. Om de popover te openen heb ik een lijst van alle vissen gemaakt in een lijst van knoppen. Als je op een van de knoppen klikt opent de vergelijkbare popover met alle informatie. 
+  * <img width="1497" height="1228" alt="m-proces-popover-fishDetail" src="https://github.com/user-attachments/assets/5ced2f22-2cb6-4f0b-a90a-3dedad0beaac" />
+  * Feedback: De visgalerij stond nog te veel verstopt, waardoor gebruikers deze niet snel zouden vinden. Ook vond de opdrachtgever dat het concept nog niet goed aansloot op de rest van de website
 
 <br><br>
 
-* Week 2 Feedback: Het idee om informatie per vis te tonen (zoals hun activiteit) vinden de opdrachtgevers erg goed. Leg uit wat een vis precies is of toon een leuk feitje. Maak hierbij een directe link met de Vis van het seizoen. Dit kan bijvoorbeeld getoond worden in een pop-over of op een aparte pagina.
+* Iteratie 3
+  * Onderbouwing: Mijn doel van deze versie was om de informatie over elke vis niet zo verstopt te zetten. Ik had er daarom voor gekozen om een algemene popover te maken aan de rechter kant van het scherm en aan de linker kant een lijst te maken van knoppen waarmee je de informatie kan aanpassen in de popover gebaseerd op welke knop je klikte. Ik wilde deze keer graag wat leukere foto's laten zien en heb daarom 4 afbeeldingen uitgekozen om te laten zien hoe leuk dit zou kunnen zijn. Ik vond dat een paarse achtergrond wel erg leuk staan bij deze sectie en ook passend bij de huisstijl.
+  * <img width="1489" height="740" alt="m-fishdetail-w4-ontwerp" src="https://github.com/user-attachments/assets/aa7debb8-6a9d-4512-87da-1c3bfae4857f" />
+  * Feedback: Dit ontwerp werd veel beter ontvangen dan de eerdere verstopte popover. De opdrachtgever vond het vooral leuk dat je nu per vis foto’s kunt bekijken. Wel moet de hiërarchie in de popover nog verbeterd worden, omdat de titel van de sectie en de titel van de vis nu even groot zijn. Ook passen de knoppen nog niet goed bij de rest van de website en moeten deze beter aansluiten op de bestaande stijl.
+
+<br></br>
 
 ### Kan jij de vis herkennen?
-In week 2 is er geëxperimenteerd met een raadspelletje op basis van de ingezonden foto's.
+* iteratie 1
+  * Feedback: (Vis foto van de maand): Foto's worden op de hand uitgekozen. Let bij de labels goed op de toegankelijkheid en gebruik een vervangende naam voor elke vis. Een soort 'Spotify Wrapped' opzet is een leuk alternatief idee voor dit overzicht.
+
+<br></br>
+
+* iteratie 2
 * Week 2 Feedback: De opdrachtgevers spelen het spelletje wel, maar de gebruiker snapt in deze vorm niet direct wat de bedoeling is. Het nodigt nog niet echt uit om te doen. Het mag er visueel nog wel cooler en leuker uit gaan zien.
   * Suggestie: Maak een galerij-selectie per vis (bijvoorbeeld 6 duidelijke foto's van een Baars wanneer je op 'Baars' klikt).
   * <img width="800" height="500" alt="Screenshot 2026-06-01 at 14 10 15" src="https://github.com/user-attachments/assets/7c1a9a73-e2ca-4ff1-b6b8-c293c693b613" />
+
 <br><br>
-* Week 3 Feedback: Het pure raad-element is bij nader inzien niet de juiste richting, omdat de deurbelfoto's vaak erg onduidelijk zijn voor een quiz. Je kunt in plaats van 4 willekeurige foto’s beter kiezen voor kwalitatieve foto’s en biologische data die online te vinden zijn, aangevuld met leuke feitjes over de vissen.
+
+* Iteratie 3
+  * Week 3 Feedback: Het pure raad-element is bij nader inzien niet de juiste richting, omdat de deurbelfoto's vaak erg onduidelijk zijn voor een quiz. Je kunt in plaats van 4 willekeurige foto’s beter kiezen voor kwalitatieve foto’s en biologische data die online te vinden zijn, aangevuld met leuke feitjes over de vissen.
   * Besteed extra tijd aan wat het uiteindelijke doel van deze sectie wordt. Onderzoek of het samenvoegen met het aquarium-concept handig is, of dat dit een losstaand gedeelte moet blijven om te voorkomen dat het te druk wordt.
 
 

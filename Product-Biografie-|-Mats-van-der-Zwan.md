@@ -253,10 +253,10 @@ Vandaag was het zover, de laatste presentatie aan de opdrachtgever. Hier hebben 
 
 Tijdens onze presentatie kregen we actief nog wat laatste feedback van de opdrachtgever. Deze laatste puntjes wil ik morgen nog gaan verwerken in ons product waarna we echt klaar zijn met het codeer en design gedeelte van deze opdracht.
 
+### Donderdag
+Vandaag heb ik de allerlaatste puntjes op de i gezet door nog een kleine aanpassing te maken in de kleuren. Die heb ik nu wat meer onderscheidend gemaakt, en ik heb gebruik gemaakt van meerdere verschillende kleuren binnen de huisstijl.
 
-
-
-
+<img width="1280" height="605" alt="WhatsApp Image 2026-06-18 at 12 50 04" src="https://github.com/user-attachments/assets/854cbf1a-51b0-48c7-a12c-45a1c178e1eb" />
 
 
 ## Bronnenlijst

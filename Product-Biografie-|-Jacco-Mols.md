@@ -169,11 +169,18 @@ De functie movePhoto() zorgt ervoor dat je foto's in de kaarten carousel kan bew
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for
+* https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams_
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat_
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/dataset_
+* https://developer.mozilla.org/en-Web/HTML/Global_attributes/tabindex_
+* https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild_
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random_
+* https://developer.mozilla.org/en-US/docs/Web/API/setTimeout_
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/focus_
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join_
 
 ### Ai
-* Optimaliseren van data filters en functies, prompt: Ik gebruik nu meerdere forEach functies om onder andere de data in te laden. Hoe krijg ik hetzelfde resultaat zonder het gebruik van meerdere forEach functies?
-* Voorbeeld maken van hoe je data op een stricte manier filtert, prompt: Kan je een voorbeeld maken en uitleggen van een filter op de csv data?
-
+* ChatGpt
 ### Content
 * https://nl.wikipedia.org/wiki/Kolblei
 * https://nl.wikipedia.org/wiki/Snoek

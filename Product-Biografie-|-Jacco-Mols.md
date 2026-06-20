@@ -160,7 +160,10 @@ In plaats van dat ik nu een algemene functie heb om de details van een popover a
 
 <img width="1527" height="902" alt="foreachCard" src="https://github.com/user-attachments/assets/459b562f-bec6-4180-b8af-a173f523be57" />
 
-De andere 2 functies zijn voor de posities van de viskaarten en foto's in de viskaarten, deze 2 functies had ik erg veel hulp gekregen van Diego en verdere uitleg van ChatGpt. In updateCarouselPosition() word er eerst voor elke kaart de actieve classes weggehaald
+De andere 2 functies zijn voor de posities van de viskaarten en foto's in de viskaarten, deze 2 functies had ik erg veel hulp gekregen van Diego en verdere uitleg van ChatGpt. In updateCarouselPosition() word er eerst voor elke kaart de actieve classes weggehaald, vervolgens zorgt het in 2 if statements ervoor dat de carousel in een nette cirkel rond draait. Als je bijvoorbeeld 5 kaarten hebt, 0 1 2 3 4, en je van positie 0 naar 4 wilt dan berekent het positie 4 als -1. Zodat je niet 4 keer naar rechts gaat maar een keer naar links. Verder geeft het de huidig actieve kaart, de volgende en de vorige een class met active.
+
+De functie movePhoto() zorgt ervoor dat je foto's in de kaarten carousel kan bewegen. Photoindices verplaatst de foto's in de richting waar je op klikt. De if statements daaronder zorgen er weer voor dat je van positie 0 naar 4 gaat of van 4 naar 0 kan gaan.
+
 <img width="1601" height="956" alt="updateCarousel" src="https://github.com/user-attachments/assets/fc2c279c-0595-4328-8e15-f00aa88d5371" />
 
 

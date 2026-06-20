@@ -18,15 +18,21 @@ Bij dit project wil ik me graag richten op de usability en toegankelijkheid van 
 * Leonie: Een testplan maken & communiceren met je opdrachtgever
 * Victor: Werken met Astro componenten & CMS structuren
 
+### Week 4
+* Jad: JavaScript Medium
+
+<br></br>
+
 ## Week 1
 Aan het begin van de week zijn we begonnen met een onderzoek naar de opdrachtgever en vanuit daar hebben we vragen bedacht voor de opdrachtgever en coach. We hadden eerst een gesprek met onze coach, Victor, op kantoor. Hij heeft onze leerdoelen en samenwerking op een rij gezet en het traject verder uitgelegd. Na dit gesprek, kregen we de briefing. De opdracht omringt erg veel de visualisatie van de grafieken en werken met verschillende soorten data zoals csv en d3. Ik vind de opdracht erg leuk, maar wel lastig om met zo veel data te gaan werken.
 
 Na de debriefing zijn we een dagje gaan brainstormen over verschillende ontwerpen van de grafieken. We hebben allemaal onze eigen schetsen gemaakt en deze in Figma verwerkt.
+
 <img width="594" height="692" alt="m-proces-figma-1" src="https://github.com/user-attachments/assets/75891864-049c-49c8-bd82-dd5e959fa1c0" />
 
 Later in de week hadden we besproken wie welke onderdelen van de website zou maken en verdere taken onder elkaar verdeelt. We hadden ook een klein begin gemaakt van de html structuur en data Fetchen van het CSV document. Mijn taak was om de sectie visfoto van de maand te maken en de WCAG eisen te onderzoeken. Ik had eerst erg veel problemen met het fetchen van de data, omdat CSV data allemaal nieuw voor mij was. Het was uiteindelijk wel gelukt door veel te vragen aan teamgenoten. Wat bijvoorbeeld een probleem voor mij was, was het feit dat ik de snapshot foto's moest ophalen vanuit een ander javaScript document, dit kon ik makkelijk oplossen door een export function te gebruiken. 
 
-Verder heb ik ook gefilterd naar foto's die herkende vissen bevatten. Dit was wel met een beetje hulp van AI gelukt.
+Verder heb ik ook gefilterd naar foto's die herkende vissen bevatten. Dit was wel met wat mdn bronnen en uitleg van Ai gelukt.
 
 <img width="1080" height="500" alt="m-proces-code-1" src="https://github.com/user-attachments/assets/56dfa1bf-871b-4a7e-a359-16fb7a381473" />
 <img width="1080" height="500" alt="m-proces-site-1" src="https://github.com/user-attachments/assets/784b8ddd-22d5-4b5f-b771-a974c1c02269" />
@@ -38,15 +44,7 @@ Op de laatste dag voor de test heb ik nog de mogelijkheid gemaakt om op de afbee
 
 UIt de test bleek dat de ideeën wel leuk kan zijn, maar niet heel goed uitgewerkt waren. We hadden bijvoorbeeld een tooltip gemaakt voor een als je over een grafiek hoverd, dit werkt vaak niet goed vanwege accessiblity. Ook was het idee voor de visfoto van de maand wel leuk gedaan, maar de foto's worden door de personen zelf uitgekozen. Hiervoor moeten we dus volgende week een nieuw idee voor bedenken. Volgende week ga ik dus verder kijken naar een leuke manier om een soort spotify wrapped te maken en de highlight van de vissen te laten zien.
 
-Dinsdag 26 Mei
-gesprek met Coach. Feedback ronden voor teamgenoten en vervolgstappen besproken
-Nieuwe ideeën bedacht voor Visfoto van de maand
-begin gemaakt aan nieuw idee in Figma en code
-
-Woensdag 27 Mei
-Verder gewerkt aan het vissen spel
-Workshop gevolgd van Leonie
-Begin gemaakt aan toegankelijkheid toevoegen aan spel
+<br></br>
 
 ## Week 2
 Aan het begin van de week zijn we begonnen met een gesprek samen met onze coach. Samen met Victor hebben we besproken wat we vorige week goed vonden gaan, slecht vonden en waar we ons graag verder op willen richten. We hebben alle punten op post-its gezet en hier de belangrijkste van uitgelicht. 
@@ -79,6 +77,8 @@ Voor mijn onderdeel was het idee in principe wel leuk, zodra je foto's ziet met 
 
 Het bracht ons wel op het idee om een meer vis-gefocuste pagina of popover te maken, waar je leuke feitjes kan zien over de verschillende vissen. Bijvoorbeeld op welk uur de vissen actief zijn en dat je voorbeelden van foto's krijgt te zien die andere mensen hebben gemaakt. 
 
+<br></br>
+
 ## Week 3
 
 In het begin van week 3 hebben we weer een meeting met onze coach gehad over hoe week 2 was gegaan. We hadden de presentatie van week 2 samen doorgenomen. Over het algemeen hebben we goede feedback gekregen van Victor over de presentatie en de werkzaamheden. Hij had ons ook aangeraden om Astro te gebruiken zodat je gemakkelijk componenten kan maken en hergebruiken. 
@@ -108,6 +108,8 @@ Voor het gesprek was het nog gelukt om visfoto's in te laden van de vis waar je 
 
 De test vonden we allemaal over het algemeen wel goed gaan, hij was wel positief over de meeste nieuwe dingen die wij hadden toegevoegd aan onze versie. Ik vond het alleen erg jammer dat ik niet had kunnen maken wat ik wilde maken voor deze test vanwege mijn back-end probleem. Hij vond dat er ook niet veel was veranderd aan mijn onderdeel, wat ook klopte. Ook vond hij het idee niet geweldig, omdat nu de galerij van de vissen erg verstopt stond, en hij het idee geen goede toepassing vond van de andere onderdelen. Hier gaan we dus nog andere versies van maken volgende week.
 
+<br></br>
+
 ## Week 4
 
 We zijn de week weer begonnen met een gesprek bij Victor op kantoor. We hebben het gehad over onze vervolgstappen, enige problemen waar we tegenaan liepen en een validatie van onze samenwerking in ons team op post-its. We vinden de samenwerking nog steeds heel goed gaan, maar vonden wel dat we nog moesten kijken naar onze structuur in Astro.
@@ -132,11 +134,35 @@ Dit ontwerp heb ik op gegeven moment wel aangepast, ik vond dat de details nog s
 
 De opdracht vond dit ontwerp stukken beter dan de verstopte popover, hij vond het ook super leuk dat je nu foto's kon zien per vis. Waar ik nog wel aan moest werken was de hierarchy van de elementen in de popover, de titel van de sectie en de titel van de vis bijvoorbeeld zijn nu even groot. Verder vond hij de knoppen bij dit onderdeel niet passen bij de gehele website omdat we allemaal andere knoppen gebruiken.
 
+<br></br>
 
 ## Week 5
-Deze week hadden we maar 2 dagen om aanpassingen te brengen aan ons product gebaseerd op de feedback van vorige week. Ik heb er bijvoorbeeld voor gezorgd dat de knoppen meer bij de huisstijl passen van de website en een soort gelijke styling als de andere onderdelen. Daarnaast heb ik meer informatie toegepast over de vis en verschillende visfeitjes gemaakt.
+In deze week hadden we maar 2 dagen om aanpassingen te brengen aan ons product gebaseerd op de feedback van vorige week. Ik heb er bijvoorbeeld voor gezorgd dat de knoppen meer bij de huisstijl passen van de website en een soort gelijke styling hebben als de andere onderdelen. Daarnaast heb ik meer informatie toegevoegd over de vissen en verschillende visfeitjes gemaakt, wat ik een leuke toevoeging vond.
 
-Verder had ik deze week nog op advies van Victor mijn quiz onderdeel aangepast, zodat het duidelijker is dat je het spel kan spelen. 
+<img width="1460" height="697" alt="m-proces-week4-leervissenkenne" src="https://github.com/user-attachments/assets/64c7b7bb-bd0d-4d4c-bc9b-7680bac78c83" />
+
+Verder had ik deze week nog op advies van Victor mijn quiz onderdeel aangepast, zodat het duidelijker is dat je het spel kan spelen en mensen sneller snappen wat ze met dit onderdeel moeten doen.
+
+<img width="1490" height="715" alt="??" src="https://github.com/user-attachments/assets/e2a1e75e-d56d-446c-85ec-e6fc44667479" />
+
+### Eindpresentatie bij Studio Moan
+Voor de presentatie hadden we een slideshow voorbereidt waar we weer vertelde wat we vorige week als feedback hadden gekregen en wat onze nieuwe onderdelen waren. Wij vonden allemaal de presentatie erg goed gaan, hij was enorm tevreden met het totale product heeft weinig negatieve punten verteld.
+
+Wat nog wel jammer was van het leer onze vissen kennen onderdeel was het feit dat de hierarchy nog steeds niet erg goed klopte. De visnaam was bijvoorbeeld even groot als de titel van de gehele sectie. Daarnaast mochten er nog grotere aanpassingen gemaakt worden aan het ontwerp zelf. Hij had verteld dat dit misschien goed kan werken op een soort Pokemonkaart idee. Op zo'n kaart heb bijvoorbeeld plaatsingen voor herhalende informatie zodat mensen dit makkelijk terug kunnen zien en niet zo veel hoeven te lezen. Hij vond het huidige ontwerp dus wel erg mooi en bij de huisstijl passen, maar hier graag nog aanpassingen in willen zien. 
+
+Ik heb met mijn teamgenoot Diego samengezeten en gekeken naar een betere manier om dit te visualiseren. Diego kwam met het idee om een soort 3D carousel te maken waar je door allemaal kaarten heen kan klikken. Sinds we niet heel erg lang meer hadden om dit aan te passen om Diego mij ook geholpen met het ombouwen van de JavaScript.
+
+Hier zie je dus de laatste versie van het 'leer onze vissen kennen' onderdeel. Je kan op de pijlen helemaal rechts en links klikken om een kaart verder of terug te gaan en je ook op de pijlen in elke kaart klikken om een afbeelding verder of terug te gaan.
+
+<img width="1476" height="730" alt="PokemonCards" src="https://github.com/user-attachments/assets/f89df432-5d36-438f-8f6c-67794862f623" />
+
+In plaats van dat ik nu een algemene functie heb om de details van een popover aan te passen heb ik nu 3 verschillende functies. De functie initFishCarousel() is waar ik de html aan maken voor de huidige viskaart en ook textContent aanmaak.
+
+<img width="1527" height="902" alt="foreachCard" src="https://github.com/user-attachments/assets/459b562f-bec6-4180-b8af-a173f523be57" />
+
+De andere 2 functies zijn voor de posities van de viskaarten en foto's in de viskaarten, deze 2 functies had ik erg veel hulp gekregen van Diego en verdere uitleg van ChatGpt. In updateCarouselPosition() word er eerst voor elke kaart de actieve classes weggehaald
+<img width="1601" height="956" alt="updateCarousel" src="https://github.com/user-attachments/assets/fc2c279c-0595-4328-8e15-f00aa88d5371" />
+
 
 ## bronnen
 *  https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for

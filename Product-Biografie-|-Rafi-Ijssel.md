@@ -84,7 +84,7 @@ Hieronder neem ik je stap voor stap mee door de architectuur, de gemaakte design
 
 ---
 
-## 1. Conceptwijziging & Data-Integratie: Van CSV naar Frontend
+## 1. Conceptwijziging & Data-Integratie
 
 Het oorspronkelijke idee was om de verzamelde vis-data te presenteren in de vorm van een tijdlijn of staafdiagram. Al snel realiseerde ik me dat dit afbreuk deed aan de speelsheid van het onderwerp. Data over vissen in een Utrechtse gracht smeekt om een visuele aanpak. Daarom besloot ik het roer om te gooien en de gracht digitaal na te bouwen.
 
@@ -108,7 +108,7 @@ initAquarium(data);
 
 ---
 
-## 2. Visuele Opbouw en Atmosfeer: Geavanceerde CSS
+## 2. Visuele Opbouw en Atmosfeer
 
 Om de gebruiker het gevoel te geven dat ze daadwerkelijk onder water keken, was een simpele blauwe achtergrond niet voldoende. Ik heb de interface (`MainAquarium.astro`) rijk aangekleed met een dieptemeter, een verzonken fietswrak en diverse waterplanten.
 
@@ -154,7 +154,7 @@ Bij het renderen injecteert de JavaScript deze waardes in de inline-styles, aang
 
 ---
 
-## 4. Architectuur-Upgrade: Van Click-Events naar Native Formulier
+## 4. Architectuur-Upgrade
 
 Naarmate het project vorderde, werd het filtermenu (de legenda naast het aquarium) complexer. In eerste instantie gebruikte ik losse `<p>` tags gekoppeld aan `addEventListener('click')` functies om in JavaScript bij te houden welke vis actief was. Dit was foutgevoelig en moeilijk schaalbaar.
 
@@ -175,7 +175,7 @@ Hierdoor nam de browser het gehele geheugenbeheer over. Omdat radio-knoppen van 
 
 ---
 
-## 5. Web Accessibility (a11y) & Event Fixes
+## 5. Web Accessibility
 
 Een professioneel web-product moet bruikbaar zijn voor iedereen. Daarom was toetsenbordtoegankelijkheid een harde eis voor het filtermenu.
 
@@ -191,7 +191,7 @@ Ik heb dit gefixt door context-bewustzijn toe te voegen aan dat script. Het scri
 
 ---
 
-## 6. Prestaties en Responsiveness (Mobile First)
+## 6. Prestaties en Responsiveness
 
 Tot slot heb ik de prestaties gewaarborgd voor verschillende apparaten en omgevingen:
 

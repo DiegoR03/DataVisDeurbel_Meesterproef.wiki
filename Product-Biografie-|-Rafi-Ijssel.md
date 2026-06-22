@@ -84,7 +84,7 @@ Hieronder neem ik je stap voor stap mee door de architectuur, de gemaakte design
 
 ---
 
-## 1. Conceptwijziging & Data-Integratie
+## 1. Concept
 
 Het oorspronkelijke idee was om de verzamelde vis-data te presenteren in de vorm van een tijdlijn of staafdiagram. Al snel realiseerde ik me dat dit afbreuk deed aan de speelsheid van het onderwerp. Data over vissen in een Utrechtse gracht smeekt om een visuele aanpak. Daarom besloot ik het roer om te gooien en de gracht digitaal na te bouwen.
 
@@ -108,7 +108,7 @@ initAquarium(data);
 
 ---
 
-## 2. Visuele Opbouw en Atmosfeer
+## 2. Visuele Opbouw
 
 Om de gebruiker het gevoel te geven dat ze daadwerkelijk onder water keken, was een simpele blauwe achtergrond niet voldoende. Ik heb de interface (`MainAquarium.astro`) rijk aangekleed met een dieptemeter, een verzonken fietswrak en diverse waterplanten.
 
@@ -131,7 +131,7 @@ Om prestatieproblemen met zware afbeeldingen te voorkomen, heb ik zoveel mogelij
 
 ---
 
-## 3. Dynamische Logica: Zwemmende Vissen met Karakter
+## 3. Dynamische Logica
 
 Het hart van de applicatie is de logica die de data vertaalt naar visuele elementen op het scherm. Om te voorkomen dat de browser overbelast raakte bij honderden vissen in de dataset, berekent de code een relatief aantal vissen om te renderen, met een harde limiet van maximaal 7 visuele vissen per soort.
 
@@ -154,7 +154,7 @@ Bij het renderen injecteert de JavaScript deze waardes in de inline-styles, aang
 
 ---
 
-## 4. Architectuur-Upgrade
+## 4. Architectuur
 
 Naarmate het project vorderde, werd het filtermenu (de legenda naast het aquarium) complexer. In eerste instantie gebruikte ik losse `<p>` tags gekoppeld aan `addEventListener('click')` functies om in JavaScript bij te houden welke vis actief was. Dit was foutgevoelig en moeilijk schaalbaar.
 

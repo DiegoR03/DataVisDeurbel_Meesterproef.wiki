@@ -28,7 +28,10 @@ Ik zal mij dit project op de komende onderwerpen focussen binnen het ontwerpen e
 <br><br>
 ### Week 4
 - Javascript voor gevorderde met Jad
-- Geen tweede workship ivm CSS day
+- Geen tweede workshop ivm CSS day
+<br><br>
+### Week 5
+- Geen workshops i.v.m. afronding meesterproef
 
 ## Start
 
@@ -490,7 +493,7 @@ g.append("g")
 <br><br>
 Deze tijdlijn is in de span van een paar uur gemaakt dus werkt niet helemaal perfect zoals ik het zou willen, maar het laat de data zien op een dynamische manier en op een duidelijke manier. Volgende week (als deze tijdlijn wordt goedgekeurd) wil ik graag verder werken aan het verbeteren van de tijdlijn en meer toepassen van de huisstijl:
 <br><br>
-<img width="1852" height="546" alt="image" src="https://github.com/user-attachments/assets/09204b53-03fc-4fd1-9686-e795613ae8f8" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/09204b53-03fc-4fd1-9686-e795613ae8f8" />
 
 
 ### Feedback punten
@@ -535,21 +538,128 @@ Ik ben gelijk weer begonnen met het verwerken van mijn feedback voor zowel de se
 Ik ben gelijk verder gaan werken en brainstormen hoe ik de sections nu wil uitwerken, ik zal weer zoals gewoonlijk elke section uitschrijven hieronder:
 
 ### Het beste tijdstip van het seizoen
-Hoewel ik flink wat aanpassingen moest maken, hoefde ik niet het hele grafiek opnieuw te maken, dit was een gigantische opluchtig. Ik ben gelijk gaan brainstormen hoe ik de feedback kon vertalen naar oplossingen. Ten eertse moest ik de styling voor de buttons aanpassing zodat het meer past bij de huisstijl, dit houdt in:
+Hoewel ik flink wat aanpassingen moest maken, hoefde ik niet het hele grafiek opnieuw te maken, dit was een gigantische opluchtig. Ik ben gelijk gaan brainstormen hoe ik de feedback kon vertalen naar oplossingen. Ten eertste moest ik de styling voor de buttons aanpassing zodat het meer past bij de huisstijl, dit houdt in:
 * Een witte achtergrond
 * Donker groene border
 * Donker groene tekst
 * Paarse active state
-* Beige container achtergrond kleur
+* Beige container achtergrond kleur. <br><br>
+Daarnaast heb ik kleuren aan de grafiek toegevoegd om een duidelijke indicatie te maken voor de dag- en nachturen. De statische SVG-vissen op de achtergrond zijn vervangen door echte foto's van de vissen die ook op de website zelf worden gebruikt, waardoor de grafiek veel meer als een geheel aanvoelt met de website. Als laatste heb ik op basis van feedback van de opdrachtgever, klasgenoten en zelfs mijn eigen teamgenoten een korte uitleg toegevoegd zodat gebruikers direct snappen wat ze hier kunnen doen.
 
 <img width="1168" height="919" alt="image" src="https://github.com/user-attachments/assets/3edf453c-ed1f-4ad0-aa48-471e550a1746" />
 
 ### Vis activiteit
-<img width="1600" height="715" alt="image" src="https://github.com/user-attachments/assets/eacbace8-7f0e-4c5d-b453-9a3a999851c4" />
-<img width="1600" height="713" alt="image" src="https://github.com/user-attachments/assets/b1cda609-32e8-4fbb-a7a3-87ba8dadedf3" />
+Deze iteratie heeft al flink vernieuwing. Op basis van de feedback van de het vorige gesprek met stdio Moan heb ik ervoor gekozen dat je nu zelf kunt kiezen welke data je ziet. Omdat de visdeurbel offline gaat zie je geen data van 'het afgelopen uur'. Daarom heb ik ervoor gekozen dat je zelf een week kunt kiezen, zodat je kunt vergelijken hoe die periode afliep. De klok en de eerste tekst zijn voor de rest hetzelfde gebleven, maar het tweede gedeelte heeft een compleet nieuw design gekregen.
+<br><br>
+Er zit nu een kalender in die per dag in deze periode aangeeft hoe druk het was in elk dagdeel. Je hebt hierbij ochtend, middag, avond en nacht. Hier heb ik voor gekozen omdat het per land heel erg kan verschillen hoe druk het was. In Amerika kan het, bij wijze van spreken, heel druk zijn in de ochtend terwijl het hier dan juist heel rustig is. Ook kun je per dagdeel zien hoeveel vissen er in die tijd zijn gespot. Voor de kalender heb ik twee complexe functies gebruikt `function setupKalenderBase()` en `function updateVisKalender()`. De eerste functie zal ik in code hieron plaatsen, maar de updateVisKalender functie is de groot voor de productbiografie. Met deze functie creeër ik niet alleen de kalender cellen, maar zorg ik er ook voor dat als de data veranderd dat hij ook wordt geüpdate.
+```
+function setupKalenderBase() {
+    const container = d3.select("#stopwatch-container");
+    if (container.empty()) return;
 
+    container.selectAll(".calendar-section").remove();
 
+    const wrapper = container.append("div").attr("class", "calendar-section");
+    wrapper.append("div").attr("class", "calendar-title").text("Visactiviteit deze week");
+    wrapper.append("p").attr("class", "calendar-explanation").text("Bekijk op welke dagen en dagdelen de vissen het meest actief waren.");
 
+    const layoutContainer = wrapper.append("div").attr("class", "calendar-layout-container");
+
+    // Verhoogd om de bredere linkermarge op te vangen zonder de cellen in elkaar te drukken
+    const viewWidth = 600; 
+    const viewHeight = 250;
+    
+    // De linkermarge is aanzienlijk vergroot van 35 naar 95 om de langere tekstlabels volledig te tonen
+    const margin = { top: 15, right: 15, bottom: 0, left: 95 };
+    
+    const chartWidth = viewWidth - margin.left - margin.right;
+    const chartHeight = viewHeight - margin.top - margin.bottom;
+
+    // Met behulp van Gemini: xMidYMid zorgt ervoor dat jouw visualisatie altijd netjes in het exacte middelpunt van de container wordt geplaatst, zowel horizontaal als verticaal.
+    const svg = layoutContainer.append("svg")
+        .attr("viewBox", `0 0 ${viewWidth} ${viewHeight}`)
+        .attr("preserveAspectRatio", "xMidYMid meet")
+        .attr("class", "calendar-svg")
+        .attr("role", "grid")
+        .attr("aria-label", "Visactiviteit kalender per dag en dagdeel");
+
+    svg.datum({ chartWidth, chartHeight, margin });
+
+    const chartGroup = svg.append("g")
+        .attr("transform", `translate(${margin.left}, ${margin.top})`)
+        .attr("id", "calendar-chart-group");
+
+    chartGroup.append("g").attr("class", "calendar-axis x-axis");
+    chartGroup.append("g").attr("class", "calendar-axis y-axis");
+    chartGroup.append("g").attr("id", "calendar-grid-cells");
+
+    layoutContainer.append("div")
+        .attr("id", "side-stats-card")
+        .attr("class", "side-stats-card");
+}
+```
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/eacbace8-7f0e-4c5d-b453-9a3a999851c4" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/b1cda609-32e8-4fbb-a7a3-87ba8dadedf3" />
 
 ### Feedback punten
+* Vis activiteit: Filter van periode wat lekkerder maken, meer een geheel. De periode knop staat nog raar in het midden, misschien kan je daar nog wat leukst mee. Kijk naar de hiërarchie, wat wil je dat mensen eerst zien? Maak het iets aantrekkelijker om te klikken. Week omzetten naar datum, gewoon een datum zoals Juni. “Week 18” is onduidelijk, mensen weten niet wat elke week is. Een kalender is een leuk idee, maar ziet er nog saai uit. Kalender misschien in paars? Groen ziet er snel te degelijk uit. Visactiviteit is niet heel breed, dus past niet bij de rest van de styles. Kijk naar de algehele stijl.
+* Het beste tijdstip van het seizoen: Welke kleuren voor dag of nacht? Er is nu te veel tekst om te lezen, het wordt te druk. Snapt de uitleg wel, maar verstop dit achter een i’tje. Maak het wat figuratiever, laat het bijvoorbeeld meer ogen als water. Pas een soort curve boog toe met de zon (soort zonsopgang en zonsondergang) in de grafiek, zodat mensen begrijpen dat het gaat over de uren en de tijd. Het vismenuutje is allemaal in het midden gezet. Lijn het naar links uit bijvoorbeeld. Visjes naar voren boven de grafiek plaatsen.
 
+
+## Week 5
+De laatste week was voornamelijk voor de allerlaatste puntjes op de i zetten en de laatste feedback verwerken. Alles moest nu samen komen voor het eindproduct. Ik ben gelijk aan de slag gegaan om de feedback van vorige week te verwerken in de laatste iteraties. Grotendeels van de veranderingen deze week zijn design keuzes sinds wij maar een paar dagen hebben voor de eind expo.
+
+### Het beste tijdstip van het seizoen
+Dit is de laatste iteratie. Bij deze versie heb ik alle feedback in één keer meegenomen om de mooiste en definitieve versie te bouwen. Ik heb op basis van de feedback van de opdrachtgever het aquarium-idee weer teruggebracht, maar deze keer op een subtielere manier. Om de website consistent te houden heb ik dezelfde stenen achtergrond gebruikt als bij "Vis van het seizoen". Daarnaast heb ik de knoppen omgezet naar knoppen met sliders erin. Dit volgt voor 100% de huisstijl van de originele visdeurbel-website.
+<br><br>
+Om het dag- en nachtconcept wat subtieler te maken heb ik de achtergrond dynamisch gemaakt. Tijdens het gesprek met de opdrachtgever gaf hij aan dat hij de achtergrondkleuren te hard vond, dus nu passen de kleuren zich aan in de vorm van een gradient tijdens een hover over een kolom heen. Om nog meer toe te voegen aan het dag/nacht-gedeelte heb ik een zonnelijn gemaakt waar je de stand van de zon kunt zien in de grafiek. Hoe hoger de zon staat, hoe meer licht er is. Als laatste heb ik de tekst verplaatst naar een aparte popover die je kunt vinden bij de `?` knop aan de rechterkant van de titel.
+<br><br>
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/e9d2ef8a-5962-4aad-b151-ac4b6eb1788c" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/33709743-1e51-4d0d-9aa1-b2a0a3b3df83" />
+
+### Vis activiteit
+De laatste iteratie heeft alle feedback samengevat en verbeterd. Op basis van de feedback van de opdrachtgever heb ik de border om de weekselectie weg gelaten en ook de dagen in de tekst gezet in plaats van alleen 'Week 18'. Alleen het weeknummer tonen was niet duidelijk genoeg voor gebruikers.
+<br><br>
+In het tweede gedeelte heb ik ook wat veranderingen gemaakt. Ten eerste heb ik de kleuren van de kalender-cellen aangepast naar de paarse kleur van de visdeurbel omdat de opdrachtgever vond dat er te veel groen aanwezig was. Om de cellen zelf op te vullen laat ik nu in elke cel de meest gespotte vis zien van dat dagdeel. On hover heb ik de lijst opnieuw georderend zodat de meest gespotte vis boven aan staat.
+<br><br>
+Om het tweede gedeelte op te vullen en minder leeg te laten lijken heb ik ervoor gekozen om nog een totale statistiekenlijst te bouwen. Zo zie je in één oogopslag hoeveel vissen er in totaal in deze periode zijn gespot. Ook deze data past zich dynamisch aan en heeft op aanvraag van de opdrachtgever veel kleurvarianten gekregen.
+<br><br>
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/e057059e-767c-4ef7-a2fc-a92c0b581d1f" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/83c247fa-30fd-4686-a012-8cd34f8f67e9" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/2dde2261-5058-40a2-932b-50c7b11a644e" />
+
+### Feedback punten
+* Vis activiteit: Dit was de laatste iteratie, dus om de puntjes op de i te zetten heeft de opdrachtgever minimale feedback gegeven (onderandere tekst kleuren, tekst groottes en border width).
+* Het beste tijdstip van het seizoen: Dit was de laatste bespreking met de opdrachtgever, ik heb hier weinig feedback gehad. Er waren een paar kleine elementen die ik moest aanpassen (Voornamelijk kleuren, margins of andere kleinigheidjes)
+
+## Reflectie
+Nu ik terug kijk op dit project ben ik zeer tevreden met wat ik heb bereikt, geleerd en gemaakt. In het begin van het project had ik persoonlijk nog best wat moeite met de opdracht, het was niet allemaal even duidelijk en het was veel nieuwe informatie en code die ik in een korte tijd moest leren. Gelukkig heb ik over de tijd van het project heel veel kunnen leren over het verwerken van `csv` data, astro componenten en alle data omzetten met Javascript. Ik heb ook meer geleerd met AI te werken en niet zo lang koppig te zijn met mijn functies, ik bleef voor dit project vaak hangen aan één functie; maar als ik aan AI had gevraagd hoe ik het kon oplossen dan zou ik er veel sneller door heen zijn geweest. Vooral bij het uitwerken van `d3.js` componenten heb ik super veel geleerd, hoe ik met `.attr` kan werken, en bepaalde elementen kan `mappen`.
+<br><br>
+Mijn belangrijkste leerdoel, voor mij, was: _Ik wil beter leren begrijpen wat de klant verwacht in het product. Op dit moment heb ik voornamelijk ervaring met voor één persoon, maar ik wil het voor meerdere klanten/opdrachtgevers leren. Nu weet ik heel goed hoe ik één persoon blij kan maken, maar meerdere personen hebben meerdere meningen en dan kan conflicten met elkaar_. Ik had voor dit project heel veel moeite met het luisteren naar de opdrachtgever, hoe raar het ook klinkt. Ik wilde altijd mijn eigen verbeteringen toepassen en tonen bij de opdrachtgever, maar dit project heeft mij juist geleerd dat jij als ontwerper niet altijd gelijk hebt. Je kan hele mooie projecten maken, maar uiteindelijk bepaald de opdrachtgever of hij jouw product wilt gebruiken of niet.
+<br><br>
+Ik vond de samenwerking met mijn team ook heel fijn. Tijdens dit project heb ik met iedereen veel samen gewerkt. Ik heb voornamelijk samengewerkt met Jacco, sinds hij naast mij zat. Samen met hem heb ik veel verschillende functies kunnen maken en zelfs kunnen verbeteren met zijn feedback. Jacco heeft een beter oog voor detail dan ik, dus het was fijn dat iemand mee keek die goed op designs let. De planning binnen het tema verliep ook heel soepel; in het begin moesten wij al ons werk bijhouden via trello, maar op een gegeven moment verliep alles zo soepel dat wij geen trelo meer nodig ahdden, wij hadden dagelijks heel veel contact en zijn ook buiten school uren om in teams meetings geweest.
+<br><br>
+Voor mijn volgende projecten zou ik nog graag meer willen groeien in hulp vragen en in presenteren. Hoewel in tijdens dit project veel sneller om hulp heb gevraagd dan bij elk ander project ooit, heb ik voor mijn gevoel nog niet genoeg om hulp gevraagd. Ik wachtte vaak tot het laatste moment met hulp vragen terwijl ik veel verder kon zijn in mijn progressie als ik dat vanaf het begin had gedaan. Ook wil ik meer presenteren. Dit project liet ik Mats voornamelijk presenteren sinds hij daar beter in is, maar volgende projecten wil ik ook beter worden in presenteren. 
+
+## Bronnen
+### Javascript
+* https://www.w3schools.com/js/js_dates.asp
+* https://www.w3schools.com/js/js_const.asp
+* https://www.w3schools.com/jsref/jsref_filter.asp
+
+### D3.js
+* https://d3js.org/d3-selection/selecting
+* https://d3js.org/d3-selection/joining-data
+* https://d3js.org/d3-ease
+* https://d3js.org/d3-scale/linear
+* https://d3js.org/d3-timer/interval
+* https://d3js.org/d3-axis
+* https://d3js.org/d3-selection/events
+* https://d3js.org/d3-shape/line
+* https://d3js.org/d3-shape/area
+* https://d3js.org/d3-transition
+
+### Algemeen
+* https://visdeurbel.nl
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty
+* https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString

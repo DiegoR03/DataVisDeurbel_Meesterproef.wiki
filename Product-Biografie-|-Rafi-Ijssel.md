@@ -122,7 +122,7 @@ Het aquarium moet natuurlijk door iedereen te gebruiken zijn, ook als je geen mu
 
 ---
 
-## 6. De puntjes op de i (Mobiel en Astro)
+## 6. Responsiveness
 
 Als laatste heb ik de boel netjes afgewerkt:
 

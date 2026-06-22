@@ -54,7 +54,7 @@ _De gracht in de juiste huisstijl_
 
 ---
 
-## 2. De Vibe: Geen saaie blauwe bak
+## 2. Het concept
 
 Een aquarium moet wel echt aanvoelen. Daarom heb ik de gracht (`MainAquarium.astro`) flink aangekleed met een dieptemeter, een verzonken fiets, en waterplanten. 
 
@@ -96,7 +96,7 @@ Samen met een klein beetje toeval (`Math.random()`) zorgt dit ervoor dat ze alle
 
 ---
 
-## 4. Het Menu: Weg met moeilijke klik-events!
+## 4. Het Menu
 
 Naast het aquarium zit een legenda om vissen te filteren. Eerst bouwde ik dit met simpele tekst-tags en heel veel JavaScript om bij te houden op welke vis je had geklikt. Dit werkte, maar de code werd al snel een rommeltje.
 
@@ -113,7 +113,7 @@ Omdat dit menu best lang werd, werkte de layout niet meer zo mooi. Met CSS Flexb
 
 ---
 
-## 5. Navigeren zonder muis: Leuke bugs oplossen
+## 5. Navigeren zonder muis: Bugs oplossen
 
 Het aquarium moet natuurlijk door iedereen te gebruiken zijn, ook als je geen muis hebt en met je toetsenbord (`Tab` en de pijltjestoetsen) navigeert. Hier liep ik tegen twee hele grappige, maar lastige bugs aan:
 

@@ -42,12 +42,15 @@ _Het aquarium waarbij alle vissen te zien zijn_
 
 _Het aquarium met de top 3 vissen_
 
+Het probleem was dat alles nu gewoon een beetje te breed was. Het aquarium ging helemaal van de linkerkant van het scherm naar de rechter en dat zag er gewoon niet zo heel mooi uit. Het moest allemaal wat smaller. Hoe dat is opgelost is door de visnamen naast de gracht zelf neer te zetten. Zo zag het er allemaal net wat beter geordent uit.
 
-Dit is alleen natuurlijk nog niet echt in de stijl van de website. Dat heb ik dan ook nog moeten aanpassen.
+<img width="700" alt="Scherm­afbeelding 2026-06-18 om 21 23 23" src="https://github.com/user-attachments/assets/49da01bc-f73d-4d88-a0f7-5b180e69f8f5" />
+
+Dat heb ik dus zo eruit laten zien. Dit is alleen natuurlijk nog niet echt in de stijl van de website. Dat heb ik dan ook nog moeten aanpassen. De knoppen waren nog niet goed en het zag er allemaal een beetje leeg uit nog op de bodem.
 
 <img width="700" alt="Scherm­afbeelding 2026-06-18 om 21 26 58" src="https://github.com/user-attachments/assets/5d3c49b2-d41f-4b61-85e4-cbdf25a1b19c" />
 
-__
+_De gracht in de juiste huisstijl_
 
 ---
 

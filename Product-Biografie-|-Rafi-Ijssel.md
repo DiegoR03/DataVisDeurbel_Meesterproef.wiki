@@ -73,152 +73,130 @@ Aquariumpopulatie verhoogd: De code zo aangepast dat er op basis van de CSV-data
 
 
 
+# Productbiografie: Hoe ik de Visdeurbel tot leven wekte in een digitaal aquarium!
 
+Toen we begonnen aan dit project, was het eerste idee best wel standaard: laten we de verzamelde data van de Visdeurbel in een mooie grafiek of tijdlijn zetten. Maar toen dacht ik: we hebben het over vissen in een Utrechtse gracht! Dat smeekt gewoon om een veel visuelere aanpak. Daarom heb ik het roer omgegooid en ben ik de gracht digitaal gaan nabouwen. 
 
-
-# Productbiografie: De Ontwikkeling van het Interactieve Aquarium
-
-In dit uitgebreide document beschrijf ik het iteratieve ontwikkelproces van mijn bijdrage aan het Visdeurbel-project: de interactieve datavisualisatie van het aquarium. Wat in de conceptfase begon als een traditioneel plan voor een statische grafiek, is door voortschrijdend inzicht en technische experimenten uitgegroeid tot een dynamisch, schaalbaar en digitaal ecosysteem. 
-
-Hieronder neem ik je stap voor stap mee door de architectuur, de gemaakte designkeuzes, de refactoring-slagen en de technische obstakels die ik heb overwonnen.
+In dit verslag neem ik je mee door mijn proces. Van het eerste idee tot de grappige bugs die ik moest oplossen, en hoe ik de boel uiteindelijk soepel en gebruiksvriendelijk heb gekregen.
 
 ---
 
-## 1. Concept
+## 1. De Data: Hoe krijgen we de vissen in beeld?
 
-Het oorspronkelijke idee was om de verzamelde vis-data te presenteren in de vorm van een tijdlijn of staafdiagram. Al snel realiseerde ik me dat dit afbreuk deed aan de speelsheid van het onderwerp. Data over vissen in een Utrechtse gracht smeekt om een visuele aanpak. Daarom besloot ik het roer om te gooien en de gracht digitaal na te bouwen.
+Voordat ik kon beginnen met tekenen, moest ik eerst de data van de server (uit ons Astro-project) in mijn eigen JavaScript krijgen. Een server en een browser praten namelijk niet zomaar direct met elkaar. 
 
-De eerste grote drempel was de architectuur van de dataflow. We werkten met het Astro-framework, waarbij een zwaar CSV-bestand op de server wordt ingeladen. Ik moest een robuuste brug bouwen om deze server-data veilig naar mijn client-side JavaScript te loodsen. 
-
-**De oplossing:**
-Ik heb gebruikgemaakt van inline scripting in de Astro-omgeving om de geparste data als een globale variabele op het `window`-object te plakken. In mijn uiteindelijke component haalde ik dit op, waarbij ik direct een fallback (`|| []`) inbouwde om crashes te voorkomen als de data onverhoopt leeg zou zijn. Daarnaast moest de ruwe tekst-data bruikbaar gemaakt worden voor eventuele tijd-gebaseerde logica:
+Ik heb dit opgelost door een 'bruggetje' te bouwen. De server zet de data voor me klaar in een soort onzichtbaar pakketje op de webpagina (`window.SERVER_VIS_DATA`). Mijn code pakt dat pakketje vervolgens uit. Ook heb ik er een veiligheidscheck ingebouwd (`|| []`), voor het geval de server even hapert en per ongeluk een leeg pakketje stuurt. Zo crasht in ieder geval niet meteen de hele website!
 
 ```javascript
-// Voorbeeld van de data-opschoning en beveiliging
+// Zo haal ik de data veilig op en zet ik platte tekst om naar een echte datum
 const rawData = window.SERVER_VIS_DATA || [];
 
 const data = rawData.map((item) => ({
   ...item,
-  // Zet de platte tekst om naar een bruikbaar JavaScript Date-object
   created_at: item.created_at ? new Date(item.created_at) : null,
 }));
 
+// Laat de vissen maar los!
 initAquarium(data);
 ```
 
----
+Het begon hier allemaal bij deze grafiek. 
+<img width="700" alt="Scherm­afbeelding 2026-06-18 om 21 16 56" src="https://github.com/user-attachments/assets/a4d462f5-ce4b-4e5b-81d2-3240552553f0" />
 
-## 2. Visuele Opbouw
+Het moest alleen echt wat beter want dit was natuurlijk niet heel leuk uit.
 
-Om de gebruiker het gevoel te geven dat ze daadwerkelijk onder water keken, was een simpele blauwe achtergrond niet voldoende. Ik heb de interface (`MainAquarium.astro`) rijk aangekleed met een dieptemeter, een verzonken fietswrak en diverse waterplanten.
+Ik heb er voor gezorgd dat het "aquarium" er wat levediger uit zag. Ik heb hierbij voor gezorgd dat er bubbels van beneden naar boven gaan. Ook heb ik een laagje zand of slib toegevoegd op de bodem. Ook heb ik van de assets die we hebben gekregen van Studio Moan de planten en de fiets gebruikt. Die heb ik op de bodem gezet. 
+Als feedback had ik ook gekregen dat er verschillende opties moesten komen over wat je kan zien, dus heb ik ook een top 3 meest gespotte vissen toegevoegd. Dan komen alleen de meest gespotte in het aquarium en bovenin zie je hoe de vissen heten met een image erbij. Dat heb ik ook nog toegevoegd. 
 
-Om prestatieproblemen met zware afbeeldingen te voorkomen, heb ik zoveel mogelijk sfeer gecreëerd met pure CSS:
-* **De Modderbodem:** Door pseudo-elementen (`::before` en `::after`) te gebruiken, kon ik een gelaagde bodem maken zonder extra HTML-elementen (DOM-vervuiling) toe te voegen. Ik combineerde naadloze modder-texturen met CSS-filters voor een troebel effect:
-  ```css
-  .main-aquarium::before {
-    filter: blur(1.5px) brightness(0.6) sepia(0.3);
-    background-blend-mode: overlay;
-  }
-  ```
-* **Luchtbellen-animatie:** Sfeer zit in beweging. Ik heb de JavaScript-functie `createBubbles` geschreven die willekeurige `<div>` elementen in het water injecteert. Via een CSS `@keyframes` animatie drijven deze naar boven, inclusief een lichte dwarreling op de X-as:
-  ```css
-  @keyframes float-up {
-    0%   { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
-    50%  { transform: translateY(-300px) translateX(15px) scale(1.1); }
-    100% { transform: translateY(-650px) translateX(-15px) scale(1.2); opacity: 0; }
-  }
-  ```
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/f424cfb5-b975-41cf-b910-8638c121893f" />
+
+_Het aquarium waarbij alle vissen te zien zijn_
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/1041ad78-e00e-4d6e-9671-b979a90dcf58" />
+
+_Het aquarium met de top 3 vissen_
+
 
 ---
 
-## 3. Dynamische Logica
+## 2. De Vibe: Geen saaie blauwe bak
 
-Het hart van de applicatie is de logica die de data vertaalt naar visuele elementen op het scherm. Om te voorkomen dat de browser overbelast raakte bij honderden vissen in de dataset, berekent de code een relatief aantal vissen om te renderen, met een harde limiet van maximaal 7 visuele vissen per soort.
+Een aquarium moet wel echt aanvoelen. Daarom heb ik de gracht (`MainAquarium.astro`) flink aangekleed met een dieptemeter, een verzonken fiets, en waterplanten. 
 
-Nog belangrijker was het natuurlijke gedrag. Een aquarium voelt nep als elke vis even groot is en even snel zwemt. Ik heb dit opgelost met configuratie-objecten (dictionaries) die per vissoort unieke eigenschappen definiëren:
+Om het water er een beetje troebel en Utrechts uit te laten zien, heb ik geëxperimenteerd met CSS-trucjes. In plaats van extra HTML-elementen toe te voegen (wat de code rommelig maakt), heb ik met CSS pseudo-elementen (`::before`) een soort modderige filterlaag over de achtergrond gelegd.
 
-```javascript
-// Configuratie voor schaal en snelheid
-const fishScaleMap = {
-    "Alver": 0.5,      // Zeer klein
-    "Snoek": 1.6,      // Grote roofvis
-    "Meerval": 2.2     // Gigantisch
-};
-
-const fishSpeedMap = {
-    "Alver": 10,       // Seconden om over te steken (snel)
-    "Meerval": 35      // Traag en log
-};
-```
-Bij het renderen injecteert de JavaScript deze waardes in de inline-styles, aangevuld met een `Math.random()` berekening. Hierdoor zwemmen twee Alvers nooit exact even hard of op dezelfde hoogte, wat een organisch en onvoorspelbaar beeld oplevert. Tevens heb ik een tooltip toegevoegd die via `mousemove` events de cursor volgt wanneer je over een vis zweeft.
-
----
-
-## 4. Architectuur
-
-Naarmate het project vorderde, werd het filtermenu (de legenda naast het aquarium) complexer. In eerste instantie gebruikte ik losse `<p>` tags gekoppeld aan `addEventListener('click')` functies om in JavaScript bij te houden welke vis actief was. Dit was foutgevoelig en moeilijk schaalbaar.
-
-**De Refactor:**
-Ik heb de zijbalk drastisch omgegooid naar een native HTML5-formulier. Ik verving de tekst-tags door een `<fieldset>` met `<input type="radio">` en `<label>` elementen. 
-
-Hierdoor nam de browser het gehele geheugenbeheer over. Omdat radio-knoppen van nature exclusief zijn (er kan er maar één tegelijk aan staan in dezelfde groep), hoefde ik geen complexe JavaScript meer te schrijven voor de actieve status. Ik stuurde de weergave nu puur aan via CSS:
+Ook heb ik luchtbellen toegevoegd voor de sfeer. Een klein stukje JavaScript maakt willekeurig belletjes aan, en CSS zorgt ervoor dat ze vrolijk naar boven drijven en een beetje heen en weer wiebelen:
 
 ```css
-/* De radio-button zelf is onzichtbaar gemaakt, maar de CSS state blijft werken! */
+/* De magie achter de zwevende bubbels */
+@keyframes float-up {
+  0%   { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
+  50%  { transform: translateY(-300px) translateX(15px); }
+  100% { transform: translateY(-650px) translateX(-15px); opacity: 0; }
+}
+```
+
+---
+
+## 3. Slimme Vissen met een eigen Karakter
+
+Stel je voor dat alle vissen even groot zijn en even snel zwemmen... dat is toch super saai? Ik wilde dat het er natuurlijk uitzag. Omdat we soms honderden vissen in de data hebben, laat ik er maximaal 7 per soort zien. Anders wordt het één grote vissen-soep.
+
+Daarnaast heb ik de vissen eigenschappen gegeven. Een gigantische Meerval is natuurlijk veel groter en trager dan een kleine, snelle Alver. Ik heb dit geregeld met een handig overzichtje in de code:
+
+```javascript
+// Hoe groot is de vis?
+const fishScaleMap = {
+    "Alver": 0.5,      // Ukkie
+    "Meerval": 2.2     // Gigant
+};
+
+// Hoeveel seconden doet hij erover om het scherm over te zwemmen?
+const fishSpeedMap = {
+    "Alver": 10,       // Super snel
+    "Meerval": 35      // Lekker op z'n gemakje
+};
+```
+Samen met een klein beetje toeval (`Math.random()`) zorgt dit ervoor dat ze allemaal op een andere hoogte beginnen en net iets anders zwemmen. Ook heb ik een tooltip gemaakt met de naam van de vis die je muis volgt als je eroverheen gaat!
+
+---
+
+## 4. Het Menu: Weg met moeilijke klik-events!
+
+Naast het aquarium zit een legenda om vissen te filteren. Eerst bouwde ik dit met simpele tekst-tags en heel veel JavaScript om bij te houden op welke vis je had geklikt. Dit werkte, maar de code werd al snel een rommeltje.
+
+Ik kwam op het idee om dit helemaal om te bouwen naar een onzichtbaar HTML-formulier met "radio-knoppen". Het briljante van een radio-knop is dat de browser zelf onthoudt welke je hebt aangeklikt. Ik kon al mijn ingewikkelde JavaScript weggooien en gewoon CSS gebruiken om de geselecteerde knop paars te kleuren!
+
+```css
+/* Als de (onzichtbare) radio-knop is aangevinkt, geef de knop ernaast dan een mooi kleurtje */
 .aquarium-filters input[type="radio"]:checked + .filter-btn {
   background: var(--color-purple);
   color: white;
-  border-color: var(--color-dark-green);
 }
 ```
-**Layout flexibiliteit:** Toen de vissenlijst langer werd dan de vaste hoogte van het aquarium, drukte dit de layout uit balans. Door CSS Flexbox (`align-items: stretch`) toe te passen op de hoofdcontainer en het aquarium een `min-height: 600px` te geven, groeien de waterbak en de zijbalk nu perfect synchroon mee met de inhoud.
+Omdat dit menu best lang werd, werkte de layout niet meer zo mooi. Met CSS Flexbox heb ik ervoor gezorgd dat het aquarium aan de linkerkant netjes meerekt met de hoogte van het menu aan de rechterkant.
 
 ---
 
-## 5. Web Accessibility
+## 5. Navigeren zonder muis: Leuke bugs oplossen
 
-Een professioneel web-product moet bruikbaar zijn voor iedereen. Daarom was toetsenbordtoegankelijkheid een harde eis voor het filtermenu.
+Het aquarium moet natuurlijk door iedereen te gebruiken zijn, ook als je geen muis hebt en met je toetsenbord (`Tab` en de pijltjestoetsen) navigeert. Hier liep ik tegen twee hele grappige, maar lastige bugs aan:
 
-**Uitdaging 1: Visuele Focus**
-Ik heb een duidelijke outline toegevoegd voor gebruikers die met de `Tab`-toets door het menu navigeren: `outline: 3px solid var(--color-purple);`.
-
-**Uitdaging 2: Spatial Navigation (Browser Quirk)**
-Tijdens het testen ontdekte ik dat de pijltjestoetsen (omhoog/omlaag) weigerden te werken in het radio-menu. Dit kwam omdat ik de radio-inputs visueel had verborgen met `position: absolute`. De browser legde ze daardoor virtueel op één stapel op coördinaat (0,0), waardoor "omhoog" navigeren logischerwijs onmogelijk werd voor de interne ruimtelijke engine. Ik heb dit verholpen door ze `position: static` en `height: 0` te geven, zodat ze hun eigen plek in de fysieke flow van het document behielden.
-
-**Uitdaging 3: Event Hijacking**
-Een onverwachte bug ontstond doordat een ander component op de pagina (de Raad de Vis game) een globale `keydown` event listener had die `event.preventDefault()` toepaste op de pijltjestoetsen. Hierdoor kaapte het spel de pijltjes weg en was mijn aquarium-menu feitelijk onbestuurbaar. 
-Ik heb dit gefixt door context-bewustzijn toe te voegen aan dat script. Het script controleert nu via `document.activeElement` of de bezoeker daadwerkelijk met zijn focus "binnen" de game zit, voordat het de standaard functionaliteit van de browser blokkeert.
+1. **De Pijltjes-bug:** Toen ik met mijn pijltjestoetsen door het menu wilde navigeren, gebeurde er niets als ik op 'Omhoog' drukte. Hoe dat kon? Ik had de radio-knoppen visueel verborgen door ze in CSS uit de lijst te trekken (`position: absolute`). Hierdoor legde de browser ze onzichtbaar op één grote stapel. Als ik 'omhoog' wilde, raakte de browser in de war. Ik heb dit gefixt door de knoppen weer gewoon in de lijst te zetten, maar ze `0 pixels` hoog te maken.
+2. **De Spelletjes-kaper:** Een ander stuk code (van de 'Raad de Vis' game) had een script dat luisterde naar de pijltjestoetsen, en kaapte daarmee per ongeluk de pijltjes voor de hele website weg! Ik heb een check toegevoegd die kijkt: *"Hey, zit de bezoeker eigenlijk wel in het spelletje?"* Zo nee, dan mag je de pijltjes gewoon gebruiken voor het aquarium.
 
 ---
 
-## 6. Prestaties en Responsiveness
+## 6. De puntjes op de i (Mobiel en Astro)
 
-Tot slot heb ik de prestaties gewaarborgd voor verschillende apparaten en omgevingen:
+Als laatste heb ik de boel netjes afgewerkt:
 
-* **Responsiveness:** Op desktop toont het aquarium extra elementen zoals planten en hout. Het renderen van overlappende, semitransparante PNG's met CSS-filters kost echter veel GPU-rekenkracht op mobiele apparaten. Daarom verberg ik deze niet met `opacity: 0` (waarbij de browser ze nog steeds berekent), maar verwijder ik ze definitief uit de render-tree via CSS:
-  ```css
-  @media (max-width: 1100px) {
-      .plant-4, .plant-5, .wood {
-          display: none !important;
-      }
-  }
-  ```
-* **Server-Side Rendering (SSR) Veiligheid:** Omdat Astro de pagina's pre-rendert op een server, crashte de applicatie initieel op objecten die alleen in een webbrowser bestaan (zoals `document` en `window`). Ik heb mijn JavaScript initialisatie-code robuust gemaakt door deze veilig in te kapselen:
-  ```javascript
-  // Voorkomt crashes tijdens de Astro server-build
-  if (typeof window !== "undefined") {
-    document.addEventListener("DOMContentLoaded", initMainAquarium);
-  }
-  ```
+* **Mobielvriendelijk:** Op een grote computer is het prachtig om veel waterplanten en hout in het aquarium te hebben. Maar op een mobieltje wordt het snel te druk en te traag. Via CSS Media Queries verberg ik bepaalde decoratie volledig als je scherm kleiner is dan 1100 pixels.
+* **Astro Server Fix:** Omdat ons Astro-framework de website eerst 'bouwt' op een server, liep hij vast op onderdelen die alleen een webbrowser snapt. Ik heb er een onzichtbare muur omheen gebouwd (`if (typeof window !== "undefined")`) zodat deze code pas wordt uitgevoerd als de pagina echt op je scherm staat.
 
 ## Conclusie
-De ontwikkeling van dit aquarium was een uiterst leerzame exercitie. Door continu te refactoren en kritisch te kijken naar performance, toegankelijkheid en semantiek, staat er nu een robuust component. Het combineert complexe DOM-manipulatie, geavanceerde CSS-technieken en strakke data-afhandeling tot één soepele, interactieve gebruikerservaring.
-
-
-
-
-
-
+Ik ben super trots op het resultaat! Ik heb geleerd hoe je ruwe data kunt omzetten in iets visueels, hoe je slim gebruik kunt maken van HTML-formulieren, en hoe belangrijk het is om na te denken over toegankelijkheid. Het aquarium is nu niet zomaar een plaatje, maar een interactief, speels en robuust onderdeel van de website geworden.
 
 # Bronnenlijst
 - https://visdeurbel.nl/

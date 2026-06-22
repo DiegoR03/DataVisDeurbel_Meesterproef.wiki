@@ -141,3 +141,5 @@ Ik ben super trots op het resultaat! Ik heb geleerd hoe je ruwe data kunt omzett
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/cursor
 - https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts

@@ -641,6 +641,9 @@ Ik vond de samenwerking met mijn team ook heel fijn. Tijdens dit project heb ik 
 <br><br>
 Voor mijn volgende projecten zou ik nog graag meer willen groeien in hulp vragen en in presenteren. Hoewel in tijdens dit project veel sneller om hulp heb gevraagd dan bij elk ander project ooit, heb ik voor mijn gevoel nog niet genoeg om hulp gevraagd. Ik wachtte vaak tot het laatste moment met hulp vragen terwijl ik veel verder kon zijn in mijn progressie als ik dat vanaf het begin had gedaan. Ook wil ik meer presenteren. Dit project liet ik Mats voornamelijk presenteren sinds hij daar beter in is, maar volgende projecten wil ik ook beter worden in presenteren. 
 
+## Oplevering:
+[datavisdeurbel.onrender.com](https://datavisdeurbel.onrender.com/)
+
 ## Bronnen
 ### Javascript
 * https://www.w3schools.com/js/js_dates.asp
